@@ -1,0 +1,7 @@
+# Faculty-facing research summary — unpublished and partial
+
+YelpLens asks how sentiment reliability and restaurant-review concerns change under temporal and business-composition shifts, and whether uncertainty-aware NLP provides predictive information beyond ordinary rating history. It extends an ASU MS team project while preserving the original notebook and separating historical evidence from new AI-assisted development.
+
+The prospective design uses CPU-only streaming extraction, a small pilot, target30,000 actual reviews, train/development/calibration/test periods and a disjoint restaurant holdout. Comparisons include classical lexical baselines, a frozen compact encoder, common topic spaces, bounded drift statistics, calibration, abstention, rolling classifier updates and next-quarter review-outcome prediction. Dependence-aware intervals and independently recomputed metrics support inspectability.
+
+Current status: original audit and isolated offline environment executed; software-fixture pipeline tests and local dashboard validation executed. Recent acquisition was owner-confirmed, upstream encoder parity passed and real research outputs were executed; empirical findings remain local pending applicable dissemination review. There is no claimed algorithmic novelty, publication, deployed benefit or completed empirical release. Scientific value will depend on credible negative/inconclusive as well as positive findings. Owner contribution and AI assistance are explicitly documented and require personal verification before application claims.

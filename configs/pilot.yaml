@@ -1,0 +1,4 @@
+protocol: configs/research_protocol.yaml
+stage: pilot
+sample_target: 3000
+bootstrap_replicates: 1000

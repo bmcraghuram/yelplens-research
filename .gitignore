@@ -1,0 +1,44 @@
+# Restricted original source, Yelp text, identifiers, and derived artifacts remain local.
+/Yelp JSON/
+/__MACOSX/
+/.venv/
+/.cleanenv/
+/.wheelhouse/
+/data/
+/models/
+/runs/
+/research/results/
+/research/figures/
+/research/reports/
+/reference/original/*
+!/reference/original/README.md
+/notebooks/*executed*
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.env
+.env.*
+*.pem
+*.key
+.streamlit/secrets.toml
+# Findings and dataset-derived documentation await applicable Yelp review.
+/docs/local/
+/technical_handoff/local/
+/docs/ORIGINAL_PROJECT_AUDIT.md
+/docs/EXPERIMENTAL_RESULTS.md
+/docs/CONSOLIDATED_RESEARCH_REPORT.md
+/technical_handoff/ARTIFACT_MANIFEST.json
+/technical_handoff/GIT_RELEASE_RECEIPT.json
+/scripts/write_research_docs.py
+/data_manifest.json
+/docs/STATISTICAL_ANALYSIS.md
+/docs/ABLATION_STUDIES.md
+/docs/BUSINESS_IMPACT_REPORT.md
+/technical_handoff/ACCEPTANCE_STATUS.json
+/technical_handoff/FINAL_VALIDATION_REPORT.md
+/technical_handoff/PROJECT_SUMMARY.md
+/docs/DATA_CARD.md
+/scripts/update_status_docs.py
+/build/
+/dist/

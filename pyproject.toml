@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yelplens-research"
+version = "0.1.0"
+description = "CPU-bounded temporal sentiment reliability research"
+requires-python = ">=3.11,<3.15"
+dependencies = ["numpy", "pandas", "scipy", "scikit-learn", "pyarrow", "psutil", "pypdf", "matplotlib", "plotly", "PyYAML", "vaderSentiment", "flask", "torch", "Markdown"]
+
+[project.scripts]
+yelplens = "yelplens.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

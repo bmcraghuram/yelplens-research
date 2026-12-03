@@ -1,0 +1,23 @@
+{
+  "source_url": "https://business.yelp.com/data/resources/open-dataset/",
+  "snapshot_version": "unlabeled snapshot; exact file hashes identify it",
+  "acquisition": "owner confirmed recent download in this session",
+  "files": [
+    {
+      "file": "yelp_academic_dataset_business.json",
+      "bytes": 118863795,
+      "sha256": "392280627d83ecdcbff8006bba5db289f8436ef147d5a103b1ace5b54186727f"
+    },
+    {
+      "file": "yelp_academic_dataset_review.json",
+      "bytes": 5341868833,
+      "sha256": "a4edc050d14eec25373a75e7ee211d42f49f14f47230837d8c7849eb9c5f2f96"
+    },
+    {
+      "file": "yelp_academic_dataset_checkin.json",
+      "bytes": 286958945,
+      "sha256": "a20a532ac9a2bb4ced4450ced449fb1c5ee8c1c76a8b2371426c7d8fdd13ffa3"
+    }
+  ],
+  "restricted_data_not_in_repository": true
+}

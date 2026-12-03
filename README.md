@@ -1,9 +1,47 @@
 # YelpLens research
 
-CPU-only, AI-assisted research development extending an ASU MS Business Analytics team project.
+**Temporal Semantic Drift, Sentiment Reliability and Business Intelligence under Distribution Shift**
 
-Status: implementation and real-data validation in progress. This is not a completed empirical release.
+This is a CPU-only, AI-assisted extension of an ASU MS Business Analytics team project. The original notebook was audited and preserved locally. The real-data pilot, frozen main experiment, statistical sensitivities and retrospective outcome backtest were executed; key prediction metrics, primary bootstrap intervals and outcome horizons were independently recomputed.
 
-This private repository is reserved for permitted research software, prospective methodology, verified references and reconstruction instructions. Raw Yelp reviews, user identifiers, processed datasets, embedding caches, learned Yelp artifacts and restricted findings remain local. Private visibility does not replace dataset redistribution permission.
+This private repository releases **permitted code and reconstruction material**. Actual Yelp text, identifiers, processed cohorts, embeddings, learned models, predictions, empirical reports, figures and executed research-notebook outputs remain local pending applicable redistribution/dissemination review. Private visibility does not replace dataset permission. No publication, algorithmic novelty, deployed financial benefit or unaided owner implementation is claimed.
 
-Original historical work, subsequent AI-assisted development and the owner's independently verified contributions will be documented separately. No publication, novel algorithm, deployed business benefit or completed experiment is claimed by this initialization.
+The study compares lexical and compact contextual sentiment models, common-reference LDA/NMF/contextual-clustering topics, bounded drift statistics, calibration, selective prediction, inexpensive updates and future review-outcome baselines. Rating-derived labels are noisy sentiment proxies. Natural-class descriptive sampling and predictive evaluation remain distinct.
+
+The implementation targets two CPU threads and bounded memory. It streams JSONL, checkpoints eligible extraction in SQLite, writes local Parquet cohorts and caches each embedding by model revision/preprocessing/text hash. A small real pilot precedes main execution; the pilot final period ends before the main final year. No GPU, paid API or synthetic research substitute is required. Synthetic fixtures are used only for software tests.
+
+```powershell
+# Run from the repository root. Exact observed environment: Windows/Python3.14.
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.lock
+.\.venv\Scripts\python.exe -m pip install --no-deps --no-build-isolation -e .
+$env:OMP_NUM_THREADS='2'
+$env:MKL_NUM_THREADS='2'
+$env:OPENBLAS_NUM_THREADS='2'
+.\.venv\Scripts\python.exe -m yelplens.cli dashboard
+# Open http://127.0.0.1:8501
+```
+
+The observed sandbox could not reach PyPI; its environment was reconstructed from existing cached wheels with `--no-index --find-links .wheelhouse`. The wheelhouse is local, not redistributed. Clean wheel installation outside the development checkout was actually tested. Other Python/platform combinations and Docker are not claimed tested.
+
+After obtaining your own current authorized Yelp data, recording truthful local permission, inspecting actual source coverage and reviewing the prospective protocol:
+
+```powershell
+.\.venv\Scripts\python.exe -m yelplens.cli environment
+.\.venv\Scripts\python.exe -m yelplens.cli prepare
+.\.venv\Scripts\python.exe -m yelplens.cli pilot
+.\.venv\Scripts\python.exe -m yelplens.cli main
+.\.venv\Scripts\python.exe scripts/finalize_experiments.py main
+.\.venv\Scripts\python.exe -m yelplens.cli verify --stage main
+.\.venv\Scripts\python.exe -m yelplens.cli report
+```
+
+The encoder is the official free `sentence-transformers/all-MiniLM-L6-v2` checkpoint at the revision recorded in source. The existing local cache was reused. Set `YELPLENS_MODEL_PATH` to an authorized local snapshot directory if its path differs. No model download or review text is sent to an inference API. See its official model card and [model documentation](docs/MODEL_CARDS.md).
+
+The local app uses Flask+Plotly because Streamlit was unavailable offline. Twelve research views load actual artifacts or truthful unavailable states, with relevant date/city/category/topic/model/confidence controls, sample warnings and privacy-preserving business displays. Browser validation covers populated desktop/mobile pages, invalid inputs, filters and displayed metric parity. Exact outcomes and remaining gaps are in the owner's generated local validation report.
+
+Read the [protocol](docs/RESEARCH_PROTOCOL.md), [methodology](docs/RESEARCH_METHODOLOGY.md), [verified literature](docs/LITERATURE_REVIEW.md), [license boundaries](docs/DATA_LICENSE.md), [reproduction instructions](docs/REPRODUCIBILITY.md) and [contribution record](docs/CONTRIBUTION_RECORD.md). Empirical reports under `docs/` and local handoff receipts are intentionally ignored; the report command reconstructs them from authorized executed artifacts.
+
+Tests: use a new workspace-local temporary directory, for example `python -m pytest -q --basetemp=runs/pytest_new_unique_name`. Pytest may delete a reused temporary directory. The research notebook source is provided without outputs; actual executed notebooks remain local. Source/embedding stages resume; inexpensive head/topic stages currently refit after a full command restart.
+
+The GitHub connector provides the verified private code release. This sandbox denied local `.git` index writes, so a matching local checkout HEAD is not claimed. Owner study/reproduction, genuine human annotation and applicable findings review remain separate manual responsibilities.
