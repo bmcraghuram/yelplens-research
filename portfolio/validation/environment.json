@@ -1,0 +1,25 @@
+{
+  "timestamp_utc": "2026-12-03T20:06:30.961285+00:00",
+  "os": "Windows-11-10.0.26300-SP0",
+  "architecture": "AMD64",
+  "python": "3.14.8 (tags/v3.14.8:8e6e75d, Sep 30 2026, 18:19:33) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+  "cpu_logical": 8,
+  "cpu_physical": 4,
+  "ram": {
+    "total": 16986812416,
+    "available": 7088652288,
+    "percent": 58.3,
+    "used": 9898160128,
+    "free": 7088652288
+  },
+  "disk": {
+    "total": 510770802688,
+    "used": 302487801856,
+    "free": 208283000832
+  },
+  "threads": 2,
+  "sampled_process_memory_budget_bytes": 3221225472,
+  "original_sha256": "031d44cecd714911335f1dc2e54ddfb72eee70577d79c9871d62d6c85e0015e4",
+  "original_cells": 141
+}

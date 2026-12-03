@@ -1,0 +1,293 @@
+{
+  "status": "passed",
+  "route_checks": [
+    {
+      "page": "overview",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "provenance",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "trends",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "sentiment",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "topics",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "drift",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "calibration",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "adaptation",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "concerns",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "impact",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "failures",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "limitations",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "p2_benchmark",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "p2_topics",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "p2_detectors",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "p2_updates",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "p2_risk",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "p2_business",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "p2_hypotheses",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "p2_evidence",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "overview",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "provenance",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "trends",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "sentiment",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "topics",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "drift",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "calibration",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "adaptation",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "concerns",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "impact",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "failures",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "limitations",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "p2_benchmark",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "p2_topics",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "p2_detectors",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "p2_updates",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "p2_risk",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "p2_business",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "p2_hypotheses",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "p2_evidence",
+      "width": 390,
+      "status": 200
+    }
+  ],
+  "numerical_parity": [
+    {
+      "page": "p2_benchmark",
+      "model": "linear_1000_123",
+      "status": "passed",
+      "numeric_tolerance": 5.1e-07
+    },
+    {
+      "page": "p2_benchmark",
+      "model": "svm_1000_123",
+      "status": "passed",
+      "numeric_tolerance": 5.1e-07
+    },
+    {
+      "page": "p2_benchmark",
+      "model": "mlp_1000_123",
+      "status": "passed",
+      "numeric_tolerance": 5.1e-07
+    },
+    {
+      "page": "p2_benchmark",
+      "model": "frozen_torch_1000_123",
+      "status": "passed",
+      "numeric_tolerance": 5.1e-07
+    },
+    {
+      "page": "p2_benchmark",
+      "model": "partial_1000_123",
+      "status": "passed",
+      "numeric_tolerance": 5.1e-07
+    },
+    {
+      "page": "p2_business",
+      "model": "historical_average",
+      "status": "passed",
+      "numeric_tolerance": 5.1e-07
+    },
+    {
+      "page": "p2_business",
+      "model": "rolling_average",
+      "status": "passed",
+      "numeric_tolerance": 5.1e-07
+    },
+    {
+      "page": "p2_business",
+      "model": "seasonal_naive",
+      "status": "passed",
+      "numeric_tolerance": 5.1e-07
+    },
+    {
+      "page": "p2_business",
+      "model": "history",
+      "status": "passed",
+      "numeric_tolerance": 5.1e-07
+    },
+    {
+      "page": "p2_business",
+      "model": "topics",
+      "status": "passed",
+      "numeric_tolerance": 5.1e-07
+    },
+    {
+      "page": "p2_business",
+      "model": "contextual_sentiment",
+      "status": "passed",
+      "numeric_tolerance": 5.1e-07
+    },
+    {
+      "page": "p2_business",
+      "model": "nlp_uncertainty",
+      "status": "passed",
+      "numeric_tolerance": 5.1e-07
+    },
+    {
+      "page": "p2_business",
+      "model": "nlp_drift",
+      "status": "passed",
+      "numeric_tolerance": 5.1e-07
+    }
+  ],
+  "filters_checked": [
+    "business support",
+    "topic year",
+    "drift detector"
+  ],
+  "annotation_forms": 2,
+  "browser_javascript_errors": [],
+  "annotation_submissions": "none; owner annotation records preserved"
+}

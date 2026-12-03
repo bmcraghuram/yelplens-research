@@ -1,0 +1,391 @@
+{
+  "heuristic_subgroups": [
+    {
+      "model": "word_logistic",
+      "heuristic_flag": "negation_expression",
+      "present": true,
+      "n": 243,
+      "errors": 59,
+      "error_rate": 0.24279835390946503
+    },
+    {
+      "model": "word_logistic",
+      "heuristic_flag": "negation_expression",
+      "present": false,
+      "n": 148,
+      "errors": 15,
+      "error_rate": 0.10135135135135136
+    },
+    {
+      "model": "word_logistic",
+      "heuristic_flag": "contrast_expression",
+      "present": true,
+      "n": 176,
+      "errors": 37,
+      "error_rate": 0.21022727272727273
+    },
+    {
+      "model": "word_logistic",
+      "heuristic_flag": "contrast_expression",
+      "present": false,
+      "n": 215,
+      "errors": 37,
+      "error_rate": 0.17209302325581396
+    },
+    {
+      "model": "word_logistic",
+      "heuristic_flag": "explicit_rating_expression",
+      "present": true,
+      "n": 11,
+      "errors": 3,
+      "error_rate": 0.2727272727272727
+    },
+    {
+      "model": "word_logistic",
+      "heuristic_flag": "explicit_rating_expression",
+      "present": false,
+      "n": 380,
+      "errors": 71,
+      "error_rate": 0.1868421052631579
+    },
+    {
+      "model": "word_logistic",
+      "heuristic_flag": "short_under30_words",
+      "present": true,
+      "n": 77,
+      "errors": 11,
+      "error_rate": 0.14285714285714285
+    },
+    {
+      "model": "word_logistic",
+      "heuristic_flag": "short_under30_words",
+      "present": false,
+      "n": 314,
+      "errors": 63,
+      "error_rate": 0.20063694267515925
+    },
+    {
+      "model": "word_logistic",
+      "heuristic_flag": "long_over150_words",
+      "present": true,
+      "n": 59,
+      "errors": 14,
+      "error_rate": 0.23728813559322035
+    },
+    {
+      "model": "word_logistic",
+      "heuristic_flag": "long_over150_words",
+      "present": false,
+      "n": 332,
+      "errors": 60,
+      "error_rate": 0.18072289156626506
+    },
+    {
+      "model": "word_logistic",
+      "heuristic_flag": "question_or_exclamation",
+      "present": true,
+      "n": 198,
+      "errors": 24,
+      "error_rate": 0.12121212121212122
+    },
+    {
+      "model": "word_logistic",
+      "heuristic_flag": "question_or_exclamation",
+      "present": false,
+      "n": 193,
+      "errors": 50,
+      "error_rate": 0.25906735751295334
+    },
+    {
+      "model": "contextual_logistic",
+      "heuristic_flag": "negation_expression",
+      "present": true,
+      "n": 243,
+      "errors": 53,
+      "error_rate": 0.21810699588477367
+    },
+    {
+      "model": "contextual_logistic",
+      "heuristic_flag": "negation_expression",
+      "present": false,
+      "n": 148,
+      "errors": 13,
+      "error_rate": 0.08783783783783784
+    },
+    {
+      "model": "contextual_logistic",
+      "heuristic_flag": "contrast_expression",
+      "present": true,
+      "n": 176,
+      "errors": 40,
+      "error_rate": 0.22727272727272727
+    },
+    {
+      "model": "contextual_logistic",
+      "heuristic_flag": "contrast_expression",
+      "present": false,
+      "n": 215,
+      "errors": 26,
+      "error_rate": 0.12093023255813953
+    },
+    {
+      "model": "contextual_logistic",
+      "heuristic_flag": "explicit_rating_expression",
+      "present": true,
+      "n": 11,
+      "errors": 2,
+      "error_rate": 0.18181818181818182
+    },
+    {
+      "model": "contextual_logistic",
+      "heuristic_flag": "explicit_rating_expression",
+      "present": false,
+      "n": 380,
+      "errors": 64,
+      "error_rate": 0.16842105263157894
+    },
+    {
+      "model": "contextual_logistic",
+      "heuristic_flag": "short_under30_words",
+      "present": true,
+      "n": 77,
+      "errors": 7,
+      "error_rate": 0.09090909090909091
+    },
+    {
+      "model": "contextual_logistic",
+      "heuristic_flag": "short_under30_words",
+      "present": false,
+      "n": 314,
+      "errors": 59,
+      "error_rate": 0.18789808917197454
+    },
+    {
+      "model": "contextual_logistic",
+      "heuristic_flag": "long_over150_words",
+      "present": true,
+      "n": 59,
+      "errors": 16,
+      "error_rate": 0.2711864406779661
+    },
+    {
+      "model": "contextual_logistic",
+      "heuristic_flag": "long_over150_words",
+      "present": false,
+      "n": 332,
+      "errors": 50,
+      "error_rate": 0.15060240963855423
+    },
+    {
+      "model": "contextual_logistic",
+      "heuristic_flag": "question_or_exclamation",
+      "present": true,
+      "n": 198,
+      "errors": 25,
+      "error_rate": 0.12626262626262627
+    },
+    {
+      "model": "contextual_logistic",
+      "heuristic_flag": "question_or_exclamation",
+      "present": false,
+      "n": 193,
+      "errors": 41,
+      "error_rate": 0.21243523316062177
+    },
+    {
+      "model": "word_svm",
+      "heuristic_flag": "negation_expression",
+      "present": true,
+      "n": 243,
+      "errors": 50,
+      "error_rate": 0.205761316872428
+    },
+    {
+      "model": "word_svm",
+      "heuristic_flag": "negation_expression",
+      "present": false,
+      "n": 148,
+      "errors": 8,
+      "error_rate": 0.05405405405405406
+    },
+    {
+      "model": "word_svm",
+      "heuristic_flag": "contrast_expression",
+      "present": true,
+      "n": 176,
+      "errors": 32,
+      "error_rate": 0.18181818181818182
+    },
+    {
+      "model": "word_svm",
+      "heuristic_flag": "contrast_expression",
+      "present": false,
+      "n": 215,
+      "errors": 26,
+      "error_rate": 0.12093023255813953
+    },
+    {
+      "model": "word_svm",
+      "heuristic_flag": "explicit_rating_expression",
+      "present": true,
+      "n": 11,
+      "errors": 2,
+      "error_rate": 0.18181818181818182
+    },
+    {
+      "model": "word_svm",
+      "heuristic_flag": "explicit_rating_expression",
+      "present": false,
+      "n": 380,
+      "errors": 56,
+      "error_rate": 0.14736842105263157
+    },
+    {
+      "model": "word_svm",
+      "heuristic_flag": "short_under30_words",
+      "present": true,
+      "n": 77,
+      "errors": 10,
+      "error_rate": 0.12987012987012986
+    },
+    {
+      "model": "word_svm",
+      "heuristic_flag": "short_under30_words",
+      "present": false,
+      "n": 314,
+      "errors": 48,
+      "error_rate": 0.15286624203821655
+    },
+    {
+      "model": "word_svm",
+      "heuristic_flag": "long_over150_words",
+      "present": true,
+      "n": 59,
+      "errors": 10,
+      "error_rate": 0.1694915254237288
+    },
+    {
+      "model": "word_svm",
+      "heuristic_flag": "long_over150_words",
+      "present": false,
+      "n": 332,
+      "errors": 48,
+      "error_rate": 0.14457831325301204
+    },
+    {
+      "model": "word_svm",
+      "heuristic_flag": "question_or_exclamation",
+      "present": true,
+      "n": 198,
+      "errors": 20,
+      "error_rate": 0.10101010101010101
+    },
+    {
+      "model": "word_svm",
+      "heuristic_flag": "question_or_exclamation",
+      "present": false,
+      "n": 193,
+      "errors": 38,
+      "error_rate": 0.19689119170984457
+    },
+    {
+      "model": "vader",
+      "heuristic_flag": "negation_expression",
+      "present": true,
+      "n": 243,
+      "errors": 77,
+      "error_rate": 0.3168724279835391
+    },
+    {
+      "model": "vader",
+      "heuristic_flag": "negation_expression",
+      "present": false,
+      "n": 148,
+      "errors": 17,
+      "error_rate": 0.11486486486486487
+    },
+    {
+      "model": "vader",
+      "heuristic_flag": "contrast_expression",
+      "present": true,
+      "n": 176,
+      "errors": 53,
+      "error_rate": 0.30113636363636365
+    },
+    {
+      "model": "vader",
+      "heuristic_flag": "contrast_expression",
+      "present": false,
+      "n": 215,
+      "errors": 41,
+      "error_rate": 0.19069767441860466
+    },
+    {
+      "model": "vader",
+      "heuristic_flag": "explicit_rating_expression",
+      "present": true,
+      "n": 11,
+      "errors": 3,
+      "error_rate": 0.2727272727272727
+    },
+    {
+      "model": "vader",
+      "heuristic_flag": "explicit_rating_expression",
+      "present": false,
+      "n": 380,
+      "errors": 91,
+      "error_rate": 0.2394736842105263
+    },
+    {
+      "model": "vader",
+      "heuristic_flag": "short_under30_words",
+      "present": true,
+      "n": 77,
+      "errors": 16,
+      "error_rate": 0.2077922077922078
+    },
+    {
+      "model": "vader",
+      "heuristic_flag": "short_under30_words",
+      "present": false,
+      "n": 314,
+      "errors": 78,
+      "error_rate": 0.2484076433121019
+    },
+    {
+      "model": "vader",
+      "heuristic_flag": "long_over150_words",
+      "present": true,
+      "n": 59,
+      "errors": 20,
+      "error_rate": 0.3389830508474576
+    },
+    {
+      "model": "vader",
+      "heuristic_flag": "long_over150_words",
+      "present": false,
+      "n": 332,
+      "errors": 74,
+      "error_rate": 0.22289156626506024
+    },
+    {
+      "model": "vader",
+      "heuristic_flag": "question_or_exclamation",
+      "present": true,
+      "n": 198,
+      "errors": 33,
+      "error_rate": 0.16666666666666666
+    },
+    {
+      "model": "vader",
+      "heuristic_flag": "question_or_exclamation",
+      "present": false,
+      "n": 193,
+      "errors": 61,
+      "error_rate": 0.3160621761658031
+    }
+  ],
+  "interpretation": "Pattern associations are exploratory; they neither establish an error cause nor label sarcasm/mixed sentiment. Human annotation remains absent. Raw review examples are restricted to local annotation files.",
+  "human_annotations": 0,
+  "inter_annotator_agreement": null
+}

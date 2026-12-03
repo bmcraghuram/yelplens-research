@@ -1,0 +1,1607 @@
+{
+  "protocol": "maximum two updates, <=500 previous-quarter labels each; frozen encoder; fixed C=1; periodic Q2/Q4; drift threshold from calibration-2020 only",
+  "budget_caveat": "Policies share the same maximum label/update budget but realized update counts may differ; cost-matched causal superiority cannot be inferred from unequal realized costs.",
+  "results": [
+    {
+      "policy": "frozen",
+      "quarter": "2020Q1",
+      "previous_quarter": "2019Q4",
+      "decision_score": 0.09508414566516876,
+      "development_threshold": 0.08706957660615444,
+      "updated": false,
+      "updates_so_far": 0,
+      "labels_acquired": 0,
+      "update_cpu_wall_seconds": 0.0,
+      "n": 107,
+      "macro_f1": 0.5357279036071074,
+      "accuracy": 0.7850467289719626,
+      "balanced_accuracy": 0.5553926360377973,
+      "macro_precision": 0.5184229390681003,
+      "macro_recall": 0.5553926360377973,
+      "per_class_f1": [
+        0.7419354838709677,
+        0.0,
+        0.8652482269503546
+      ],
+      "confusion_matrix": [
+        [
+          23,
+          0,
+          8
+        ],
+        [
+          4,
+          0,
+          6
+        ],
+        [
+          4,
+          1,
+          61
+        ]
+      ],
+      "nll": 0.56114196342807,
+      "brier": 0.3155158443164653,
+      "ece": 0.08315942188742732,
+      "reliability_bins": [
+        {
+          "bin": 3,
+          "n": 1,
+          "accuracy": 1.0,
+          "confidence": 0.38617367703240146
+        },
+        {
+          "bin": 4,
+          "n": 5,
+          "accuracy": 0.2,
+          "confidence": 0.44555148552474144
+        },
+        {
+          "bin": 5,
+          "n": 11,
+          "accuracy": 0.5454545454545454,
+          "confidence": 0.5411744087716684
+        },
+        {
+          "bin": 6,
+          "n": 9,
+          "accuracy": 0.8888888888888888,
+          "confidence": 0.6387319212086866
+        },
+        {
+          "bin": 7,
+          "n": 10,
+          "accuracy": 0.6,
+          "confidence": 0.7519208957128696
+        },
+        {
+          "bin": 8,
+          "n": 24,
+          "accuracy": 0.75,
+          "confidence": 0.8490979597513547
+        },
+        {
+          "bin": 9,
+          "n": 47,
+          "accuracy": 0.9361702127659575,
+          "confidence": 0.9544770252674201
+        }
+      ],
+      "auroc_ovr_macro": 0.8358218305961548
+    },
+    {
+      "policy": "frozen",
+      "quarter": "2020Q2",
+      "previous_quarter": "2020Q1",
+      "decision_score": 0.09689544141292572,
+      "development_threshold": 0.08706957660615444,
+      "updated": false,
+      "updates_so_far": 0,
+      "labels_acquired": 0,
+      "update_cpu_wall_seconds": 0.0,
+      "n": 67,
+      "macro_f1": 0.5963203463203463,
+      "accuracy": 0.8805970149253731,
+      "balanced_accuracy": 0.6178294573643411,
+      "macro_precision": 0.5764309764309764,
+      "macro_recall": 0.6178294573643411,
+      "per_class_f1": [
+        0.8571428571428571,
+        0.0,
+        0.9318181818181818
+      ],
+      "confusion_matrix": [
+        [
+          18,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          41
+        ]
+      ],
+      "nll": 0.402655359574921,
+      "brier": 0.19661713359783975,
+      "ece": 0.05820020578128017,
+      "reliability_bins": [
+        {
+          "bin": 3,
+          "n": 1,
+          "accuracy": 0.0,
+          "confidence": 0.3746737726129957
+        },
+        {
+          "bin": 4,
+          "n": 2,
+          "accuracy": 0.5,
+          "confidence": 0.48393383670050394
+        },
+        {
+          "bin": 5,
+          "n": 2,
+          "accuracy": 1.0,
+          "confidence": 0.5534090346158844
+        },
+        {
+          "bin": 6,
+          "n": 8,
+          "accuracy": 0.75,
+          "confidence": 0.6460929532426978
+        },
+        {
+          "bin": 7,
+          "n": 11,
+          "accuracy": 0.7272727272727273,
+          "confidence": 0.7567315751940696
+        },
+        {
+          "bin": 8,
+          "n": 8,
+          "accuracy": 1.0,
+          "confidence": 0.8619883291315737
+        },
+        {
+          "bin": 9,
+          "n": 35,
+          "accuracy": 0.9714285714285714,
+          "confidence": 0.961713466022144
+        }
+      ],
+      "auroc_ovr_macro": 0.8452057627713243
+    },
+    {
+      "policy": "frozen",
+      "quarter": "2020Q3",
+      "previous_quarter": "2020Q2",
+      "decision_score": 0.14396484196186066,
+      "development_threshold": 0.08706957660615444,
+      "updated": false,
+      "updates_so_far": 0,
+      "labels_acquired": 0,
+      "update_cpu_wall_seconds": 0.0,
+      "n": 88,
+      "macro_f1": 0.5782520325203252,
+      "accuracy": 0.875,
+      "balanced_accuracy": 0.5975845410628019,
+      "macro_precision": 0.5602116402116403,
+      "macro_recall": 0.5975845410628019,
+      "per_class_f1": [
+        0.7916666666666666,
+        0.0,
+        0.943089430894309
+      ],
+      "confusion_matrix": [
+        [
+          19,
+          0,
+          4
+        ],
+        [
+          4,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          58
+        ]
+      ],
+      "nll": 0.3643726109885279,
+      "brier": 0.18823948066980967,
+      "ece": 0.09354770216818961,
+      "reliability_bins": [
+        {
+          "bin": 4,
+          "n": 4,
+          "accuracy": 0.75,
+          "confidence": 0.46834557425542017
+        },
+        {
+          "bin": 5,
+          "n": 6,
+          "accuracy": 0.5,
+          "confidence": 0.5534810421855237
+        },
+        {
+          "bin": 6,
+          "n": 10,
+          "accuracy": 0.5,
+          "confidence": 0.6398342032267024
+        },
+        {
+          "bin": 7,
+          "n": 10,
+          "accuracy": 0.9,
+          "confidence": 0.7463443711257312
+        },
+        {
+          "bin": 8,
+          "n": 21,
+          "accuracy": 0.9523809523809523,
+          "confidence": 0.8527726049089291
+        },
+        {
+          "bin": 9,
+          "n": 37,
+          "accuracy": 1.0,
+          "confidence": 0.9524859400868372
+        }
+      ],
+      "auroc_ovr_macro": 0.9083355639471407
+    },
+    {
+      "policy": "frozen",
+      "quarter": "2020Q4",
+      "previous_quarter": "2020Q3",
+      "decision_score": 0.11914416402578354,
+      "development_threshold": 0.08706957660615444,
+      "updated": false,
+      "updates_so_far": 0,
+      "labels_acquired": 0,
+      "update_cpu_wall_seconds": 0.0,
+      "n": 60,
+      "macro_f1": 0.5264716771566086,
+      "accuracy": 0.75,
+      "balanced_accuracy": 0.5686274509803921,
+      "macro_precision": 0.4901709401709402,
+      "macro_recall": 0.5686274509803921,
+      "per_class_f1": [
+        0.7027027027027027,
+        0.0,
+        0.8767123287671232
+      ],
+      "confusion_matrix": [
+        [
+          13,
+          1,
+          3
+        ],
+        [
+          5,
+          0,
+          4
+        ],
+        [
+          2,
+          0,
+          32
+        ]
+      ],
+      "nll": 0.594488066500143,
+      "brier": 0.34200290162719676,
+      "ece": 0.10265830585989409,
+      "reliability_bins": [
+        {
+          "bin": 4,
+          "n": 4,
+          "accuracy": 0.5,
+          "confidence": 0.47849936746777266
+        },
+        {
+          "bin": 5,
+          "n": 7,
+          "accuracy": 0.5714285714285714,
+          "confidence": 0.5226558664776604
+        },
+        {
+          "bin": 6,
+          "n": 7,
+          "accuracy": 0.42857142857142855,
+          "confidence": 0.6535221700643621
+        },
+        {
+          "bin": 7,
+          "n": 5,
+          "accuracy": 0.4,
+          "confidence": 0.7547107873486683
+        },
+        {
+          "bin": 8,
+          "n": 12,
+          "accuracy": 0.75,
+          "confidence": 0.85904744320267
+        },
+        {
+          "bin": 9,
+          "n": 25,
+          "accuracy": 1.0,
+          "confidence": 0.9569876623527023
+        }
+      ],
+      "auroc_ovr_macro": 0.8808274320130224
+    },
+    {
+      "policy": "periodic",
+      "quarter": "2020Q1",
+      "previous_quarter": "2019Q4",
+      "decision_score": 0.09508414566516876,
+      "development_threshold": 0.08706957660615444,
+      "updated": false,
+      "updates_so_far": 0,
+      "labels_acquired": 0,
+      "update_cpu_wall_seconds": 0.0,
+      "n": 107,
+      "macro_f1": 0.5357279036071074,
+      "accuracy": 0.7850467289719626,
+      "balanced_accuracy": 0.5553926360377973,
+      "macro_precision": 0.5184229390681003,
+      "macro_recall": 0.5553926360377973,
+      "per_class_f1": [
+        0.7419354838709677,
+        0.0,
+        0.8652482269503546
+      ],
+      "confusion_matrix": [
+        [
+          23,
+          0,
+          8
+        ],
+        [
+          4,
+          0,
+          6
+        ],
+        [
+          4,
+          1,
+          61
+        ]
+      ],
+      "nll": 0.56114196342807,
+      "brier": 0.3155158443164653,
+      "ece": 0.08315942188742732,
+      "reliability_bins": [
+        {
+          "bin": 3,
+          "n": 1,
+          "accuracy": 1.0,
+          "confidence": 0.38617367703240146
+        },
+        {
+          "bin": 4,
+          "n": 5,
+          "accuracy": 0.2,
+          "confidence": 0.44555148552474144
+        },
+        {
+          "bin": 5,
+          "n": 11,
+          "accuracy": 0.5454545454545454,
+          "confidence": 0.5411744087716684
+        },
+        {
+          "bin": 6,
+          "n": 9,
+          "accuracy": 0.8888888888888888,
+          "confidence": 0.6387319212086866
+        },
+        {
+          "bin": 7,
+          "n": 10,
+          "accuracy": 0.6,
+          "confidence": 0.7519208957128696
+        },
+        {
+          "bin": 8,
+          "n": 24,
+          "accuracy": 0.75,
+          "confidence": 0.8490979597513547
+        },
+        {
+          "bin": 9,
+          "n": 47,
+          "accuracy": 0.9361702127659575,
+          "confidence": 0.9544770252674201
+        }
+      ],
+      "auroc_ovr_macro": 0.8358218305961548
+    },
+    {
+      "policy": "periodic",
+      "quarter": "2020Q2",
+      "previous_quarter": "2020Q1",
+      "decision_score": 0.09689544141292572,
+      "development_threshold": 0.08706957660615444,
+      "updated": true,
+      "updates_so_far": 1,
+      "labels_acquired": 107,
+      "update_cpu_wall_seconds": 0.053633499977877364,
+      "n": 67,
+      "macro_f1": 0.5963203463203463,
+      "accuracy": 0.8805970149253731,
+      "balanced_accuracy": 0.6178294573643411,
+      "macro_precision": 0.5764309764309764,
+      "macro_recall": 0.6178294573643411,
+      "per_class_f1": [
+        0.8571428571428571,
+        0.0,
+        0.9318181818181818
+      ],
+      "confusion_matrix": [
+        [
+          18,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          41
+        ]
+      ],
+      "nll": 0.45875025306508194,
+      "brier": 0.19273342637424276,
+      "ece": 0.059811142575060136,
+      "reliability_bins": [
+        {
+          "bin": 4,
+          "n": 1,
+          "accuracy": 0.0,
+          "confidence": 0.4093899428844452
+        },
+        {
+          "bin": 6,
+          "n": 4,
+          "accuracy": 0.75,
+          "confidence": 0.6358172644015144
+        },
+        {
+          "bin": 7,
+          "n": 4,
+          "accuracy": 0.5,
+          "confidence": 0.76099612956985
+        },
+        {
+          "bin": 8,
+          "n": 7,
+          "accuracy": 0.7142857142857143,
+          "confidence": 0.8551762414020752
+        },
+        {
+          "bin": 9,
+          "n": 51,
+          "accuracy": 0.9607843137254902,
+          "confidence": 0.9825687737089552
+        }
+      ],
+      "auroc_ovr_macro": 0.8528209750005891
+    },
+    {
+      "policy": "periodic",
+      "quarter": "2020Q3",
+      "previous_quarter": "2020Q2",
+      "decision_score": 0.14396484196186066,
+      "development_threshold": 0.08706957660615444,
+      "updated": false,
+      "updates_so_far": 1,
+      "labels_acquired": 107,
+      "update_cpu_wall_seconds": 0.0,
+      "n": 88,
+      "macro_f1": 0.5728319783197832,
+      "accuracy": 0.8636363636363636,
+      "balanced_accuracy": 0.5920289855072464,
+      "macro_precision": 0.5549206349206349,
+      "macro_recall": 0.5920289855072464,
+      "per_class_f1": [
+        0.7916666666666666,
+        0.0,
+        0.926829268292683
+      ],
+      "confusion_matrix": [
+        [
+          19,
+          0,
+          4
+        ],
+        [
+          3,
+          0,
+          2
+        ],
+        [
+          3,
+          0,
+          57
+        ]
+      ],
+      "nll": 0.3510165049750711,
+      "brier": 0.1862391998597685,
+      "ece": 0.055156870095946726,
+      "reliability_bins": [
+        {
+          "bin": 4,
+          "n": 1,
+          "accuracy": 0.0,
+          "confidence": 0.49019594884970896
+        },
+        {
+          "bin": 5,
+          "n": 2,
+          "accuracy": 0.5,
+          "confidence": 0.5531053741252396
+        },
+        {
+          "bin": 6,
+          "n": 5,
+          "accuracy": 0.6,
+          "confidence": 0.6625098709996797
+        },
+        {
+          "bin": 7,
+          "n": 8,
+          "accuracy": 0.375,
+          "confidence": 0.7516972755720819
+        },
+        {
+          "bin": 8,
+          "n": 8,
+          "accuracy": 0.875,
+          "confidence": 0.848581499260734
+        },
+        {
+          "bin": 9,
+          "n": 64,
+          "accuracy": 0.96875,
+          "confidence": 0.9799987860289678
+        }
+      ],
+      "auroc_ovr_macro": 0.9094994966328125
+    },
+    {
+      "policy": "periodic",
+      "quarter": "2020Q4",
+      "previous_quarter": "2020Q3",
+      "decision_score": 0.11914416402578354,
+      "development_threshold": 0.08706957660615444,
+      "updated": true,
+      "updates_so_far": 2,
+      "labels_acquired": 195,
+      "update_cpu_wall_seconds": 0.04708429999300279,
+      "n": 60,
+      "macro_f1": 0.5264716771566086,
+      "accuracy": 0.75,
+      "balanced_accuracy": 0.5686274509803921,
+      "macro_precision": 0.4901709401709402,
+      "macro_recall": 0.5686274509803921,
+      "per_class_f1": [
+        0.7027027027027027,
+        0.0,
+        0.8767123287671232
+      ],
+      "confusion_matrix": [
+        [
+          13,
+          1,
+          3
+        ],
+        [
+          5,
+          0,
+          4
+        ],
+        [
+          2,
+          0,
+          32
+        ]
+      ],
+      "nll": 0.6849285682838282,
+      "brier": 0.371724288708012,
+      "ece": 0.13730471606879577,
+      "reliability_bins": [
+        {
+          "bin": 4,
+          "n": 1,
+          "accuracy": 0.0,
+          "confidence": 0.48592641225566846
+        },
+        {
+          "bin": 5,
+          "n": 6,
+          "accuracy": 0.6666666666666666,
+          "confidence": 0.5615860631918245
+        },
+        {
+          "bin": 6,
+          "n": 5,
+          "accuracy": 0.6,
+          "confidence": 0.6277068152248438
+        },
+        {
+          "bin": 7,
+          "n": 4,
+          "accuracy": 0.25,
+          "confidence": 0.7178473159757137
+        },
+        {
+          "bin": 8,
+          "n": 7,
+          "accuracy": 0.5714285714285714,
+          "confidence": 0.8559430697139321
+        },
+        {
+          "bin": 9,
+          "n": 37,
+          "accuracy": 0.8918918918918919,
+          "confidence": 0.9762256244053629
+        }
+      ],
+      "auroc_ovr_macro": 0.8673225998807395
+    },
+    {
+      "policy": "drift_update",
+      "quarter": "2020Q1",
+      "previous_quarter": "2019Q4",
+      "decision_score": 0.09508414566516876,
+      "development_threshold": 0.08706957660615444,
+      "updated": false,
+      "updates_so_far": 0,
+      "labels_acquired": 0,
+      "update_cpu_wall_seconds": 0.0,
+      "n": 107,
+      "macro_f1": 0.5357279036071074,
+      "accuracy": 0.7850467289719626,
+      "balanced_accuracy": 0.5553926360377973,
+      "macro_precision": 0.5184229390681003,
+      "macro_recall": 0.5553926360377973,
+      "per_class_f1": [
+        0.7419354838709677,
+        0.0,
+        0.8652482269503546
+      ],
+      "confusion_matrix": [
+        [
+          23,
+          0,
+          8
+        ],
+        [
+          4,
+          0,
+          6
+        ],
+        [
+          4,
+          1,
+          61
+        ]
+      ],
+      "nll": 0.56114196342807,
+      "brier": 0.3155158443164653,
+      "ece": 0.08315942188742732,
+      "reliability_bins": [
+        {
+          "bin": 3,
+          "n": 1,
+          "accuracy": 1.0,
+          "confidence": 0.38617367703240146
+        },
+        {
+          "bin": 4,
+          "n": 5,
+          "accuracy": 0.2,
+          "confidence": 0.44555148552474144
+        },
+        {
+          "bin": 5,
+          "n": 11,
+          "accuracy": 0.5454545454545454,
+          "confidence": 0.5411744087716684
+        },
+        {
+          "bin": 6,
+          "n": 9,
+          "accuracy": 0.8888888888888888,
+          "confidence": 0.6387319212086866
+        },
+        {
+          "bin": 7,
+          "n": 10,
+          "accuracy": 0.6,
+          "confidence": 0.7519208957128696
+        },
+        {
+          "bin": 8,
+          "n": 24,
+          "accuracy": 0.75,
+          "confidence": 0.8490979597513547
+        },
+        {
+          "bin": 9,
+          "n": 47,
+          "accuracy": 0.9361702127659575,
+          "confidence": 0.9544770252674201
+        }
+      ],
+      "auroc_ovr_macro": 0.8358218305961548
+    },
+    {
+      "policy": "drift_update",
+      "quarter": "2020Q2",
+      "previous_quarter": "2020Q1",
+      "decision_score": 0.09689544141292572,
+      "development_threshold": 0.08706957660615444,
+      "updated": true,
+      "updates_so_far": 1,
+      "labels_acquired": 107,
+      "update_cpu_wall_seconds": 0.052948700002161786,
+      "n": 67,
+      "macro_f1": 0.5963203463203463,
+      "accuracy": 0.8805970149253731,
+      "balanced_accuracy": 0.6178294573643411,
+      "macro_precision": 0.5764309764309764,
+      "macro_recall": 0.6178294573643411,
+      "per_class_f1": [
+        0.8571428571428571,
+        0.0,
+        0.9318181818181818
+      ],
+      "confusion_matrix": [
+        [
+          18,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          41
+        ]
+      ],
+      "nll": 0.45875025306508194,
+      "brier": 0.19273342637424276,
+      "ece": 0.059811142575060136,
+      "reliability_bins": [
+        {
+          "bin": 4,
+          "n": 1,
+          "accuracy": 0.0,
+          "confidence": 0.4093899428844452
+        },
+        {
+          "bin": 6,
+          "n": 4,
+          "accuracy": 0.75,
+          "confidence": 0.6358172644015144
+        },
+        {
+          "bin": 7,
+          "n": 4,
+          "accuracy": 0.5,
+          "confidence": 0.76099612956985
+        },
+        {
+          "bin": 8,
+          "n": 7,
+          "accuracy": 0.7142857142857143,
+          "confidence": 0.8551762414020752
+        },
+        {
+          "bin": 9,
+          "n": 51,
+          "accuracy": 0.9607843137254902,
+          "confidence": 0.9825687737089552
+        }
+      ],
+      "auroc_ovr_macro": 0.8528209750005891
+    },
+    {
+      "policy": "drift_update",
+      "quarter": "2020Q3",
+      "previous_quarter": "2020Q2",
+      "decision_score": 0.14396484196186066,
+      "development_threshold": 0.08706957660615444,
+      "updated": true,
+      "updates_so_far": 2,
+      "labels_acquired": 174,
+      "update_cpu_wall_seconds": 0.10371590001159348,
+      "n": 88,
+      "macro_f1": 0.5813315030885381,
+      "accuracy": 0.875,
+      "balanced_accuracy": 0.5975845410628019,
+      "macro_precision": 0.5659722222222222,
+      "macro_recall": 0.5975845410628019,
+      "per_class_f1": [
+        0.8085106382978723,
+        0.0,
+        0.9354838709677419
+      ],
+      "confusion_matrix": [
+        [
+          19,
+          0,
+          4
+        ],
+        [
+          3,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          58
+        ]
+      ],
+      "nll": 1.8738373262355246,
+      "brier": 0.24806278747818664,
+      "ece": 0.12368366541913711,
+      "reliability_bins": [
+        {
+          "bin": 9,
+          "n": 88,
+          "accuracy": 0.875,
+          "confidence": 0.9986836654191371
+        }
+      ],
+      "auroc_ovr_macro": 0.8714083439987054
+    },
+    {
+      "policy": "drift_update",
+      "quarter": "2020Q4",
+      "previous_quarter": "2020Q3",
+      "decision_score": 0.11914416402578354,
+      "development_threshold": 0.08706957660615444,
+      "updated": false,
+      "updates_so_far": 2,
+      "labels_acquired": 174,
+      "update_cpu_wall_seconds": 0.0,
+      "n": 60,
+      "macro_f1": 0.5264716771566086,
+      "accuracy": 0.75,
+      "balanced_accuracy": 0.5686274509803921,
+      "macro_precision": 0.4901709401709402,
+      "macro_recall": 0.5686274509803921,
+      "per_class_f1": [
+        0.7027027027027027,
+        0.0,
+        0.8767123287671232
+      ],
+      "confusion_matrix": [
+        [
+          13,
+          1,
+          3
+        ],
+        [
+          5,
+          0,
+          4
+        ],
+        [
+          2,
+          0,
+          32
+        ]
+      ],
+      "nll": 4.782751091535031,
+      "brier": 0.4891003776910105,
+      "ece": 0.24600929547209371,
+      "reliability_bins": [
+        {
+          "bin": 8,
+          "n": 1,
+          "accuracy": 0.0,
+          "confidence": 0.8399013781480364
+        },
+        {
+          "bin": 9,
+          "n": 59,
+          "accuracy": 0.7627118644067796,
+          "confidence": 0.9986551923758913
+        }
+      ],
+      "auroc_ovr_macro": 0.787397384581607
+    },
+    {
+      "policy": "drift_recalibrate",
+      "quarter": "2020Q1",
+      "previous_quarter": "2019Q4",
+      "decision_score": 0.09508414566516876,
+      "development_threshold": 0.08706957660615444,
+      "updated": false,
+      "updates_so_far": 0,
+      "labels_acquired": 0,
+      "update_cpu_wall_seconds": 0.0,
+      "n": 107,
+      "macro_f1": 0.5357279036071074,
+      "accuracy": 0.7850467289719626,
+      "balanced_accuracy": 0.5553926360377973,
+      "macro_precision": 0.5184229390681003,
+      "macro_recall": 0.5553926360377973,
+      "per_class_f1": [
+        0.7419354838709677,
+        0.0,
+        0.8652482269503546
+      ],
+      "confusion_matrix": [
+        [
+          23,
+          0,
+          8
+        ],
+        [
+          4,
+          0,
+          6
+        ],
+        [
+          4,
+          1,
+          61
+        ]
+      ],
+      "nll": 0.56114196342807,
+      "brier": 0.3155158443164653,
+      "ece": 0.08315942188742732,
+      "reliability_bins": [
+        {
+          "bin": 3,
+          "n": 1,
+          "accuracy": 1.0,
+          "confidence": 0.38617367703240146
+        },
+        {
+          "bin": 4,
+          "n": 5,
+          "accuracy": 0.2,
+          "confidence": 0.44555148552474144
+        },
+        {
+          "bin": 5,
+          "n": 11,
+          "accuracy": 0.5454545454545454,
+          "confidence": 0.5411744087716684
+        },
+        {
+          "bin": 6,
+          "n": 9,
+          "accuracy": 0.8888888888888888,
+          "confidence": 0.6387319212086866
+        },
+        {
+          "bin": 7,
+          "n": 10,
+          "accuracy": 0.6,
+          "confidence": 0.7519208957128696
+        },
+        {
+          "bin": 8,
+          "n": 24,
+          "accuracy": 0.75,
+          "confidence": 0.8490979597513547
+        },
+        {
+          "bin": 9,
+          "n": 47,
+          "accuracy": 0.9361702127659575,
+          "confidence": 0.9544770252674201
+        }
+      ],
+      "auroc_ovr_macro": 0.8358218305961548
+    },
+    {
+      "policy": "drift_recalibrate",
+      "quarter": "2020Q2",
+      "previous_quarter": "2020Q1",
+      "decision_score": 0.09689544141292572,
+      "development_threshold": 0.08706957660615444,
+      "updated": true,
+      "updates_so_far": 1,
+      "labels_acquired": 107,
+      "update_cpu_wall_seconds": 0.024124199990183115,
+      "n": 67,
+      "macro_f1": 0.5963203463203463,
+      "accuracy": 0.8805970149253731,
+      "balanced_accuracy": 0.6178294573643411,
+      "macro_precision": 0.5764309764309764,
+      "macro_recall": 0.6178294573643411,
+      "per_class_f1": [
+        0.8571428571428571,
+        0.0,
+        0.9318181818181818
+      ],
+      "confusion_matrix": [
+        [
+          18,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          41
+        ]
+      ],
+      "nll": 0.40953784098760804,
+      "brier": 0.2012501082010306,
+      "ece": 0.10101256095659857,
+      "reliability_bins": [
+        {
+          "bin": 3,
+          "n": 1,
+          "accuracy": 0.0,
+          "confidence": 0.3704385459423065
+        },
+        {
+          "bin": 4,
+          "n": 2,
+          "accuracy": 0.5,
+          "confidence": 0.4674425974130185
+        },
+        {
+          "bin": 5,
+          "n": 6,
+          "accuracy": 0.8333333333333334,
+          "confidence": 0.5675818596209552
+        },
+        {
+          "bin": 6,
+          "n": 6,
+          "accuracy": 0.5,
+          "confidence": 0.6649307488099689
+        },
+        {
+          "bin": 7,
+          "n": 10,
+          "accuracy": 0.9,
+          "confidence": 0.7342801622805518
+        },
+        {
+          "bin": 8,
+          "n": 10,
+          "accuracy": 1.0,
+          "confidence": 0.8481584287672558
+        },
+        {
+          "bin": 9,
+          "n": 32,
+          "accuracy": 0.96875,
+          "confidence": 0.9508568497400054
+        }
+      ],
+      "auroc_ovr_macro": 0.8442376213776511
+    },
+    {
+      "policy": "drift_recalibrate",
+      "quarter": "2020Q3",
+      "previous_quarter": "2020Q2",
+      "decision_score": 0.14396484196186066,
+      "development_threshold": 0.08706957660615444,
+      "updated": true,
+      "updates_so_far": 2,
+      "labels_acquired": 174,
+      "update_cpu_wall_seconds": 0.01927270001033321,
+      "n": 88,
+      "macro_f1": 0.5782520325203252,
+      "accuracy": 0.875,
+      "balanced_accuracy": 0.5975845410628019,
+      "macro_precision": 0.5602116402116403,
+      "macro_recall": 0.5975845410628019,
+      "per_class_f1": [
+        0.7916666666666666,
+        0.0,
+        0.943089430894309
+      ],
+      "confusion_matrix": [
+        [
+          19,
+          0,
+          4
+        ],
+        [
+          4,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          58
+        ]
+      ],
+      "nll": 0.35553850577776897,
+      "brier": 0.18568617148781827,
+      "ece": 0.09478770253504584,
+      "reliability_bins": [
+        {
+          "bin": 4,
+          "n": 3,
+          "accuracy": 0.6666666666666666,
+          "confidence": 0.46385309714211337
+        },
+        {
+          "bin": 5,
+          "n": 6,
+          "accuracy": 0.6666666666666666,
+          "confidence": 0.5535099744190003
+        },
+        {
+          "bin": 6,
+          "n": 10,
+          "accuracy": 0.4,
+          "confidence": 0.6479676460095158
+        },
+        {
+          "bin": 7,
+          "n": 8,
+          "accuracy": 0.875,
+          "confidence": 0.7478591850823428
+        },
+        {
+          "bin": 8,
+          "n": 19,
+          "accuracy": 0.9473684210526315,
+          "confidence": 0.8567728590874134
+        },
+        {
+          "bin": 9,
+          "n": 42,
+          "accuracy": 1.0,
+          "confidence": 0.9562900403750282
+        }
+      ],
+      "auroc_ovr_macro": 0.907532351095735
+    },
+    {
+      "policy": "drift_recalibrate",
+      "quarter": "2020Q4",
+      "previous_quarter": "2020Q3",
+      "decision_score": 0.11914416402578354,
+      "development_threshold": 0.08706957660615444,
+      "updated": false,
+      "updates_so_far": 2,
+      "labels_acquired": 174,
+      "update_cpu_wall_seconds": 0.0,
+      "n": 60,
+      "macro_f1": 0.5264716771566086,
+      "accuracy": 0.75,
+      "balanced_accuracy": 0.5686274509803921,
+      "macro_precision": 0.4901709401709402,
+      "macro_recall": 0.5686274509803921,
+      "per_class_f1": [
+        0.7027027027027027,
+        0.0,
+        0.8767123287671232
+      ],
+      "confusion_matrix": [
+        [
+          13,
+          1,
+          3
+        ],
+        [
+          5,
+          0,
+          4
+        ],
+        [
+          2,
+          0,
+          32
+        ]
+      ],
+      "nll": 0.6018495293253597,
+      "brier": 0.346153919579402,
+      "ece": 0.08101614628851962,
+      "reliability_bins": [
+        {
+          "bin": 4,
+          "n": 2,
+          "accuracy": 0.5,
+          "confidence": 0.47034348672541876
+        },
+        {
+          "bin": 5,
+          "n": 9,
+          "accuracy": 0.5555555555555556,
+          "confidence": 0.5294870483867206
+        },
+        {
+          "bin": 6,
+          "n": 7,
+          "accuracy": 0.42857142857142855,
+          "confidence": 0.676011198372802
+        },
+        {
+          "bin": 7,
+          "n": 4,
+          "accuracy": 0.25,
+          "confidence": 0.7728790735058502
+        },
+        {
+          "bin": 8,
+          "n": 10,
+          "accuracy": 0.8,
+          "confidence": 0.8643043131279281
+        },
+        {
+          "bin": 9,
+          "n": 28,
+          "accuracy": 0.9642857142857143,
+          "confidence": 0.960699950988207
+        }
+      ],
+      "auroc_ovr_macro": 0.8789979252815551
+    },
+    {
+      "policy": "drift_recent_only",
+      "quarter": "2020Q1",
+      "previous_quarter": "2019Q4",
+      "decision_score": 0.09508414566516876,
+      "development_threshold": 0.08706957660615444,
+      "updated": false,
+      "updates_so_far": 0,
+      "labels_acquired": 0,
+      "update_cpu_wall_seconds": 0.0,
+      "n": 107,
+      "macro_f1": 0.5357279036071074,
+      "accuracy": 0.7850467289719626,
+      "balanced_accuracy": 0.5553926360377973,
+      "macro_precision": 0.5184229390681003,
+      "macro_recall": 0.5553926360377973,
+      "per_class_f1": [
+        0.7419354838709677,
+        0.0,
+        0.8652482269503546
+      ],
+      "confusion_matrix": [
+        [
+          23,
+          0,
+          8
+        ],
+        [
+          4,
+          0,
+          6
+        ],
+        [
+          4,
+          1,
+          61
+        ]
+      ],
+      "nll": 0.56114196342807,
+      "brier": 0.3155158443164653,
+      "ece": 0.08315942188742732,
+      "reliability_bins": [
+        {
+          "bin": 3,
+          "n": 1,
+          "accuracy": 1.0,
+          "confidence": 0.38617367703240146
+        },
+        {
+          "bin": 4,
+          "n": 5,
+          "accuracy": 0.2,
+          "confidence": 0.44555148552474144
+        },
+        {
+          "bin": 5,
+          "n": 11,
+          "accuracy": 0.5454545454545454,
+          "confidence": 0.5411744087716684
+        },
+        {
+          "bin": 6,
+          "n": 9,
+          "accuracy": 0.8888888888888888,
+          "confidence": 0.6387319212086866
+        },
+        {
+          "bin": 7,
+          "n": 10,
+          "accuracy": 0.6,
+          "confidence": 0.7519208957128696
+        },
+        {
+          "bin": 8,
+          "n": 24,
+          "accuracy": 0.75,
+          "confidence": 0.8490979597513547
+        },
+        {
+          "bin": 9,
+          "n": 47,
+          "accuracy": 0.9361702127659575,
+          "confidence": 0.9544770252674201
+        }
+      ],
+      "auroc_ovr_macro": 0.8358218305961548
+    },
+    {
+      "policy": "drift_recent_only",
+      "quarter": "2020Q2",
+      "previous_quarter": "2020Q1",
+      "decision_score": 0.09689544141292572,
+      "development_threshold": 0.08706957660615444,
+      "updated": true,
+      "updates_so_far": 1,
+      "labels_acquired": 107,
+      "update_cpu_wall_seconds": 0.021429299988085404,
+      "n": 67,
+      "macro_f1": 0.5461590622880945,
+      "accuracy": 0.8208955223880597,
+      "balanced_accuracy": 0.5511627906976745,
+      "macro_precision": 0.547843137254902,
+      "macro_recall": 0.5511627906976745,
+      "per_class_f1": [
+        0.7567567567567568,
+        0.0,
+        0.8817204301075269
+      ],
+      "confusion_matrix": [
+        [
+          14,
+          0,
+          6
+        ],
+        [
+          1,
+          0,
+          3
+        ],
+        [
+          2,
+          0,
+          41
+        ]
+      ],
+      "nll": 0.5368064957647279,
+      "brier": 0.2564171568848335,
+      "ece": 0.06515277632122538,
+      "reliability_bins": [
+        {
+          "bin": 4,
+          "n": 1,
+          "accuracy": 0.0,
+          "confidence": 0.4922444444484595
+        },
+        {
+          "bin": 5,
+          "n": 6,
+          "accuracy": 0.5,
+          "confidence": 0.5667517004476105
+        },
+        {
+          "bin": 6,
+          "n": 6,
+          "accuracy": 0.8333333333333334,
+          "confidence": 0.6504726503604887
+        },
+        {
+          "bin": 7,
+          "n": 9,
+          "accuracy": 0.5555555555555556,
+          "confidence": 0.7491615253216124
+        },
+        {
+          "bin": 8,
+          "n": 11,
+          "accuracy": 0.8181818181818182,
+          "confidence": 0.8515029638295903
+        },
+        {
+          "bin": 9,
+          "n": 34,
+          "accuracy": 0.9705882352941176,
+          "confidence": 0.9627549723961498
+        }
+      ],
+      "auroc_ovr_macro": 0.8462585314515052
+    },
+    {
+      "policy": "drift_recent_only",
+      "quarter": "2020Q3",
+      "previous_quarter": "2020Q2",
+      "decision_score": 0.14396484196186066,
+      "development_threshold": 0.08706957660615444,
+      "updated": true,
+      "updates_so_far": 2,
+      "labels_acquired": 174,
+      "update_cpu_wall_seconds": 0.02295770001364872,
+      "n": 88,
+      "macro_f1": 0.35278514588859416,
+      "accuracy": 0.7159090909090909,
+      "balanced_accuracy": 0.3768115942028985,
+      "macro_precision": 0.5686274509803922,
+      "macro_recall": 0.3768115942028985,
+      "per_class_f1": [
+        0.23076923076923078,
+        0.0,
+        0.8275862068965517
+      ],
+      "confusion_matrix": [
+        [
+          3,
+          0,
+          20
+        ],
+        [
+          0,
+          0,
+          5
+        ],
+        [
+          0,
+          0,
+          60
+        ]
+      ],
+      "nll": 0.5759023936477123,
+      "brier": 0.326802465883685,
+      "ece": 0.14877042946239405,
+      "reliability_bins": [
+        {
+          "bin": 4,
+          "n": 2,
+          "accuracy": 0.5,
+          "confidence": 0.4810304057735328
+        },
+        {
+          "bin": 5,
+          "n": 13,
+          "accuracy": 0.15384615384615385,
+          "confidence": 0.5529466219407021
+        },
+        {
+          "bin": 6,
+          "n": 5,
+          "accuracy": 0.0,
+          "confidence": 0.645674624928332
+        },
+        {
+          "bin": 7,
+          "n": 16,
+          "accuracy": 0.6875,
+          "confidence": 0.7583696353109827
+        },
+        {
+          "bin": 8,
+          "n": 35,
+          "accuracy": 0.9428571428571428,
+          "confidence": 0.8532186991443971
+        },
+        {
+          "bin": 9,
+          "n": 17,
+          "accuracy": 0.9411764705882353,
+          "confidence": 0.9196517823855805
+        }
+      ],
+      "auroc_ovr_macro": 0.880011949374181
+    },
+    {
+      "policy": "drift_recent_only",
+      "quarter": "2020Q4",
+      "previous_quarter": "2020Q3",
+      "decision_score": 0.11914416402578354,
+      "development_threshold": 0.08706957660615444,
+      "updated": false,
+      "updates_so_far": 2,
+      "labels_acquired": 174,
+      "update_cpu_wall_seconds": 0.0,
+      "n": 60,
+      "macro_f1": 0.4061967994552264,
+      "accuracy": 0.65,
+      "balanced_accuracy": 0.43137254901960786,
+      "macro_precision": 0.5393939393939394,
+      "macro_recall": 0.43137254901960786,
+      "per_class_f1": [
+        0.45454545454545453,
+        0.0,
+        0.7640449438202247
+      ],
+      "confusion_matrix": [
+        [
+          5,
+          0,
+          12
+        ],
+        [
+          0,
+          0,
+          9
+        ],
+        [
+          0,
+          0,
+          34
+        ]
+      ],
+      "nll": 0.8991849942832797,
+      "brier": 0.49957452897163895,
+      "ece": 0.1629016645211097,
+      "reliability_bins": [
+        {
+          "bin": 4,
+          "n": 4,
+          "accuracy": 0.75,
+          "confidence": 0.49335714623983873
+        },
+        {
+          "bin": 5,
+          "n": 8,
+          "accuracy": 0.5,
+          "confidence": 0.5552806550933325
+        },
+        {
+          "bin": 6,
+          "n": 9,
+          "accuracy": 0.3333333333333333,
+          "confidence": 0.6510677903018895
+        },
+        {
+          "bin": 7,
+          "n": 7,
+          "accuracy": 0.2857142857142857,
+          "confidence": 0.7398739475291052
+        },
+        {
+          "bin": 8,
+          "n": 24,
+          "accuracy": 0.7916666666666666,
+          "confidence": 0.86198819801612
+        },
+        {
+          "bin": 9,
+          "n": 8,
+          "accuracy": 1.0,
+          "confidence": 0.9276451602910432
+        }
+      ],
+      "auroc_ovr_macro": 0.7754990951525379
+    }
+  ],
+  "not_executed": [
+    "matched-realized-cost subsampling",
+    "seed sensitivity for update policies",
+    "update policy significance test"
+  ]
+}

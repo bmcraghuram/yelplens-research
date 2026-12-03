@@ -1,0 +1,9 @@
+{
+  "selected_reviews": 180,
+  "actual_human_annotations": 0,
+  "agreement": null,
+  "status": "awaiting two independent human annotators",
+  "sampling": "deterministic hashed round-robin over year, star-proxy class, confidence band, prediction and NMF topic",
+  "blinding": "model outputs, ratings, dates and source identifiers hidden; do not show sampling key to annotators",
+  "not_expert_ground_truth": true
+}

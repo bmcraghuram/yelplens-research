@@ -1,0 +1,5 @@
+{
+  "status": "passed",
+  "actual_real_review_predictions_checked": 3,
+  "scope": "noneditable independent installation reloaded saved partial adaptation checkpoint and reproduced actual argmax predictions; no test labels used for fitting"
+}

@@ -1,0 +1,164 @@
+{
+  "selections": {
+    "history": "ridge:1",
+    "topics": "ridge:10",
+    "contextual_sentiment": "elastic:0.001",
+    "nlp_uncertainty": "ridge:10",
+    "nlp_drift": "ridge:10"
+  },
+  "development_trials": [
+    {
+      "feature_group": "history",
+      "learner": "ridge:1",
+      "development_mae": 0.16586547490778886
+    },
+    {
+      "feature_group": "history",
+      "learner": "ridge:10",
+      "development_mae": 0.16604095129207755
+    },
+    {
+      "feature_group": "history",
+      "learner": "ridge:100",
+      "development_mae": 0.1682606515444195
+    },
+    {
+      "feature_group": "history",
+      "learner": "elastic:0.001",
+      "development_mae": 0.1660065256754391
+    },
+    {
+      "feature_group": "history",
+      "learner": "elastic:0.01",
+      "development_mae": 0.16770159216092942
+    },
+    {
+      "feature_group": "history",
+      "learner": "histogram",
+      "development_mae": 0.17568637375450447
+    },
+    {
+      "feature_group": "topics",
+      "learner": "ridge:1",
+      "development_mae": 0.16431604201906136
+    },
+    {
+      "feature_group": "topics",
+      "learner": "ridge:10",
+      "development_mae": 0.16409111631336915
+    },
+    {
+      "feature_group": "topics",
+      "learner": "ridge:100",
+      "development_mae": 0.16559828488565018
+    },
+    {
+      "feature_group": "topics",
+      "learner": "elastic:0.001",
+      "development_mae": 0.1642122171593341
+    },
+    {
+      "feature_group": "topics",
+      "learner": "elastic:0.01",
+      "development_mae": 0.16574589439832904
+    },
+    {
+      "feature_group": "topics",
+      "learner": "histogram",
+      "development_mae": 0.1722075793489568
+    },
+    {
+      "feature_group": "contextual_sentiment",
+      "learner": "ridge:1",
+      "development_mae": 0.16403937724285508
+    },
+    {
+      "feature_group": "contextual_sentiment",
+      "learner": "ridge:10",
+      "development_mae": 0.16394711384692326
+    },
+    {
+      "feature_group": "contextual_sentiment",
+      "learner": "ridge:100",
+      "development_mae": 0.16632725567065007
+    },
+    {
+      "feature_group": "contextual_sentiment",
+      "learner": "elastic:0.001",
+      "development_mae": 0.1638748187113546
+    },
+    {
+      "feature_group": "contextual_sentiment",
+      "learner": "elastic:0.01",
+      "development_mae": 0.16507589030372086
+    },
+    {
+      "feature_group": "contextual_sentiment",
+      "learner": "histogram",
+      "development_mae": 0.17504776983925935
+    },
+    {
+      "feature_group": "nlp_uncertainty",
+      "learner": "ridge:1",
+      "development_mae": 0.16433795267386314
+    },
+    {
+      "feature_group": "nlp_uncertainty",
+      "learner": "ridge:10",
+      "development_mae": 0.1634707127603232
+    },
+    {
+      "feature_group": "nlp_uncertainty",
+      "learner": "ridge:100",
+      "development_mae": 0.16459253572798357
+    },
+    {
+      "feature_group": "nlp_uncertainty",
+      "learner": "elastic:0.001",
+      "development_mae": 0.1639064291806851
+    },
+    {
+      "feature_group": "nlp_uncertainty",
+      "learner": "elastic:0.01",
+      "development_mae": 0.16482079049489257
+    },
+    {
+      "feature_group": "nlp_uncertainty",
+      "learner": "histogram",
+      "development_mae": 0.17159944030223448
+    },
+    {
+      "feature_group": "nlp_drift",
+      "learner": "ridge:1",
+      "development_mae": 0.16518012986942132
+    },
+    {
+      "feature_group": "nlp_drift",
+      "learner": "ridge:10",
+      "development_mae": 0.16432148100995858
+    },
+    {
+      "feature_group": "nlp_drift",
+      "learner": "ridge:100",
+      "development_mae": 0.16536020441111507
+    },
+    {
+      "feature_group": "nlp_drift",
+      "learner": "elastic:0.001",
+      "development_mae": 0.16458300996959913
+    },
+    {
+      "feature_group": "nlp_drift",
+      "learner": "elastic:0.01",
+      "development_mae": 0.16537192645144627
+    },
+    {
+      "feature_group": "nlp_drift",
+      "learner": "histogram",
+      "development_mae": 0.1731992889576131
+    }
+  ],
+  "development_outcome_year": 2020,
+  "test_outcome_year": 2021,
+  "selected_before_test_results": true
+}

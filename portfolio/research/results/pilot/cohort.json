@@ -1,0 +1,85 @@
+{
+  "stage": "pilot",
+  "requested": 3000,
+  "sampled_before_near_screen": 3000,
+  "retained": 3000,
+  "restaurants": 387,
+  "cities": 8,
+  "date_min": "2015-01-01 01:24:28",
+  "date_max": "2020-12-31 12:34:41",
+  "conditional_review_inclusion_probability": 0.07659118180193521,
+  "business_selection_probability": 0.22463496817671283,
+  "selected_business_eligible_reviews": 39169,
+  "businesses_selected": 600,
+  "source_eligible_businesses": 2671,
+  "fingerprint": "d1ec12580eb960acd9e5a748fed225d63c9d187329f43ec300f0269ae1f9b8e7",
+  "splits": [
+    {
+      "split": "calibration",
+      "unseen": false,
+      "n": 439
+    },
+    {
+      "split": "calibration",
+      "unseen": true,
+      "n": 92
+    },
+    {
+      "split": "development",
+      "unseen": false,
+      "n": 515
+    },
+    {
+      "split": "development",
+      "unseen": true,
+      "n": 132
+    },
+    {
+      "split": "test",
+      "unseen": false,
+      "n": 322
+    },
+    {
+      "split": "test",
+      "unseen": true,
+      "n": 69
+    },
+    {
+      "split": "train",
+      "unseen": false,
+      "n": 1169
+    },
+    {
+      "split": "train",
+      "unseen": true,
+      "n": 262
+    }
+  ],
+  "near_duplicates": {
+    "candidate_comparisons": 125,
+    "matches": [],
+    "threshold": 0.85,
+    "screening": "16 xor-MinHash signatures, 8 bands, last 100 candidates per band; approximate and incomplete",
+    "cross_split_removed": 0
+  },
+  "low_ascii_ratio_count": 0,
+  "language_audit": "ASCII-letter heuristic only; not validated language identification",
+  "explicit_rating_count": 124,
+  "rating_distribution": {
+    "1": 404,
+    "2": 289,
+    "3": 311,
+    "4": 651,
+    "5": 1345
+  },
+  "city_distribution": {
+    "Tucson": 2807,
+    "Oro Valley": 103,
+    "Marana": 34,
+    "Vail": 25,
+    "Green Valley": 11,
+    "Sahuarita": 10,
+    "Catalina": 9,
+    "Valencia West": 1
+  }
+}

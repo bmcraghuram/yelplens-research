@@ -1,0 +1,259 @@
+{
+  "per_model_intervals": [
+    {
+      "model": "char_logistic",
+      "group": "temporal",
+      "n": 3003,
+      "restaurants": 284,
+      "macro_f1": 0.6756888548537567,
+      "cluster_ci95": [
+        0.6525176733188739,
+        0.6978792290817286
+      ]
+    },
+    {
+      "model": "char_logistic",
+      "group": "unseen",
+      "n": 814,
+      "restaurants": 73,
+      "macro_f1": 0.7110899092560604,
+      "cluster_ci95": [
+        0.6647267825508015,
+        0.7613375711927151
+      ]
+    },
+    {
+      "model": "contextual_logistic",
+      "group": "temporal",
+      "n": 3003,
+      "restaurants": 284,
+      "macro_f1": 0.6704412688074824,
+      "cluster_ci95": [
+        0.6496144252650766,
+        0.6919765134076067
+      ]
+    },
+    {
+      "model": "contextual_logistic",
+      "group": "unseen",
+      "n": 814,
+      "restaurants": 73,
+      "macro_f1": 0.64716143703351,
+      "cluster_ci95": [
+        0.5981613985112951,
+        0.7139455477609921
+      ]
+    },
+    {
+      "model": "contextual_mlp",
+      "group": "temporal",
+      "n": 3003,
+      "restaurants": 284,
+      "macro_f1": 0.6650856621221813,
+      "cluster_ci95": [
+        0.6420152840657168,
+        0.689059170213377
+      ]
+    },
+    {
+      "model": "contextual_mlp",
+      "group": "unseen",
+      "n": 814,
+      "restaurants": 73,
+      "macro_f1": 0.6608727380685452,
+      "cluster_ci95": [
+        0.6110696487796092,
+        0.71694825460366
+      ]
+    },
+    {
+      "model": "contextual_svm",
+      "group": "temporal",
+      "n": 3003,
+      "restaurants": 284,
+      "macro_f1": 0.6307889344716466,
+      "cluster_ci95": [
+        0.6102764135675254,
+        0.6521396162478986
+      ]
+    },
+    {
+      "model": "contextual_svm",
+      "group": "unseen",
+      "n": 814,
+      "restaurants": 73,
+      "macro_f1": 0.6336893847615395,
+      "cluster_ci95": [
+        0.585080559493324,
+        0.6980838560005328
+      ]
+    },
+    {
+      "model": "fusion_logistic",
+      "group": "temporal",
+      "n": 3003,
+      "restaurants": 284,
+      "macro_f1": 0.7265737418955824,
+      "cluster_ci95": [
+        0.7032122095754213,
+        0.7480204341085309
+      ]
+    },
+    {
+      "model": "fusion_logistic",
+      "group": "unseen",
+      "n": 814,
+      "restaurants": 73,
+      "macro_f1": 0.7349003699941731,
+      "cluster_ci95": [
+        0.6871231907606101,
+        0.7889205472716249
+      ]
+    },
+    {
+      "model": "majority",
+      "group": "temporal",
+      "n": 3003,
+      "restaurants": 284,
+      "macro_f1": 0.2615675165250236,
+      "cluster_ci95": [
+        0.25148659457103534,
+        0.2703684478718821
+      ]
+    },
+    {
+      "model": "majority",
+      "group": "unseen",
+      "n": 814,
+      "restaurants": 73,
+      "macro_f1": 0.26558265582655827,
+      "cluster_ci95": [
+        0.25012792000492395,
+        0.2790501899942339
+      ]
+    },
+    {
+      "model": "vader",
+      "group": "temporal",
+      "n": 3003,
+      "restaurants": 284,
+      "macro_f1": 0.526220984106866,
+      "cluster_ci95": [
+        0.5081662429929069,
+        0.5440449685674393
+      ]
+    },
+    {
+      "model": "vader",
+      "group": "unseen",
+      "n": 814,
+      "restaurants": 73,
+      "macro_f1": 0.5359977148365599,
+      "cluster_ci95": [
+        0.5052492151403615,
+        0.569630822097125
+      ]
+    },
+    {
+      "model": "word_logistic",
+      "group": "temporal",
+      "n": 3003,
+      "restaurants": 284,
+      "macro_f1": 0.708010128332222,
+      "cluster_ci95": [
+        0.6853771466481722,
+        0.7301040106976752
+      ]
+    },
+    {
+      "model": "word_logistic",
+      "group": "unseen",
+      "n": 814,
+      "restaurants": 73,
+      "macro_f1": 0.7302397530709953,
+      "cluster_ci95": [
+        0.6822478477379719,
+        0.7870094079002065
+      ]
+    },
+    {
+      "model": "word_nb",
+      "group": "temporal",
+      "n": 3003,
+      "restaurants": 284,
+      "macro_f1": 0.6099091053614517,
+      "cluster_ci95": [
+        0.5954875313648078,
+        0.6241871915174766
+      ]
+    },
+    {
+      "model": "word_nb",
+      "group": "unseen",
+      "n": 814,
+      "restaurants": 73,
+      "macro_f1": 0.6032661105831837,
+      "cluster_ci95": [
+        0.5777645453722845,
+        0.6399440056706407
+      ]
+    },
+    {
+      "model": "word_svm",
+      "group": "temporal",
+      "n": 3003,
+      "restaurants": 284,
+      "macro_f1": 0.6772535716149752,
+      "cluster_ci95": [
+        0.6554430371346333,
+        0.7020187794923425
+      ]
+    },
+    {
+      "model": "word_svm",
+      "group": "unseen",
+      "n": 814,
+      "restaurants": 73,
+      "macro_f1": 0.6899635922892405,
+      "cluster_ci95": [
+        0.6477432297397824,
+        0.7370260535728957
+      ]
+    }
+  ],
+  "temporal_changes": [
+    {
+      "model": "contextual_logistic",
+      "test_minus_development_macro_f1": 0.020815467934620857,
+      "cluster_ci95": [
+        -0.007991314606480018,
+        0.048767486038507085
+      ],
+      "restaurants_union": 346,
+      "replicates": 1000,
+      "interpretation": "Paired restaurant multiplicities across distinct time-window review sets; not identical-review pairing."
+    },
+    {
+      "model": "word_logistic",
+      "test_minus_development_macro_f1": -0.0071719622408114025,
+      "cluster_ci95": [
+        -0.03925184109804121,
+        0.026259558838249725
+      ],
+      "restaurants_union": 346,
+      "replicates": 1000,
+      "interpretation": "Paired restaurant multiplicities across distinct time-window review sets; not identical-review pairing."
+    }
+  ],
+  "primary_time_block_sensitivity": {
+    "circular_month_block_length": 3,
+    "observed_months": 12,
+    "replicates": 1000,
+    "difference_ci95": [
+      -0.06469553131123426,
+      -0.011014575852117821
+    ],
+    "caveat": "Few temporal blocks; circular endpoint assumption and no simultaneous restaurant clustering. Sensitivity, not a definitive test."
+  },
+  "interpretation": "Restaurant intervals condition on the sampled cohort and fixed fitted model. Two-stage population sampling uncertainty and regional shocks are not fully accounted for."
+}

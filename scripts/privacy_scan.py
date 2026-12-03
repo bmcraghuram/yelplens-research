@@ -4,7 +4,7 @@ import argparse
 import json
 import re
 import subprocess
-from yelplens.common import ROOT,write_json
+from yelplens.common import ROOT,write_json,read_json,filehash
 
 def git(*args):
     return subprocess.check_output(['git','-c',f'safe.directory={ROOT.as_posix()}',*args],cwd=ROOT)
@@ -25,7 +25,15 @@ def main():
         'aws_access_key':re.compile(r'(?:AKIA|ASIA)[A-Z0-9]{16}'),
         'real_looking_record_id':re.compile(r'''["'](?:review_id|user_id)["']\s*:\s*["'][A-Za-z0-9_-]{22}["']''')}
     findings=[]
+    portfolio=ROOT/'runs/portfolio_upload_manifest.json'
+    permitted={}
+    if portfolio.exists():
+        manifest=read_json(portfolio)
+        if manifest.get('privacy_scan',{}).get('status')=='passed':permitted={r['path']:r['sha256'] for r in manifest['files']}
     for name in paths:
+        if name.startswith('portfolio/'):
+            if permitted.get(name)==filehash(ROOT/name):continue
+            findings.append({'file':name,'reason':'unreviewed portfolio copy or changed content'});continue
         if any(name.startswith(p) for p in forbidden) or Path(name).suffix in prohibited_suffix:
             findings.append({'file':name,'reason':'restricted artifact path/type'});continue
         raw=(ROOT/name).read_bytes() if args.working_tree else git('show',':'+name)

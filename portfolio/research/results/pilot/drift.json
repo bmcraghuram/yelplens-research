@@ -1,0 +1,421 @@
+{
+  "reference": "development/2019 seen businesses",
+  "method": "64-dimensional fixed RBF random Fourier features; gamma .5; seed42; deterministic <=500 per window; biased MMD squared",
+  "interpretation": "Distribution differences alone do not establish concept drift or pandemic causality. Intervals are descriptive, not null significance tests.",
+  "timeline": [
+    {
+      "quarter": "2015Q1",
+      "n": 104,
+      "restaurants": 76,
+      "matched_mmd_n_per_window": "104",
+      "rating_js": 0.007352217992336539,
+      "topic_js": 0.013654658519226705,
+      "centroid_cosine_distance": 0.013041913509368896,
+      "rff_mmd2": 0.008309034630656242,
+      "rff_mmd2_cluster_ci95": [
+        0.010866813960212133,
+        0.02649971174686998
+      ],
+      "mean_words": 103.49038461538461,
+      "prediction_error": 0.17307692307692307,
+      "mean_confidence": 0.8006342649459839
+    },
+    {
+      "quarter": "2015Q2",
+      "n": 107,
+      "restaurants": 78,
+      "matched_mmd_n_per_window": "107",
+      "rating_js": 0.0003659742091638721,
+      "topic_js": 0.006584294002905813,
+      "centroid_cosine_distance": 0.01096034049987793,
+      "rff_mmd2": 0.006981885991990566,
+      "rff_mmd2_cluster_ci95": [
+        0.009969044393922898,
+        0.02439998084842083
+      ],
+      "mean_words": 100.99065420560747,
+      "prediction_error": 0.19626168224299065,
+      "mean_confidence": 0.8260775208473206
+    },
+    {
+      "quarter": "2015Q3",
+      "n": 110,
+      "restaurants": 74,
+      "matched_mmd_n_per_window": "110",
+      "rating_js": 0.001370577645024073,
+      "topic_js": 0.006511112153560638,
+      "centroid_cosine_distance": 0.009628534317016602,
+      "rff_mmd2": 0.00795983150601387,
+      "rff_mmd2_cluster_ci95": [
+        0.011179700212790227,
+        0.02568662347062477
+      ],
+      "mean_words": 110.15454545454546,
+      "prediction_error": 0.2,
+      "mean_confidence": 0.8227941989898682
+    },
+    {
+      "quarter": "2015Q4",
+      "n": 92,
+      "restaurants": 68,
+      "matched_mmd_n_per_window": "92",
+      "rating_js": 0.0008198165558767098,
+      "topic_js": 0.017681295845831585,
+      "centroid_cosine_distance": 0.011616706848144531,
+      "rff_mmd2": 0.00886079017072916,
+      "rff_mmd2_cluster_ci95": [
+        0.012391569059060137,
+        0.03086021285433069
+      ],
+      "mean_words": 116.42391304347827,
+      "prediction_error": 0.11956521739130435,
+      "mean_confidence": 0.7792454361915588
+    },
+    {
+      "quarter": "2016Q1",
+      "n": 120,
+      "restaurants": 72,
+      "matched_mmd_n_per_window": "120",
+      "rating_js": 0.00414449097576671,
+      "topic_js": 0.01120665127446431,
+      "centroid_cosine_distance": 0.011996150016784668,
+      "rff_mmd2": 0.00826263427734375,
+      "rff_mmd2_cluster_ci95": [
+        0.01039351875285723,
+        0.024319861300805615
+      ],
+      "mean_words": 100.19166666666666,
+      "prediction_error": 0.11666666666666667,
+      "mean_confidence": 0.8258947730064392
+    },
+    {
+      "quarter": "2016Q2",
+      "n": 150,
+      "restaurants": 95,
+      "matched_mmd_n_per_window": "150",
+      "rating_js": 0.004802554170965317,
+      "topic_js": 0.016872598874816187,
+      "centroid_cosine_distance": 0.010134696960449219,
+      "rff_mmd2": 0.005676640197634697,
+      "rff_mmd2_cluster_ci95": [
+        0.007996096138461533,
+        0.017809799055269755
+      ],
+      "mean_words": 99.23333333333333,
+      "prediction_error": 0.12666666666666668,
+      "mean_confidence": 0.799362063407898
+    },
+    {
+      "quarter": "2016Q3",
+      "n": 107,
+      "restaurants": 67,
+      "matched_mmd_n_per_window": "107",
+      "rating_js": 0.0014238740873591378,
+      "topic_js": 0.007115054222762147,
+      "centroid_cosine_distance": 0.012144029140472412,
+      "rff_mmd2": 0.00565608823671937,
+      "rff_mmd2_cluster_ci95": [
+        0.008861691391627617,
+        0.02335809162089178
+      ],
+      "mean_words": 92.23364485981308,
+      "prediction_error": 0.14018691588785046,
+      "mean_confidence": 0.8223232626914978
+    },
+    {
+      "quarter": "2016Q4",
+      "n": 128,
+      "restaurants": 88,
+      "matched_mmd_n_per_window": "128",
+      "rating_js": 0.001812358027929468,
+      "topic_js": 0.009147468276700535,
+      "centroid_cosine_distance": 0.009908616542816162,
+      "rff_mmd2": 0.006689463742077351,
+      "rff_mmd2_cluster_ci95": [
+        0.009123512288650926,
+        0.020732581653089048
+      ],
+      "mean_words": 95.0703125,
+      "prediction_error": 0.140625,
+      "mean_confidence": 0.816918671131134
+    },
+    {
+      "quarter": "2017Q1",
+      "n": 119,
+      "restaurants": 85,
+      "matched_mmd_n_per_window": "119",
+      "rating_js": 0.006857385693626685,
+      "topic_js": 0.01366025554438596,
+      "centroid_cosine_distance": 0.013944625854492188,
+      "rff_mmd2": 0.008854027837514877,
+      "rff_mmd2_cluster_ci95": [
+        0.010336100359463205,
+        0.027029556944554556
+      ],
+      "mean_words": 88.90756302521008,
+      "prediction_error": 0.17647058823529413,
+      "mean_confidence": 0.8081679344177246
+    },
+    {
+      "quarter": "2017Q2",
+      "n": 144,
+      "restaurants": 102,
+      "matched_mmd_n_per_window": "144",
+      "rating_js": 0.0059068437259604195,
+      "topic_js": 0.010624599230090856,
+      "centroid_cosine_distance": 0.009813249111175537,
+      "rff_mmd2": 0.010077696293592453,
+      "rff_mmd2_cluster_ci95": [
+        0.010546586437052016,
+        0.024298285674060477
+      ],
+      "mean_words": 87.11805555555556,
+      "prediction_error": 0.1736111111111111,
+      "mean_confidence": 0.8184053897857666
+    },
+    {
+      "quarter": "2017Q3",
+      "n": 127,
+      "restaurants": 84,
+      "matched_mmd_n_per_window": "127",
+      "rating_js": 0.01158619567775686,
+      "topic_js": 0.013534273189054986,
+      "centroid_cosine_distance": 0.012366831302642822,
+      "rff_mmd2": 0.008865593001246452,
+      "rff_mmd2_cluster_ci95": [
+        0.010833620424661778,
+        0.02409767726432535
+      ],
+      "mean_words": 94.73228346456693,
+      "prediction_error": 0.2047244094488189,
+      "mean_confidence": 0.7941603064537048
+    },
+    {
+      "quarter": "2017Q4",
+      "n": 123,
+      "restaurants": 89,
+      "matched_mmd_n_per_window": "123",
+      "rating_js": 0.006120538870278575,
+      "topic_js": 0.005899622072185949,
+      "centroid_cosine_distance": 0.011192142963409424,
+      "rff_mmd2": 0.006514269858598709,
+      "rff_mmd2_cluster_ci95": [
+        0.009248353653247639,
+        0.020269884356943445
+      ],
+      "mean_words": 100.869918699187,
+      "prediction_error": 0.15447154471544716,
+      "mean_confidence": 0.8096200227737427
+    },
+    {
+      "quarter": "2018Q1",
+      "n": 181,
+      "restaurants": 97,
+      "matched_mmd_n_per_window": "181",
+      "rating_js": 0.001063185881758825,
+      "topic_js": 0.006793642453858645,
+      "centroid_cosine_distance": 0.004018664360046387,
+      "rff_mmd2": 0.0040172189474105835,
+      "rff_mmd2_cluster_ci95": [
+        0.004786094610130213,
+        0.012051360074866686
+      ],
+      "mean_words": 93.02209944751381,
+      "prediction_error": 0.20994475138121546,
+      "mean_confidence": 0.8437628746032715
+    },
+    {
+      "quarter": "2018Q2",
+      "n": 188,
+      "restaurants": 110,
+      "matched_mmd_n_per_window": "188",
+      "rating_js": 0.0006382908681296259,
+      "topic_js": 0.0020406478391535457,
+      "centroid_cosine_distance": 0.0033066272735595703,
+      "rff_mmd2": 0.003377891145646572,
+      "rff_mmd2_cluster_ci95": [
+        0.004305376968677292,
+        0.009851748724775861
+      ],
+      "mean_words": 86.27659574468085,
+      "prediction_error": 0.19148936170212766,
+      "mean_confidence": 0.8362987637519836
+    },
+    {
+      "quarter": "2018Q3",
+      "n": 139,
+      "restaurants": 95,
+      "matched_mmd_n_per_window": "139",
+      "rating_js": 0.0010322584198069879,
+      "topic_js": 0.008429243811973243,
+      "centroid_cosine_distance": 0.0065857768058776855,
+      "rff_mmd2": 0.0035842584911733866,
+      "rff_mmd2_cluster_ci95": [
+        0.005622714881454098,
+        0.01438841923381887
+      ],
+      "mean_words": 83.34532374100719,
+      "prediction_error": 0.17985611510791366,
+      "mean_confidence": 0.8160558342933655
+    },
+    {
+      "quarter": "2018Q4",
+      "n": 139,
+      "restaurants": 88,
+      "matched_mmd_n_per_window": "139",
+      "rating_js": 0.0026638049554164787,
+      "topic_js": 0.0058561629301679685,
+      "centroid_cosine_distance": 0.004828214645385742,
+      "rff_mmd2": 0.005062444601207972,
+      "rff_mmd2_cluster_ci95": [
+        0.006083206469827145,
+        0.015278600539673675
+      ],
+      "mean_words": 98.68345323741008,
+      "prediction_error": 0.12949640287769784,
+      "mean_confidence": 0.8537787795066833
+    },
+    {
+      "quarter": "2019Q1",
+      "n": 140,
+      "restaurants": 92,
+      "matched_mmd_n_per_window": "140",
+      "rating_js": 0.0031877840194146426,
+      "topic_js": 0.004340907561014764,
+      "centroid_cosine_distance": 0.008493244647979736,
+      "rff_mmd2": 0.006769978441298008,
+      "rff_mmd2_cluster_ci95": [
+        0.008869008902218381,
+        0.01961455628664461
+      ],
+      "mean_words": 78.86428571428571,
+      "prediction_error": 0.15714285714285714,
+      "mean_confidence": 0.8386380672454834
+    },
+    {
+      "quarter": "2019Q2",
+      "n": 131,
+      "restaurants": 88,
+      "matched_mmd_n_per_window": "131",
+      "rating_js": 0.0007289017502672778,
+      "topic_js": 0.004659306390498115,
+      "centroid_cosine_distance": 0.006506383419036865,
+      "rff_mmd2": 0.00600086897611618,
+      "rff_mmd2_cluster_ci95": [
+        0.008436817962185155,
+        0.020338737617863575
+      ],
+      "mean_words": 86.66412213740458,
+      "prediction_error": 0.15267175572519084,
+      "mean_confidence": 0.8493248820304871
+    },
+    {
+      "quarter": "2019Q3",
+      "n": 134,
+      "restaurants": 89,
+      "matched_mmd_n_per_window": "134",
+      "rating_js": 0.004786433097863384,
+      "topic_js": 0.002860790321101007,
+      "centroid_cosine_distance": 0.009857118129730225,
+      "rff_mmd2": 0.006308062933385372,
+      "rff_mmd2_cluster_ci95": [
+        0.008049341760077076,
+        0.02127706755104602
+      ],
+      "mean_words": 79.38059701492537,
+      "prediction_error": 0.15671641791044777,
+      "mean_confidence": 0.8245962262153625
+    },
+    {
+      "quarter": "2019Q4",
+      "n": 126,
+      "restaurants": 89,
+      "matched_mmd_n_per_window": "126",
+      "rating_js": 0.001907664617245369,
+      "topic_js": 0.009135434496648253,
+      "centroid_cosine_distance": 0.00924217700958252,
+      "rff_mmd2": 0.006707177963107824,
+      "rff_mmd2_cluster_ci95": [
+        0.00901343661499997,
+        0.021149667627273827
+      ],
+      "mean_words": 86.23809523809524,
+      "prediction_error": 0.20634920634920634,
+      "mean_confidence": 0.8197400569915771
+    },
+    {
+      "quarter": "2020Q1",
+      "n": 127,
+      "restaurants": 86,
+      "matched_mmd_n_per_window": "127",
+      "rating_js": 0.0067892802558835,
+      "topic_js": 0.018579197860681074,
+      "centroid_cosine_distance": 0.01172727346420288,
+      "rff_mmd2": 0.007692025974392891,
+      "rff_mmd2_cluster_ci95": [
+        0.01019607931473262,
+        0.021714240871709926
+      ],
+      "mean_words": 97.49606299212599,
+      "prediction_error": 0.2047244094488189,
+      "mean_confidence": 0.8280641436576843
+    },
+    {
+      "quarter": "2020Q2",
+      "n": 88,
+      "restaurants": 62,
+      "matched_mmd_n_per_window": "88",
+      "rating_js": 0.018781949211224183,
+      "topic_js": 0.018377396121644792,
+      "centroid_cosine_distance": 0.027975797653198242,
+      "rff_mmd2": 0.013754051178693771,
+      "rff_mmd2_cluster_ci95": [
+        0.015168431633677766,
+        0.04042061173866618
+      ],
+      "mean_words": 75.22727272727273,
+      "prediction_error": 0.11363636363636363,
+      "mean_confidence": 0.8482545614242554
+    },
+    {
+      "quarter": "2020Q3",
+      "n": 101,
+      "restaurants": 72,
+      "matched_mmd_n_per_window": "101",
+      "rating_js": 0.010490179859837521,
+      "topic_js": 0.020560727335986833,
+      "centroid_cosine_distance": 0.018123626708984375,
+      "rff_mmd2": 0.011090049520134926,
+      "rff_mmd2_cluster_ci95": [
+        0.013718962026701574,
+        0.03010409385394901
+      ],
+      "mean_words": 77.02970297029702,
+      "prediction_error": 0.12871287128712872,
+      "mean_confidence": 0.8271639943122864
+    },
+    {
+      "quarter": "2020Q4",
+      "n": 75,
+      "restaurants": 52,
+      "matched_mmd_n_per_window": "75",
+      "rating_js": 0.00523887371505731,
+      "topic_js": 0.03262071881269908,
+      "centroid_cosine_distance": 0.019449830055236816,
+      "rff_mmd2": 0.011614867486059666,
+      "rff_mmd2_cluster_ci95": [
+        0.015654159740828136,
+        0.03756466181956639
+      ],
+      "mean_words": 80.97333333333333,
+      "prediction_error": 0.22666666666666666,
+      "mean_confidence": 0.8199090361595154
+    }
+  ],
+  "not_executed": [
+    "time-block inference",
+    "matched-season sensitivity",
+    "composition-adjusted drift",
+    "formal drift null tests"
+  ]
+}

@@ -1,0 +1,19 @@
+# Mathematical foundations
+
+Let reviews i have text x_i, restaurant g_i, date t_i and noisy rating proxy y_i∈{0,1,2}. Text-only classifiers never receive the generating star rating as a feature.
+
+TF-IDF uses term frequency times inverse document frequency, fitted only on training documents. The sklearn implementation uses smoothed IDF log((1+n)/(1+df))+1, optional sublinear tf=1+log(tf), and L2 row normalization. Logistic Regression estimates softmax(Wx+b) with regularized cross-entropy; linear SVM minimizes a margin-based objective. Multinomial Naive Bayes sums class-conditional log term likelihoods under conditional independence. Different assumptions justify empirical comparison rather than presumed superiority.
+
+Attention maps token representations to softmax(QKᵀ/√d_k + mask)V. A pretrained BERT encoder combines multihead attention, feed-forward layers, residuals and normalization. MiniLM uses a smaller distilled architecture; no encoder is trained from scratch here. Sentence vectors use an attention-mask weighted mean of token states, followed by division by their L2 norm. Truncation limits context and can systematically affect long or mixed reviews.
+
+LDA assumes a document-topic mixture θ and topic-word distributions β; token topics generate words. NMF approximates nonnegative term-document matrix V≈WH. Topic number, vocabulary and initialization affect interpretability. c-TF-IDF aggregates cluster documents, normalizes cluster term counts and downweights common terms; clustering is not semantic truth. Hungarian matching minimizes global assignment cost across topic similarity matrices, with thresholds needed to allow unmatched topics.
+
+For discrete distributions P,Q and M=(P+Q)/2, JS(P,Q)=½KL(P‖M)+½KL(Q‖M). With base2 logs it lies in[0,1]. The implemented scipy Jensen–Shannon distance is squared to recover divergence. Centroid cosine distance is1−(μ_P·μ_Q)/(‖μ_P‖‖μ_Q‖). MMD² measures squared distance between expected kernel features. The implementation approximates an RBF kernel with64 fixed random Fourier features and uses ‖meanφ(X)−meanφ(Y)‖². This biased descriptive estimate is not a concept-drift test by itself.
+
+Temperature calibration uses p_T=softmax(z/T), T>0, fitted by calibration-set NLL. For log-probability inputs it rescales odds while preserving argmax; SVM-margin multinomial calibration may change decisions. NLL=−(1/n)Σlog p_i,y_i; multiclass Brier=(1/n)Σ_iΣ_k(p_ik−1[y_i=k])². The Brier convention here is not divided by number of classes. ECE sums bin mass times absolute confidence–accuracy difference and depends on binning. Calibration across time is not guaranteed.
+
+For confusion matrix C, class F1_k=2C_kk/(Σ_jC_kj+Σ_jC_jk), with zero-denominator convention0. Macro-F1 averages the three class values. Selective coverage is the accepted fraction; selective risk is accepted error fraction. A risk–coverage curve ranks by confidence and is an evaluation curve, not a permission to choose thresholds using final labels. Maximum probability, entropy−Σp log p and top-two margin capture related but different uncertainty notions; only the first is currently evaluated in code.
+
+Restaurant bootstrap draws restaurant IDs with replacement and repeats all their reviews. Paired models use identical draw multiplicities; repeated seeds are not new observations. Efficiently summing per-restaurant confusion matrices reproduces review-level rescoring. Holm orders m p-values and compares ordered p_(j) withα/(m−j+1), controlling familywise error under valid constituent tests. Bootstrap assumptions can fail under shared shocks, few clusters or cross-reviewer dependence.
+
+Forecasting at origin q uses only features throughq and training labels whose entire horizon is observed byq. Exact calendar adjacency is essential: next observed review quarter may be later thanq+1. An improved retrospective review-outcome forecast does not establish an intervention effect or financial benefit.

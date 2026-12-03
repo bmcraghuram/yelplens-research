@@ -1,0 +1,19 @@
+{
+  "selected": 106,
+  "strategy": "up to25 hash-selected cases per rating-derived class x word-logistic error stratum",
+  "human_annotations": 0,
+  "agreement": null,
+  "taxonomy": [
+    "sarcasm",
+    "negation",
+    "mixed sentiment",
+    "rating-text disagreement",
+    "long review",
+    "short ambiguous",
+    "multiple concerns",
+    "unfamiliar vocabulary",
+    "temporal context",
+    "context truncation"
+  ],
+  "warning": "Two annotators must receive separate blank copies; agreement only after genuine independent annotation."
+}

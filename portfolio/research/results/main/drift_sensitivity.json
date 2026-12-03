@@ -1,0 +1,273 @@
+{
+  "controls": [
+    {
+      "reference": "2019Q1",
+      "target": "2020Q1",
+      "control": "matched_size",
+      "n_each": 200,
+      "centroid_cosine": 0.014200568199157715,
+      "rff_mmd2": 0.005696440115571022
+    },
+    {
+      "reference": "2019Q1",
+      "target": "2020Q1",
+      "control": "persistent_businesses",
+      "n_each": 200,
+      "centroid_cosine": 0.013612926006317139,
+      "rff_mmd2": 0.007704561576247215
+    },
+    {
+      "reference": "2019Q1",
+      "target": "2020Q1",
+      "control": "matched_rating_class_sizes",
+      "n_each": 180,
+      "centroid_cosine": 0.011250436305999756,
+      "rff_mmd2": 0.005795826204121113
+    },
+    {
+      "reference": "2019Q2",
+      "target": "2020Q2",
+      "control": "matched_size",
+      "n_each": 200,
+      "centroid_cosine": 0.02280735969543457,
+      "rff_mmd2": 0.0075443703681230545
+    },
+    {
+      "reference": "2019Q2",
+      "target": "2020Q2",
+      "control": "persistent_businesses",
+      "n_each": 200,
+      "centroid_cosine": 0.028264224529266357,
+      "rff_mmd2": 0.012239791452884674
+    },
+    {
+      "reference": "2019Q2",
+      "target": "2020Q2",
+      "control": "matched_rating_class_sizes",
+      "n_each": 166,
+      "centroid_cosine": 0.024295330047607422,
+      "rff_mmd2": 0.011279105208814144
+    },
+    {
+      "reference": "2019Q3",
+      "target": "2020Q3",
+      "control": "matched_size",
+      "n_each": 200,
+      "centroid_cosine": 0.014941096305847168,
+      "rff_mmd2": 0.006326589733362198
+    },
+    {
+      "reference": "2019Q3",
+      "target": "2020Q3",
+      "control": "persistent_businesses",
+      "n_each": 200,
+      "centroid_cosine": 0.013335168361663818,
+      "rff_mmd2": 0.004457167349755764
+    },
+    {
+      "reference": "2019Q3",
+      "target": "2020Q3",
+      "control": "matched_rating_class_sizes",
+      "n_each": 172,
+      "centroid_cosine": 0.01789015531539917,
+      "rff_mmd2": 0.009174397215247154
+    },
+    {
+      "reference": "2019Q4",
+      "target": "2020Q4",
+      "control": "matched_size",
+      "n_each": 200,
+      "centroid_cosine": 0.011107087135314941,
+      "rff_mmd2": 0.00437531340867281
+    },
+    {
+      "reference": "2019Q4",
+      "target": "2020Q4",
+      "control": "persistent_businesses",
+      "n_each": 200,
+      "centroid_cosine": 0.015007078647613525,
+      "rff_mmd2": 0.006682642735540867
+    },
+    {
+      "reference": "2019Q4",
+      "target": "2020Q4",
+      "control": "matched_rating_class_sizes",
+      "n_each": 176,
+      "centroid_cosine": 0.023088037967681885,
+      "rff_mmd2": 0.007474171929061413
+    },
+    {
+      "reference": "2019Q1",
+      "target": "2021Q1",
+      "control": "matched_size",
+      "n_each": 200,
+      "centroid_cosine": 0.01664632558822632,
+      "rff_mmd2": 0.005988653749227524
+    },
+    {
+      "reference": "2019Q1",
+      "target": "2021Q1",
+      "control": "persistent_businesses",
+      "n_each": 200,
+      "centroid_cosine": 0.022509634494781494,
+      "rff_mmd2": 0.0076129622757434845
+    },
+    {
+      "reference": "2019Q1",
+      "target": "2021Q1",
+      "control": "matched_rating_class_sizes",
+      "n_each": 180,
+      "centroid_cosine": 0.014413952827453613,
+      "rff_mmd2": 0.0063667306676507
+    },
+    {
+      "reference": "2019Q2",
+      "target": "2021Q2",
+      "control": "matched_size",
+      "n_each": 200,
+      "centroid_cosine": 0.010518848896026611,
+      "rff_mmd2": 0.004612604156136513
+    },
+    {
+      "reference": "2019Q2",
+      "target": "2021Q2",
+      "control": "persistent_businesses",
+      "n_each": 200,
+      "centroid_cosine": 0.00937885046005249,
+      "rff_mmd2": 0.005061756819486618
+    },
+    {
+      "reference": "2019Q2",
+      "target": "2021Q2",
+      "control": "matched_rating_class_sizes",
+      "n_each": 180,
+      "centroid_cosine": 0.015556693077087402,
+      "rff_mmd2": 0.006321385037153959
+    },
+    {
+      "reference": "2019Q3",
+      "target": "2021Q3",
+      "control": "matched_size",
+      "n_each": 200,
+      "centroid_cosine": 0.010442554950714111,
+      "rff_mmd2": 0.005570255219936371
+    },
+    {
+      "reference": "2019Q3",
+      "target": "2021Q3",
+      "control": "persistent_businesses",
+      "n_each": 200,
+      "centroid_cosine": 0.009098529815673828,
+      "rff_mmd2": 0.0049405149184167385
+    },
+    {
+      "reference": "2019Q3",
+      "target": "2021Q3",
+      "control": "matched_rating_class_sizes",
+      "n_each": 180,
+      "centroid_cosine": 0.008605659008026123,
+      "rff_mmd2": 0.0054802484810352325
+    },
+    {
+      "reference": "2019Q4",
+      "target": "2021Q4",
+      "control": "matched_size",
+      "n_each": 200,
+      "centroid_cosine": 0.009974300861358643,
+      "rff_mmd2": 0.004258471541106701
+    },
+    {
+      "reference": "2019Q4",
+      "target": "2021Q4",
+      "control": "persistent_businesses",
+      "n_each": 200,
+      "centroid_cosine": 0.012402117252349854,
+      "rff_mmd2": 0.0047648292966187
+    },
+    {
+      "reference": "2019Q4",
+      "target": "2021Q4",
+      "control": "matched_rating_class_sizes",
+      "n_each": 180,
+      "centroid_cosine": 0.009462535381317139,
+      "rff_mmd2": 0.005316676571965218
+    }
+  ],
+  "restaurant_signflip_tests": [
+    {
+      "reference": "2019Q1",
+      "target": "2020Q1",
+      "restaurants": 138,
+      "statistic": 0.0020144693553447723,
+      "paired_restaurant_signflip_p": 0.07392607392607392,
+      "replicates": 1000,
+      "holm_p": 0.2037962037962038
+    },
+    {
+      "reference": "2019Q2",
+      "target": "2020Q2",
+      "restaurants": 97,
+      "statistic": 0.005856149829924107,
+      "paired_restaurant_signflip_p": 0.000999000999000999,
+      "replicates": 1000,
+      "holm_p": 0.007992007992007992
+    },
+    {
+      "reference": "2019Q3",
+      "target": "2020Q3",
+      "restaurants": 97,
+      "statistic": 0.002949838526546955,
+      "paired_restaurant_signflip_p": 0.06793206793206794,
+      "replicates": 1000,
+      "holm_p": 0.2037962037962038
+    },
+    {
+      "reference": "2019Q4",
+      "target": "2020Q4",
+      "restaurants": 96,
+      "statistic": 0.0025450086686760187,
+      "paired_restaurant_signflip_p": 0.2057942057942058,
+      "replicates": 1000,
+      "holm_p": 0.2057942057942058
+    },
+    {
+      "reference": "2019Q1",
+      "target": "2021Q1",
+      "restaurants": 115,
+      "statistic": 0.0030815517529845238,
+      "paired_restaurant_signflip_p": 0.007992007992007992,
+      "replicates": 1000,
+      "holm_p": 0.03996003996003996
+    },
+    {
+      "reference": "2019Q2",
+      "target": "2021Q2",
+      "restaurants": 124,
+      "statistic": 0.003921134863048792,
+      "paired_restaurant_signflip_p": 0.000999000999000999,
+      "replicates": 1000,
+      "holm_p": 0.007992007992007992
+    },
+    {
+      "reference": "2019Q3",
+      "target": "2021Q3",
+      "restaurants": 94,
+      "statistic": 0.003764295717701316,
+      "paired_restaurant_signflip_p": 0.004995004995004995,
+      "replicates": 1000,
+      "holm_p": 0.02997002997002997
+    },
+    {
+      "reference": "2019Q4",
+      "target": "2021Q4",
+      "restaurants": 99,
+      "statistic": 0.0031743086874485016,
+      "paired_restaurant_signflip_p": 0.024975024975024976,
+      "replicates": 1000,
+      "holm_p": 0.0999000999000999
+    }
+  ],
+  "assumptions": "Within-restaurant paired feature differences must be sign-exchangeable under the null, and restaurants sufficiently independent. Shared regional/time shocks can violate this; matched season does not establish causality or conditional concept drift. Random-feature map and sampling rules are fixed before final outcomes.",
+  "weighting": "Sign-flip statistic weights persistent supported restaurants equally. Main centroid/MMD comparisons weight reviews.",
+  "scope": "exploratory sensitivity; no pandemic effect identification"
+}

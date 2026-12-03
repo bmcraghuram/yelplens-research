@@ -1,0 +1,7 @@
+# Research Limitations
+
+Owner-only local empirical report. Unpublished, AI-assisted, not peer reviewed. Sharing permission has not been established.
+
+Two additional contextual encoders and full BERTopic remain blocked; therefore the requested complete advanced benchmark is partial. Network sockets deny model acquisition, and no compatible external HDBSCAN wheel is locally available. No access restriction was bypassed.
+
+The source is an unlabeled snapshot throughJanuary2022, with Tucson-area concentration. Raw city spelling variants remain distinct. Rating-derived sentiment proxies are noisy, particularly three-star reviews. Cached pretrained-data overlap is not fully knowable. Review sampling, business selection, survivorship, review writing and platform participation can affect observed shifts. Main2021 is already inspected, so B/C are exploratory. A confirmation excludes Phase1 restaurants and reviews but shares era/geography, and does not screen all reviewer overlap as an independent sampling unit. Restaurant-cluster intervals do not address all cross-restaurant reviewer or calendar dependence. Topic coherence, matching and labels lack independent human validation. Small dev data and selected seeds can overfit model selection. Limited epochs and optimizer warnings preclude full-convergence claims. No expert annotation, deployment, revenue effect, algorithmic novelty, pandemic causality or PhD admission outcome is established.

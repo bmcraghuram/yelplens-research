@@ -1,0 +1,8 @@
+{
+  "protocol_sha256": "df740d5fe98645384287708e174f6d34f7ed34e73f02a67c528f192a5dd8270e",
+  "phase1_fingerprint": "dc580c16490848aaabfb8d02fc4354700666a05e60eedf39b22d34fd80fde383",
+  "cached_embeddings_sha256": "eab69302bb607175bc61a1c830200b0fa58a643e7b8c4b6468bf53847c7f0e57",
+  "parent_release": "450c7a93c5f50651201f572dddc814d418bdb12e",
+  "frozen_utc": "2026-12-03T21:58:00.660463+00:00",
+  "confirmation_outcomes_inspected": false
+}

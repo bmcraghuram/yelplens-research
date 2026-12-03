@@ -1,0 +1,679 @@
+{
+  "status": "executed",
+  "invalid_dates": 0,
+  "timeline": [
+    {
+      "month": "2015-01",
+      "checkins": 1244,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 232,
+      "per_fixed_restaurant": 2.3923076923076922,
+      "per_observed_restaurant": 5.362068965517241
+    },
+    {
+      "month": "2015-02",
+      "checkins": 1315,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 245,
+      "per_fixed_restaurant": 2.5288461538461537,
+      "per_observed_restaurant": 5.36734693877551
+    },
+    {
+      "month": "2015-03",
+      "checkins": 1467,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 255,
+      "per_fixed_restaurant": 2.8211538461538463,
+      "per_observed_restaurant": 5.752941176470588
+    },
+    {
+      "month": "2015-04",
+      "checkins": 1309,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 244,
+      "per_fixed_restaurant": 2.5173076923076922,
+      "per_observed_restaurant": 5.364754098360656
+    },
+    {
+      "month": "2015-05",
+      "checkins": 1272,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 226,
+      "per_fixed_restaurant": 2.4461538461538463,
+      "per_observed_restaurant": 5.628318584070796
+    },
+    {
+      "month": "2015-06",
+      "checkins": 1161,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 233,
+      "per_fixed_restaurant": 2.2326923076923078,
+      "per_observed_restaurant": 4.982832618025751
+    },
+    {
+      "month": "2015-07",
+      "checkins": 1216,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 228,
+      "per_fixed_restaurant": 2.3384615384615386,
+      "per_observed_restaurant": 5.333333333333333
+    },
+    {
+      "month": "2015-08",
+      "checkins": 1301,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 238,
+      "per_fixed_restaurant": 2.501923076923077,
+      "per_observed_restaurant": 5.466386554621849
+    },
+    {
+      "month": "2015-09",
+      "checkins": 1136,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 223,
+      "per_fixed_restaurant": 2.1846153846153844,
+      "per_observed_restaurant": 5.0941704035874436
+    },
+    {
+      "month": "2015-10",
+      "checkins": 1243,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 229,
+      "per_fixed_restaurant": 2.3903846153846153,
+      "per_observed_restaurant": 5.427947598253275
+    },
+    {
+      "month": "2015-11",
+      "checkins": 1083,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 212,
+      "per_fixed_restaurant": 2.082692307692308,
+      "per_observed_restaurant": 5.1084905660377355
+    },
+    {
+      "month": "2015-12",
+      "checkins": 1040,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 219,
+      "per_fixed_restaurant": 2.0,
+      "per_observed_restaurant": 4.748858447488584
+    },
+    {
+      "month": "2016-01",
+      "checkins": 1122,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 217,
+      "per_fixed_restaurant": 2.1576923076923076,
+      "per_observed_restaurant": 5.170506912442396
+    },
+    {
+      "month": "2016-02",
+      "checkins": 1092,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 217,
+      "per_fixed_restaurant": 2.1,
+      "per_observed_restaurant": 5.032258064516129
+    },
+    {
+      "month": "2016-03",
+      "checkins": 1183,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 225,
+      "per_fixed_restaurant": 2.275,
+      "per_observed_restaurant": 5.257777777777778
+    },
+    {
+      "month": "2016-04",
+      "checkins": 1267,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 231,
+      "per_fixed_restaurant": 2.4365384615384613,
+      "per_observed_restaurant": 5.484848484848484
+    },
+    {
+      "month": "2016-05",
+      "checkins": 1195,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 226,
+      "per_fixed_restaurant": 2.298076923076923,
+      "per_observed_restaurant": 5.287610619469026
+    },
+    {
+      "month": "2016-06",
+      "checkins": 1048,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 224,
+      "per_fixed_restaurant": 2.0153846153846153,
+      "per_observed_restaurant": 4.678571428571429
+    },
+    {
+      "month": "2016-07",
+      "checkins": 1111,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 228,
+      "per_fixed_restaurant": 2.1365384615384615,
+      "per_observed_restaurant": 4.87280701754386
+    },
+    {
+      "month": "2016-08",
+      "checkins": 1102,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 234,
+      "per_fixed_restaurant": 2.1192307692307693,
+      "per_observed_restaurant": 4.7094017094017095
+    },
+    {
+      "month": "2016-09",
+      "checkins": 997,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 221,
+      "per_fixed_restaurant": 1.9173076923076924,
+      "per_observed_restaurant": 4.51131221719457
+    },
+    {
+      "month": "2016-10",
+      "checkins": 1119,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 229,
+      "per_fixed_restaurant": 2.151923076923077,
+      "per_observed_restaurant": 4.88646288209607
+    },
+    {
+      "month": "2016-11",
+      "checkins": 904,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 221,
+      "per_fixed_restaurant": 1.7384615384615385,
+      "per_observed_restaurant": 4.090497737556561
+    },
+    {
+      "month": "2016-12",
+      "checkins": 939,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 217,
+      "per_fixed_restaurant": 1.8057692307692308,
+      "per_observed_restaurant": 4.3271889400921655
+    },
+    {
+      "month": "2017-01",
+      "checkins": 888,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 218,
+      "per_fixed_restaurant": 1.7076923076923076,
+      "per_observed_restaurant": 4.073394495412844
+    },
+    {
+      "month": "2017-02",
+      "checkins": 882,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 208,
+      "per_fixed_restaurant": 1.6961538461538461,
+      "per_observed_restaurant": 4.240384615384615
+    },
+    {
+      "month": "2017-03",
+      "checkins": 932,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 222,
+      "per_fixed_restaurant": 1.7923076923076924,
+      "per_observed_restaurant": 4.198198198198198
+    },
+    {
+      "month": "2017-04",
+      "checkins": 925,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 227,
+      "per_fixed_restaurant": 1.7788461538461537,
+      "per_observed_restaurant": 4.07488986784141
+    },
+    {
+      "month": "2017-05",
+      "checkins": 886,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 215,
+      "per_fixed_restaurant": 1.7038461538461538,
+      "per_observed_restaurant": 4.120930232558139
+    },
+    {
+      "month": "2017-06",
+      "checkins": 953,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 225,
+      "per_fixed_restaurant": 1.8326923076923076,
+      "per_observed_restaurant": 4.235555555555556
+    },
+    {
+      "month": "2017-07",
+      "checkins": 859,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 210,
+      "per_fixed_restaurant": 1.6519230769230768,
+      "per_observed_restaurant": 4.09047619047619
+    },
+    {
+      "month": "2017-08",
+      "checkins": 767,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 201,
+      "per_fixed_restaurant": 1.475,
+      "per_observed_restaurant": 3.81592039800995
+    },
+    {
+      "month": "2017-09",
+      "checkins": 840,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 208,
+      "per_fixed_restaurant": 1.6153846153846154,
+      "per_observed_restaurant": 4.038461538461538
+    },
+    {
+      "month": "2017-10",
+      "checkins": 766,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 201,
+      "per_fixed_restaurant": 1.4730769230769232,
+      "per_observed_restaurant": 3.810945273631841
+    },
+    {
+      "month": "2017-11",
+      "checkins": 738,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 210,
+      "per_fixed_restaurant": 1.4192307692307693,
+      "per_observed_restaurant": 3.5142857142857142
+    },
+    {
+      "month": "2017-12",
+      "checkins": 738,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 204,
+      "per_fixed_restaurant": 1.4192307692307693,
+      "per_observed_restaurant": 3.6176470588235294
+    },
+    {
+      "month": "2018-01",
+      "checkins": 846,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 222,
+      "per_fixed_restaurant": 1.626923076923077,
+      "per_observed_restaurant": 3.810810810810811
+    },
+    {
+      "month": "2018-02",
+      "checkins": 810,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 206,
+      "per_fixed_restaurant": 1.5576923076923077,
+      "per_observed_restaurant": 3.9320388349514563
+    },
+    {
+      "month": "2018-03",
+      "checkins": 898,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 223,
+      "per_fixed_restaurant": 1.726923076923077,
+      "per_observed_restaurant": 4.026905829596412
+    },
+    {
+      "month": "2018-04",
+      "checkins": 796,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 198,
+      "per_fixed_restaurant": 1.5307692307692307,
+      "per_observed_restaurant": 4.02020202020202
+    },
+    {
+      "month": "2018-05",
+      "checkins": 743,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 205,
+      "per_fixed_restaurant": 1.4288461538461539,
+      "per_observed_restaurant": 3.624390243902439
+    },
+    {
+      "month": "2018-06",
+      "checkins": 644,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 195,
+      "per_fixed_restaurant": 1.2384615384615385,
+      "per_observed_restaurant": 3.3025641025641024
+    },
+    {
+      "month": "2018-07",
+      "checkins": 657,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 189,
+      "per_fixed_restaurant": 1.2634615384615384,
+      "per_observed_restaurant": 3.4761904761904763
+    },
+    {
+      "month": "2018-08",
+      "checkins": 743,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 204,
+      "per_fixed_restaurant": 1.4288461538461539,
+      "per_observed_restaurant": 3.642156862745098
+    },
+    {
+      "month": "2018-09",
+      "checkins": 674,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 199,
+      "per_fixed_restaurant": 1.2961538461538462,
+      "per_observed_restaurant": 3.386934673366834
+    },
+    {
+      "month": "2018-10",
+      "checkins": 631,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 187,
+      "per_fixed_restaurant": 1.2134615384615384,
+      "per_observed_restaurant": 3.374331550802139
+    },
+    {
+      "month": "2018-11",
+      "checkins": 774,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 201,
+      "per_fixed_restaurant": 1.4884615384615385,
+      "per_observed_restaurant": 3.8507462686567164
+    },
+    {
+      "month": "2018-12",
+      "checkins": 814,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 193,
+      "per_fixed_restaurant": 1.5653846153846154,
+      "per_observed_restaurant": 4.217616580310881
+    },
+    {
+      "month": "2019-01",
+      "checkins": 716,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 182,
+      "per_fixed_restaurant": 1.376923076923077,
+      "per_observed_restaurant": 3.934065934065934
+    },
+    {
+      "month": "2019-02",
+      "checkins": 752,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 188,
+      "per_fixed_restaurant": 1.4461538461538461,
+      "per_observed_restaurant": 4.0
+    },
+    {
+      "month": "2019-03",
+      "checkins": 809,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 203,
+      "per_fixed_restaurant": 1.5557692307692308,
+      "per_observed_restaurant": 3.9852216748768474
+    },
+    {
+      "month": "2019-04",
+      "checkins": 689,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 196,
+      "per_fixed_restaurant": 1.325,
+      "per_observed_restaurant": 3.5153061224489797
+    },
+    {
+      "month": "2019-05",
+      "checkins": 679,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 201,
+      "per_fixed_restaurant": 1.3057692307692308,
+      "per_observed_restaurant": 3.3781094527363185
+    },
+    {
+      "month": "2019-06",
+      "checkins": 600,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 175,
+      "per_fixed_restaurant": 1.1538461538461537,
+      "per_observed_restaurant": 3.4285714285714284
+    },
+    {
+      "month": "2019-07",
+      "checkins": 578,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 187,
+      "per_fixed_restaurant": 1.1115384615384616,
+      "per_observed_restaurant": 3.090909090909091
+    },
+    {
+      "month": "2019-08",
+      "checkins": 548,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 170,
+      "per_fixed_restaurant": 1.0538461538461539,
+      "per_observed_restaurant": 3.223529411764706
+    },
+    {
+      "month": "2019-09",
+      "checkins": 538,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 181,
+      "per_fixed_restaurant": 1.0346153846153847,
+      "per_observed_restaurant": 2.972375690607735
+    },
+    {
+      "month": "2019-10",
+      "checkins": 551,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 171,
+      "per_fixed_restaurant": 1.0596153846153846,
+      "per_observed_restaurant": 3.2222222222222223
+    },
+    {
+      "month": "2019-11",
+      "checkins": 528,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 173,
+      "per_fixed_restaurant": 1.0153846153846153,
+      "per_observed_restaurant": 3.052023121387283
+    },
+    {
+      "month": "2019-12",
+      "checkins": 568,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 191,
+      "per_fixed_restaurant": 1.0923076923076922,
+      "per_observed_restaurant": 2.973821989528796
+    },
+    {
+      "month": "2020-01",
+      "checkins": 625,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 197,
+      "per_fixed_restaurant": 1.2019230769230769,
+      "per_observed_restaurant": 3.1725888324873095
+    },
+    {
+      "month": "2020-02",
+      "checkins": 667,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 196,
+      "per_fixed_restaurant": 1.2826923076923078,
+      "per_observed_restaurant": 3.4030612244897958
+    },
+    {
+      "month": "2020-03",
+      "checkins": 379,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 160,
+      "per_fixed_restaurant": 0.7288461538461538,
+      "per_observed_restaurant": 2.36875
+    },
+    {
+      "month": "2020-04",
+      "checkins": 121,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 74,
+      "per_fixed_restaurant": 0.2326923076923077,
+      "per_observed_restaurant": 1.635135135135135
+    },
+    {
+      "month": "2020-05",
+      "checkins": 175,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 96,
+      "per_fixed_restaurant": 0.33653846153846156,
+      "per_observed_restaurant": 1.8229166666666667
+    },
+    {
+      "month": "2020-06",
+      "checkins": 213,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 104,
+      "per_fixed_restaurant": 0.4096153846153846,
+      "per_observed_restaurant": 2.048076923076923
+    },
+    {
+      "month": "2020-07",
+      "checkins": 221,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 112,
+      "per_fixed_restaurant": 0.425,
+      "per_observed_restaurant": 1.9732142857142858
+    },
+    {
+      "month": "2020-08",
+      "checkins": 243,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 119,
+      "per_fixed_restaurant": 0.4673076923076923,
+      "per_observed_restaurant": 2.042016806722689
+    },
+    {
+      "month": "2020-09",
+      "checkins": 226,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 102,
+      "per_fixed_restaurant": 0.4346153846153846,
+      "per_observed_restaurant": 2.215686274509804
+    },
+    {
+      "month": "2020-10",
+      "checkins": 244,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 131,
+      "per_fixed_restaurant": 0.46923076923076923,
+      "per_observed_restaurant": 1.8625954198473282
+    },
+    {
+      "month": "2020-11",
+      "checkins": 238,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 129,
+      "per_fixed_restaurant": 0.4576923076923077,
+      "per_observed_restaurant": 1.8449612403100775
+    },
+    {
+      "month": "2020-12",
+      "checkins": 191,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 101,
+      "per_fixed_restaurant": 0.36730769230769234,
+      "per_observed_restaurant": 1.891089108910891
+    },
+    {
+      "month": "2021-01",
+      "checkins": 268,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 135,
+      "per_fixed_restaurant": 0.5153846153846153,
+      "per_observed_restaurant": 1.9851851851851852
+    },
+    {
+      "month": "2021-02",
+      "checkins": 253,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 133,
+      "per_fixed_restaurant": 0.48653846153846153,
+      "per_observed_restaurant": 1.9022556390977443
+    },
+    {
+      "month": "2021-03",
+      "checkins": 331,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 152,
+      "per_fixed_restaurant": 0.6365384615384615,
+      "per_observed_restaurant": 2.1776315789473686
+    },
+    {
+      "month": "2021-04",
+      "checkins": 325,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 147,
+      "per_fixed_restaurant": 0.625,
+      "per_observed_restaurant": 2.2108843537414966
+    },
+    {
+      "month": "2021-05",
+      "checkins": 342,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 145,
+      "per_fixed_restaurant": 0.6576923076923077,
+      "per_observed_restaurant": 2.3586206896551722
+    },
+    {
+      "month": "2021-06",
+      "checkins": 278,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 130,
+      "per_fixed_restaurant": 0.5346153846153846,
+      "per_observed_restaurant": 2.1384615384615384
+    },
+    {
+      "month": "2021-07",
+      "checkins": 300,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 139,
+      "per_fixed_restaurant": 0.5769230769230769,
+      "per_observed_restaurant": 2.158273381294964
+    },
+    {
+      "month": "2021-08",
+      "checkins": 354,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 156,
+      "per_fixed_restaurant": 0.6807692307692308,
+      "per_observed_restaurant": 2.269230769230769
+    },
+    {
+      "month": "2021-09",
+      "checkins": 262,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 122,
+      "per_fixed_restaurant": 0.5038461538461538,
+      "per_observed_restaurant": 2.1475409836065573
+    },
+    {
+      "month": "2021-10",
+      "checkins": 329,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 147,
+      "per_fixed_restaurant": 0.6326923076923077,
+      "per_observed_restaurant": 2.238095238095238
+    },
+    {
+      "month": "2021-11",
+      "checkins": 308,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 147,
+      "per_fixed_restaurant": 0.5923076923076923,
+      "per_observed_restaurant": 2.0952380952380953
+    },
+    {
+      "month": "2021-12",
+      "checkins": 338,
+      "fixed_cohort_restaurants": 520,
+      "restaurants_with_checkins": 151,
+      "per_fixed_restaurant": 0.65,
+      "per_observed_restaurant": 2.23841059602649
+    }
+  ],
+  "interpretation": "Yelp platform check-ins, not all visits or customer foot traffic; fixed cohort selected retrospectively; edge-month observation windows may be partial."
+}

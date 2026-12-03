@@ -1,0 +1,85 @@
+{
+  "status": "executed",
+  "outcome": "subsequent quarter negative-rating proportion in the sampled review cohort, not all Yelp customers",
+  "minimum_current_and_future_reviews": 5,
+  "results": [
+    {
+      "model": "historical_average",
+      "n_business_quarters": 166,
+      "restaurants": 66,
+      "mae": 0.11168872005336333,
+      "rmse": 0.15363621972681532,
+      "precision_capacity10_per_quarter": 0.55,
+      "false_alert_proportion_capacity10": 0.45,
+      "lead_time": "one calendar quarter"
+    },
+    {
+      "model": "rolling_average",
+      "n_business_quarters": 166,
+      "restaurants": 66,
+      "mae": 0.1240603963468561,
+      "rmse": 0.16758272371290647,
+      "precision_capacity10_per_quarter": 0.55,
+      "false_alert_proportion_capacity10": 0.45,
+      "lead_time": "one calendar quarter"
+    },
+    {
+      "model": "history",
+      "n_business_quarters": 166,
+      "restaurants": 66,
+      "mae": 0.117875843016921,
+      "rmse": 0.1515469775483453,
+      "precision_capacity10_per_quarter": 0.55,
+      "false_alert_proportion_capacity10": 0.45,
+      "lead_time": "one calendar quarter"
+    },
+    {
+      "model": "nlp",
+      "n_business_quarters": 166,
+      "restaurants": 66,
+      "mae": 0.11502342684651852,
+      "rmse": 0.14761589052412105,
+      "precision_capacity10_per_quarter": 0.55,
+      "false_alert_proportion_capacity10": 0.45,
+      "lead_time": "one calendar quarter"
+    },
+    {
+      "model": "nlp_uncertainty",
+      "n_business_quarters": 166,
+      "restaurants": 66,
+      "mae": 0.1143138444803519,
+      "rmse": 0.14551674050671598,
+      "precision_capacity10_per_quarter": 0.575,
+      "false_alert_proportion_capacity10": 0.425,
+      "lead_time": "one calendar quarter"
+    }
+  ],
+  "comparisons": {
+    "nlp_minus_history": {
+      "mae_a_minus_b": -0.002852416170402486,
+      "cluster_ci95": [
+        -0.006470107128511133,
+        0.0006248722425860916
+      ],
+      "restaurants": 66,
+      "replicates": 1000
+    },
+    "nlp_uncertainty_minus_history": {
+      "mae_a_minus_b": -0.003561998536569128,
+      "cluster_ci95": [
+        -0.008470959918950274,
+        0.0014454146649446507
+      ],
+      "restaurants": 66,
+      "replicates": 1000
+    }
+  },
+  "available_panel_rows": 465,
+  "limitations": [
+    "sparse businesses excluded",
+    "natural cohort outcome subject to sampling error",
+    "no revenue or deployed business benefit measured",
+    "confidence .8 is protocol-fixed; alerts are exploratory",
+    "regularization fixed a priori; no complex learner search"
+  ]
+}

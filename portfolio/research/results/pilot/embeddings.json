@@ -1,0 +1,14 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "44eb4044493a3c34bc6d7faae1a71ec76665ebc6",
+  "weights_sha256": "c3a85f238711653950f6a79ece63eb0ea93d76f6a6284be04019c53733baf256",
+  "max_length": 256,
+  "pooling": "attention-masked mean; L2 normalized",
+  "implementation": "minimal_bert_v2_special_tokens",
+  "parity_status": "passed",
+  "batch_size": 16,
+  "rows": 3000,
+  "truncated_count": 244,
+  "ordered_text_fingerprint": "9c7e4b9e6401ac9708db83d023cf38056d4b80496a8f5f8ad831fc93f40d8bde",
+  "artifact_sha256": "00f3855f8611a603fe8fce97f16a6e1c671d95c061ab142ef521cc19074eeb23"
+}

@@ -1,0 +1,235 @@
+{
+  "comparisons": [
+    {
+      "dimension": "city",
+      "source_n": 170316,
+      "sample_n": 3000,
+      "js_divergence": 0.004026405985702223,
+      "total_variation_distance": 0.01066854552713778,
+      "categories": [
+        {
+          "category": "Casas Adobes",
+          "source_n": 17,
+          "sample_n": 0,
+          "source_proportion": 9.981446252847647e-05,
+          "sample_proportion": 0.0
+        },
+        {
+          "category": "Catalina",
+          "source_n": 500,
+          "sample_n": 9,
+          "source_proportion": 0.0029357194861316612,
+          "sample_proportion": 0.003
+        },
+        {
+          "category": "Corona De Tucson",
+          "source_n": 143,
+          "sample_n": 0,
+          "source_proportion": 0.000839615773033655,
+          "sample_proportion": 0.0
+        },
+        {
+          "category": "Corona de Tucson",
+          "source_n": 8,
+          "sample_n": 0,
+          "source_proportion": 4.6971511778106576e-05,
+          "sample_proportion": 0.0
+        },
+        {
+          "category": "Drexel Heights",
+          "source_n": 7,
+          "sample_n": 0,
+          "source_proportion": 4.110007280584325e-05,
+          "sample_proportion": 0.0
+        },
+        {
+          "category": "Green Valley",
+          "source_n": 1017,
+          "sample_n": 11,
+          "source_proportion": 0.005971253434791799,
+          "sample_proportion": 0.0036666666666666666
+        },
+        {
+          "category": "Marana",
+          "source_n": 2035,
+          "sample_n": 34,
+          "source_proportion": 0.01194837830855586,
+          "sample_proportion": 0.011333333333333334
+        },
+        {
+          "category": "Mount Lemmon",
+          "source_n": 345,
+          "sample_n": 0,
+          "source_proportion": 0.002025646445430846,
+          "sample_proportion": 0.0
+        },
+        {
+          "category": "Oro Valley",
+          "source_n": 6048,
+          "sample_n": 103,
+          "source_proportion": 0.03551046290424857,
+          "sample_proportion": 0.034333333333333334
+        },
+        {
+          "category": "Picture Rocks",
+          "source_n": 8,
+          "sample_n": 0,
+          "source_proportion": 4.6971511778106576e-05,
+          "sample_proportion": 0.0
+        },
+        {
+          "category": "Sahuarita",
+          "source_n": 720,
+          "sample_n": 10,
+          "source_proportion": 0.004227436060029592,
+          "sample_proportion": 0.0033333333333333335
+        },
+        {
+          "category": "South Tucson",
+          "source_n": 34,
+          "sample_n": 0,
+          "source_proportion": 0.00019962892505695295,
+          "sample_proportion": 0.0
+        },
+        {
+          "category": "TUCSON",
+          "source_n": 45,
+          "sample_n": 0,
+          "source_proportion": 0.0002642147537518495,
+          "sample_proportion": 0.0
+        },
+        {
+          "category": "Tucson",
+          "source_n": 158461,
+          "sample_n": 2807,
+          "source_proportion": 0.9303940909838183,
+          "sample_proportion": 0.9356666666666666
+        },
+        {
+          "category": "Tuscon",
+          "source_n": 255,
+          "sample_n": 0,
+          "source_proportion": 0.0014972169379271472,
+          "sample_proportion": 0.0
+        },
+        {
+          "category": "Vail",
+          "source_n": 565,
+          "sample_n": 25,
+          "source_proportion": 0.003317363019328777,
+          "sample_proportion": 0.008333333333333333
+        },
+        {
+          "category": "Valencia West",
+          "source_n": 3,
+          "sample_n": 1,
+          "source_proportion": 1.761431691678997e-05,
+          "sample_proportion": 0.0003333333333333333
+        },
+        {
+          "category": "tucson",
+          "source_n": 105,
+          "sample_n": 0,
+          "source_proportion": 0.0006165010920876488,
+          "sample_proportion": 0.0
+        }
+      ]
+    },
+    {
+      "dimension": "stars",
+      "source_n": 170316,
+      "sample_n": 3000,
+      "js_divergence": 0.0003183363420261858,
+      "total_variation_distance": 0.01889882336362997,
+      "categories": [
+        {
+          "category": "1",
+          "source_n": 24247,
+          "sample_n": 404,
+          "source_proportion": 0.14236478076046877,
+          "sample_proportion": 0.13466666666666666
+        },
+        {
+          "category": "2",
+          "source_n": 15189,
+          "sample_n": 289,
+          "source_proportion": 0.0891812865497076,
+          "sample_proportion": 0.09633333333333334
+        },
+        {
+          "category": "3",
+          "source_n": 17380,
+          "sample_n": 311,
+          "source_proportion": 0.10204560933793654,
+          "sample_proportion": 0.10366666666666667
+        },
+        {
+          "category": "4",
+          "source_n": 35234,
+          "sample_n": 651,
+          "source_proportion": 0.2068742807487259,
+          "sample_proportion": 0.217
+        },
+        {
+          "category": "5",
+          "source_n": 78266,
+          "sample_n": 1345,
+          "source_proportion": 0.45953404260316116,
+          "sample_proportion": 0.4483333333333333
+        }
+      ]
+    },
+    {
+      "dimension": "year",
+      "source_n": 170316,
+      "sample_n": 3000,
+      "js_divergence": 0.0008255244161297554,
+      "total_variation_distance": 0.02931137415157707,
+      "categories": [
+        {
+          "category": "2015",
+          "source_n": 25124,
+          "sample_n": 413,
+          "source_proportion": 0.1475140327391437,
+          "sample_proportion": 0.13766666666666666
+        },
+        {
+          "category": "2016",
+          "source_n": 26592,
+          "sample_n": 505,
+          "source_proportion": 0.15613330515042625,
+          "sample_proportion": 0.16833333333333333
+        },
+        {
+          "category": "2017",
+          "source_n": 29340,
+          "sample_n": 513,
+          "source_proportion": 0.17226801944620587,
+          "sample_proportion": 0.171
+        },
+        {
+          "category": "2018",
+          "source_n": 34072,
+          "sample_n": 647,
+          "source_proportion": 0.20005166866295593,
+          "sample_proportion": 0.21566666666666667
+        },
+        {
+          "category": "2019",
+          "source_n": 33245,
+          "sample_n": 531,
+          "source_proportion": 0.19519598863289414,
+          "sample_proportion": 0.177
+        },
+        {
+          "category": "2020",
+          "source_n": 21943,
+          "sample_n": 391,
+          "source_proportion": 0.12883698536837407,
+          "sample_proportion": 0.13033333333333333
+        }
+      ]
+    }
+  ],
+  "interpretation": "Comparison to all quality-retained AZ restaurant reviews in the same time window; two-stage sampling and omitted rare cities limit population inference. No class balancing was applied."
+}

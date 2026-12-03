@@ -1,0 +1,12 @@
+{
+  "reviews": 3999,
+  "businesses": 964,
+  "date_min": "2021-01-01 02:42:54",
+  "date_max": "2021-12-31 23:55:10",
+  "removed_near_duplicates": 1,
+  "business_overlap_with_phase1": 0,
+  "review_overlap": 0,
+  "membership_sha256": "3afe6ca117bafae7ce81590bd039895ebed6d9cbc1d5544588afdf82b6939ad2",
+  "design": "new disjoint businesses/reviews in previously studied2021 era; no unseen-future-period claim",
+  "outcomes_inspected": false
+}

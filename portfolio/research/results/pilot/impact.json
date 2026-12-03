@@ -1,0 +1,15 @@
+{
+  "status": "insufficient_support",
+  "outcome": "subsequent quarter negative-rating proportion in the sampled review cohort, not all Yelp customers",
+  "minimum_current_and_future_reviews": 5,
+  "results": [],
+  "comparisons": {},
+  "available_panel_rows": 0,
+  "limitations": [
+    "sparse businesses excluded",
+    "natural cohort outcome subject to sampling error",
+    "no revenue or deployed business benefit measured",
+    "confidence .8 is protocol-fixed; alerts are exploratory",
+    "regularization fixed a priori; no complex learner search"
+  ]
+}

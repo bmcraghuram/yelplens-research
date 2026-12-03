@@ -1,0 +1,57 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "type": "independent_review_level_cluster_bootstrap",
+      "group": "temporal",
+      "replicates": 1000,
+      "maximum_interval_discrepancy": 0.0
+    },
+    {
+      "type": "independent_review_level_cluster_bootstrap",
+      "group": "unseen",
+      "replicates": 1000,
+      "maximum_interval_discrepancy": 0.0
+    },
+    {
+      "type": "business_outcome_and_error_metrics",
+      "model": "historical_average",
+      "n": 166,
+      "mae_discrepancy": 0.0,
+      "rmse_discrepancy": 0.0
+    },
+    {
+      "type": "business_outcome_and_error_metrics",
+      "model": "rolling_average",
+      "n": 166,
+      "mae_discrepancy": 1.3877787807814457e-17,
+      "rmse_discrepancy": 0.0
+    },
+    {
+      "type": "business_outcome_and_error_metrics",
+      "model": "history",
+      "n": 166,
+      "mae_discrepancy": 0.0,
+      "rmse_discrepancy": 0.0
+    },
+    {
+      "type": "business_outcome_and_error_metrics",
+      "model": "nlp",
+      "n": 166,
+      "mae_discrepancy": 0.0,
+      "rmse_discrepancy": 0.0
+    },
+    {
+      "type": "business_outcome_and_error_metrics",
+      "model": "nlp_uncertainty",
+      "n": 166,
+      "mae_discrepancy": 1.3877787807814457e-17,
+      "rmse_discrepancy": 0.0
+    }
+  ],
+  "remaining_limits": [
+    "Approximate near-duplicate recall is not guaranteed",
+    "Distribution-drift intervals are descriptive; no independent formal significance test claimed",
+    "Business MAE bootstrap not independently recomputed here"
+  ]
+}

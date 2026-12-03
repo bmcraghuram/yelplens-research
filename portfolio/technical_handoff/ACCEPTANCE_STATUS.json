@@ -1,0 +1,599 @@
+{
+  "generated_utc": "2026-12-03T21:39:14.237486+00:00",
+  "overall": "empirical core executed with documented scope/release gaps",
+  "source_counts": {
+    "source_lines": 6990280,
+    "non_az_restaurant": 6723244,
+    "eligible_az_before_quality": 267036,
+    "quality_retained": 266383,
+    "duplicate_normalized_text": 653
+  },
+  "main_cohort": {
+    "retained": 29992,
+    "restaurants": 520,
+    "cities": 11,
+    "date_min": "2015-01-01 00:06:58",
+    "date_max": "2021-12-31 23:43:05",
+    "fingerprint": "dc580c16490848aaabfb8d02fc4354700666a05e60eedf39b22d34fd80fde383"
+  },
+  "hypotheses": {
+    "H2": "not supported under the prespecified .02/positive-interval rule",
+    "H1": "not established by the temporal interval; composition/time sensitivity still matters",
+    "H3": "exploratory topic evidence; semantic correctness and human validation unresolved",
+    "H4": "overall selective error reduction observed; strong class-conditional failure prevents a uniform reliability claim",
+    "H5": "not supported: fixed drift policy never triggered; at its realized zero-label budget it equals frozen prediction. Periodic updates consume additional labels and are not a matched-realized-cost superiority comparison.",
+    "H6": "not supported under the prespecified .01-MAE/negative-interval rule"
+  },
+  "criteria": [
+    {
+      "criterion": "Original notebook audit/preservation",
+      "status": "passed"
+    },
+    {
+      "criterion": "Current real data permission",
+      "status": "owner-confirmed recent download"
+    },
+    {
+      "criterion": "Bounded sampling/splits",
+      "status": "executed"
+    },
+    {
+      "criterion": "Classical/contextual/topic/drift/calibration/update execution",
+      "status": "executed"
+    },
+    {
+      "criterion": "Business outcome backtest",
+      "status": "executed"
+    },
+    {
+      "criterion": "Statistical intervals/sensitivities",
+      "status": "executed"
+    },
+    {
+      "criterion": "Independent metrics",
+      "status": "passed"
+    },
+    {
+      "criterion": "Independent primary intervals/business horizon",
+      "status": "passed"
+    },
+    {
+      "criterion": "Software tests",
+      "status": {
+        "tests": "32",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "36.001"
+      }
+    },
+    {
+      "criterion": "Dashboard real-artifact browser parity",
+      "status": "passed"
+    },
+    {
+      "criterion": "Clean installation",
+      "status": "passed"
+    },
+    {
+      "criterion": "Contribution/AI assistance",
+      "status": "documented; owner study/verification remains required"
+    },
+    {
+      "criterion": "Private remote release",
+      "status": "verified_private_code_release_empirical_artifacts_local"
+    },
+    {
+      "criterion": "Local/remote checkout HEAD match",
+      "status": "blocked by local .git metadata write restrictions"
+    }
+  ],
+  "tests": {
+    "tests": "32",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0",
+    "time": "36.001"
+  },
+  "browser": {
+    "status": "passed",
+    "checks": [
+      {
+        "page": "overview",
+        "width": 1440,
+        "status": 200
+      },
+      {
+        "page": "provenance",
+        "width": 1440,
+        "status": 200
+      },
+      {
+        "page": "trends",
+        "width": 1440,
+        "status": 200
+      },
+      {
+        "page": "sentiment",
+        "width": 1440,
+        "status": 200
+      },
+      {
+        "page": "topics",
+        "width": 1440,
+        "status": 200
+      },
+      {
+        "page": "drift",
+        "width": 1440,
+        "status": 200
+      },
+      {
+        "page": "calibration",
+        "width": 1440,
+        "status": 200
+      },
+      {
+        "page": "adaptation",
+        "width": 1440,
+        "status": 200
+      },
+      {
+        "page": "concerns",
+        "width": 1440,
+        "status": 200
+      },
+      {
+        "page": "impact",
+        "width": 1440,
+        "status": 200
+      },
+      {
+        "page": "failures",
+        "width": 1440,
+        "status": 200
+      },
+      {
+        "page": "limitations",
+        "width": 1440,
+        "status": 200
+      },
+      {
+        "page": "overview",
+        "width": 390,
+        "status": 200
+      },
+      {
+        "page": "provenance",
+        "width": 390,
+        "status": 200
+      },
+      {
+        "page": "trends",
+        "width": 390,
+        "status": 200
+      },
+      {
+        "page": "sentiment",
+        "width": 390,
+        "status": 200
+      },
+      {
+        "page": "topics",
+        "width": 390,
+        "status": 200
+      },
+      {
+        "page": "drift",
+        "width": 390,
+        "status": 200
+      },
+      {
+        "page": "calibration",
+        "width": 390,
+        "status": 200
+      },
+      {
+        "page": "adaptation",
+        "width": 390,
+        "status": 200
+      },
+      {
+        "page": "concerns",
+        "width": 390,
+        "status": 200
+      },
+      {
+        "page": "impact",
+        "width": 390,
+        "status": 200
+      },
+      {
+        "page": "failures",
+        "width": 390,
+        "status": 200
+      },
+      {
+        "page": "limitations",
+        "width": 390,
+        "status": 200
+      }
+    ],
+    "javascript_errors": [],
+    "data_filters": [
+      {
+        "filter": "date_city_category_sentiment",
+        "expected_n": 916,
+        "passed": true
+      },
+      {
+        "filter": "topic_method_topic_date",
+        "passed": true
+      },
+      {
+        "filter": "model_confidence",
+        "passed": true
+      }
+    ],
+    "dashboard_metric_parity": [
+      {
+        "model": "majority",
+        "split": "development",
+        "group": "temporal",
+        "n": 3928,
+        "display_f1": "0.2635"
+      },
+      {
+        "model": "majority",
+        "split": "test",
+        "group": "temporal",
+        "n": 3003,
+        "display_f1": "0.2616"
+      },
+      {
+        "model": "majority",
+        "split": "test",
+        "group": "unseen",
+        "n": 814,
+        "display_f1": "0.2656"
+      },
+      {
+        "model": "vader",
+        "split": "development",
+        "group": "temporal",
+        "n": 3928,
+        "display_f1": "0.5224"
+      },
+      {
+        "model": "vader",
+        "split": "test",
+        "group": "temporal",
+        "n": 3003,
+        "display_f1": "0.5262"
+      },
+      {
+        "model": "vader",
+        "split": "test",
+        "group": "unseen",
+        "n": 814,
+        "display_f1": "0.5360"
+      },
+      {
+        "model": "word_logistic",
+        "split": "development",
+        "group": "temporal",
+        "n": 3928,
+        "display_f1": "0.7152"
+      },
+      {
+        "model": "word_logistic",
+        "split": "test",
+        "group": "temporal",
+        "n": 3003,
+        "display_f1": "0.7080"
+      },
+      {
+        "model": "word_logistic",
+        "split": "test",
+        "group": "unseen",
+        "n": 814,
+        "display_f1": "0.7302"
+      },
+      {
+        "model": "word_svm",
+        "split": "development",
+        "group": "temporal",
+        "n": 3928,
+        "display_f1": "0.6978"
+      },
+      {
+        "model": "word_svm",
+        "split": "test",
+        "group": "temporal",
+        "n": 3003,
+        "display_f1": "0.6773"
+      },
+      {
+        "model": "word_svm",
+        "split": "test",
+        "group": "unseen",
+        "n": 814,
+        "display_f1": "0.6900"
+      },
+      {
+        "model": "word_nb",
+        "split": "development",
+        "group": "temporal",
+        "n": 3928,
+        "display_f1": "0.5958"
+      },
+      {
+        "model": "word_nb",
+        "split": "test",
+        "group": "temporal",
+        "n": 3003,
+        "display_f1": "0.6099"
+      },
+      {
+        "model": "word_nb",
+        "split": "test",
+        "group": "unseen",
+        "n": 814,
+        "display_f1": "0.6033"
+      },
+      {
+        "model": "char_logistic",
+        "split": "development",
+        "group": "temporal",
+        "n": 3928,
+        "display_f1": "0.6941"
+      },
+      {
+        "model": "char_logistic",
+        "split": "test",
+        "group": "temporal",
+        "n": 3003,
+        "display_f1": "0.6757"
+      },
+      {
+        "model": "char_logistic",
+        "split": "test",
+        "group": "unseen",
+        "n": 814,
+        "display_f1": "0.7111"
+      },
+      {
+        "model": "contextual_logistic",
+        "split": "development",
+        "group": "temporal",
+        "n": 3928,
+        "display_f1": "0.6496"
+      },
+      {
+        "model": "contextual_logistic",
+        "split": "test",
+        "group": "temporal",
+        "n": 3003,
+        "display_f1": "0.6704"
+      },
+      {
+        "model": "contextual_logistic",
+        "split": "test",
+        "group": "unseen",
+        "n": 814,
+        "display_f1": "0.6472"
+      },
+      {
+        "model": "contextual_svm",
+        "split": "development",
+        "group": "temporal",
+        "n": 3928,
+        "display_f1": "0.6309"
+      },
+      {
+        "model": "contextual_svm",
+        "split": "test",
+        "group": "temporal",
+        "n": 3003,
+        "display_f1": "0.6308"
+      },
+      {
+        "model": "contextual_svm",
+        "split": "test",
+        "group": "unseen",
+        "n": 814,
+        "display_f1": "0.6337"
+      },
+      {
+        "model": "contextual_mlp",
+        "split": "development",
+        "group": "temporal",
+        "n": 3928,
+        "display_f1": "0.6497"
+      },
+      {
+        "model": "contextual_mlp",
+        "split": "test",
+        "group": "temporal",
+        "n": 3003,
+        "display_f1": "0.6651"
+      },
+      {
+        "model": "contextual_mlp",
+        "split": "test",
+        "group": "unseen",
+        "n": 814,
+        "display_f1": "0.6609"
+      },
+      {
+        "model": "fusion_logistic",
+        "split": "development",
+        "group": "temporal",
+        "n": 3928,
+        "display_f1": "0.7297"
+      },
+      {
+        "model": "fusion_logistic",
+        "split": "test",
+        "group": "temporal",
+        "n": 3003,
+        "display_f1": "0.7266"
+      },
+      {
+        "model": "fusion_logistic",
+        "split": "test",
+        "group": "unseen",
+        "n": 814,
+        "display_f1": "0.7349"
+      }
+    ],
+    "scope": "desktop/mobile routes, actual populated artifacts, controls, invalid inputs, metric display parity where available"
+  },
+  "clean_install": {
+    "status": "passed",
+    "temporary_root": "<TEMP_ROOT>",
+    "seconds": 295.7222213000059,
+    "steps": [
+      {
+        "command": [
+          "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+          "-m",
+          "pip",
+          "wheel",
+          "--no-index",
+          "--no-deps",
+          "--no-build-isolation",
+          "--wheel-dir",
+          "<TEMP_ROOT>",
+          "<PROJECT_ROOT>"
+        ],
+        "returncode": 0
+      },
+      {
+        "command": [
+          "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+          "-m",
+          "venv",
+          "<TEMP_ROOT>"
+        ],
+        "returncode": 0
+      },
+      {
+        "command": [
+          "<TEMP_ROOT>",
+          "-m",
+          "pip",
+          "install",
+          "--no-index",
+          "--find-links",
+          "<PROJECT_ROOT>\\.wheelhouse",
+          "-r",
+          "<PROJECT_ROOT>\\requirements.lock"
+        ],
+        "returncode": 0
+      },
+      {
+        "command": [
+          "<TEMP_ROOT>",
+          "-m",
+          "pip",
+          "install",
+          "--no-index",
+          "--no-deps",
+          "<TEMP_ROOT>"
+        ],
+        "returncode": 0
+      },
+      {
+        "command": [
+          "<TEMP_ROOT>",
+          "-m",
+          "pip",
+          "check"
+        ],
+        "returncode": 0
+      },
+      {
+        "command": [
+          "<TEMP_ROOT>",
+          "-c",
+          "from yelplens.common import protocol; from yelplens.dashboard import create_app; import joblib; assert protocol()['threads']==2; assert create_app().test_client().get('/health').status_code==200; m=joblib.load('fixture_head.joblib'); assert list(m['model'].classes_)==[0,1,2]; print('Installed package, config, application, and fixture model reconstruction passed')"
+        ],
+        "returncode": 0
+      }
+    ],
+    "scope": "Final non-editable wheel installed outside development checkout; full software suite, model reconstruction, package configuration and application exercised. Original source model cache shared read-only.",
+    "final_package_status": "passed",
+    "final_wheel_sha256": "9025e3c97ad1da941b19fed4b52c6375d5664b0d9c0f6ff963b77b25cdc0758e",
+    "final_steps": [
+      {
+        "command": [
+          "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+          "-m",
+          "pip",
+          "wheel",
+          "--no-index",
+          "--no-deps",
+          "--no-build-isolation",
+          "--wheel-dir",
+          "<TEMP_ROOT>",
+          "<PROJECT_ROOT>"
+        ],
+        "returncode": 0
+      },
+      {
+        "command": [
+          "<TEMP_ROOT>",
+          "-m",
+          "pip",
+          "install",
+          "--no-index",
+          "--find-links",
+          "<PROJECT_ROOT>\\.wheelhouse",
+          "-r",
+          "<PROJECT_ROOT>\\requirements.lock"
+        ],
+        "returncode": 0
+      },
+      {
+        "command": [
+          "<TEMP_ROOT>",
+          "-m",
+          "pip",
+          "install",
+          "--no-index",
+          "--no-deps",
+          "--force-reinstall",
+          "<TEMP_ROOT>"
+        ],
+        "returncode": 0
+      },
+      {
+        "command": [
+          "<TEMP_ROOT>",
+          "-m",
+          "pip",
+          "check"
+        ],
+        "returncode": 0
+      },
+      {
+        "command": [
+          "<TEMP_ROOT>",
+          "-m",
+          "pytest",
+          "final_tests",
+          "-q",
+          "--basetemp",
+          "<TEMP_ROOT>",
+          "--junitxml",
+          "<PROJECT_ROOT>\\runs\\clean_tests.xml"
+        ],
+        "returncode": 0
+      }
+    ],
+    "final_tests_xml": "runs/clean_tests.xml"
+  },
+  "verification": "passed",
+  "extended_verification": "passed"
+}

@@ -1,0 +1,2211 @@
+{
+  "threshold_data": "dedicated calibration only, target80% coverage; error targets.1/.2 use empirical calibration risk, not a finite-sample guarantee; final ranking curve is evaluation only",
+  "prototype_data": "training-only rating-class means in frozen normalized embedding space",
+  "results": [
+    {
+      "model": "word_logistic",
+      "confidence_method": "maximum_probability",
+      "group": "temporal",
+      "test_n": 3003,
+      "calibration_threshold": 0.7836620807647705,
+      "test_coverage": 0.8105228105228105,
+      "test_selective_error": 0.04847986852917009,
+      "full_error": 0.11655011655011654,
+      "aurc": 0.023276933644210546,
+      "error_at_exact_80pct_test_ranking": 0.04746044962531224,
+      "error_cluster_ci95": [
+        0.0390386028700731,
+        0.057825819979168774
+      ],
+      "coverage_cluster_ci95": [
+        0.7945688872732112,
+        0.8257096487917719
+      ],
+      "restaurants": 284,
+      "per_class": [
+        {
+          "class": 0,
+          "n": 804,
+          "accepted": 569,
+          "coverage": 0.7077114427860697,
+          "error": 0.029876977152899824,
+          "error_cluster_ci95": [
+            0.01697641280620907,
+            0.04423611111111111
+          ],
+          "coverage_cluster_ci95": [
+            0.6750932718980205,
+            0.7396103765623117
+          ],
+          "restaurants": 225
+        },
+        {
+          "class": 1,
+          "n": 260,
+          "accepted": 99,
+          "coverage": 0.38076923076923075,
+          "error": 0.9292929292929293,
+          "error_cluster_ci95": [
+            0.875,
+            0.9775343320848938
+          ],
+          "coverage_cluster_ci95": [
+            0.31599930555555555,
+            0.44526560659599523
+          ],
+          "restaurants": 127
+        },
+        {
+          "class": 2,
+          "n": 1939,
+          "accepted": 1766,
+          "coverage": 0.9107787519339866,
+          "error": 0.005096262740656852,
+          "error_cluster_ci95": [
+            0.002104823645753214,
+            0.008790261928084258
+          ],
+          "coverage_cluster_ci95": [
+            0.8962765262714009,
+            0.9229181090984057
+          ],
+          "restaurants": 239
+        }
+      ],
+      "empirical_calibration_error_targets": [
+        {
+          "target_calibration_error": 0.1,
+          "calibration_selected_threshold": 0.4920973777770996,
+          "test_coverage": 0.973026973026973,
+          "test_error": 0.10438056125941136
+        },
+        {
+          "target_calibration_error": 0.2,
+          "calibration_selected_threshold": 0.35393762588500977,
+          "test_coverage": 1.0,
+          "test_error": 0.11655011655011654
+        }
+      ]
+    },
+    {
+      "model": "word_logistic",
+      "confidence_method": "maximum_probability",
+      "group": "unseen",
+      "test_n": 814,
+      "calibration_threshold": 0.7836620807647705,
+      "test_coverage": 0.812039312039312,
+      "test_selective_error": 0.03328290468986384,
+      "full_error": 0.09950859950859951,
+      "aurc": 0.020388941559456978,
+      "error_at_exact_80pct_test_ranking": 0.03225806451612903,
+      "error_cluster_ci95": [
+        0.02120368376193706,
+        0.04803646594499042
+      ],
+      "coverage_cluster_ci95": [
+        0.7821938705977218,
+        0.8439682991838756
+      ],
+      "restaurants": 73,
+      "per_class": [
+        {
+          "class": 0,
+          "n": 206,
+          "accepted": 149,
+          "coverage": 0.7233009708737864,
+          "error": 0.020134228187919462,
+          "error_cluster_ci95": [
+            0.0,
+            0.04666666666666667
+          ],
+          "coverage_cluster_ci95": [
+            0.6665887850467289,
+            0.7788461538461539
+          ],
+          "restaurants": 54
+        },
+        {
+          "class": 1,
+          "n": 69,
+          "accepted": 18,
+          "coverage": 0.2608695652173913,
+          "error": 0.8888888888888888,
+          "error_cluster_ci95": [
+            0.7331818181818182,
+            1.0
+          ],
+          "coverage_cluster_ci95": [
+            0.16125806451612903,
+            0.391304347826087
+          ],
+          "restaurants": 31
+        },
+        {
+          "class": 2,
+          "n": 539,
+          "accepted": 494,
+          "coverage": 0.9165120593692022,
+          "error": 0.006072874493927126,
+          "error_cluster_ci95": [
+            0.0,
+            0.015753266878874177
+          ],
+          "coverage_cluster_ci95": [
+            0.8907457627118643,
+            0.9415380447909398
+          ],
+          "restaurants": 61
+        }
+      ],
+      "empirical_calibration_error_targets": [
+        {
+          "target_calibration_error": 0.1,
+          "calibration_selected_threshold": 0.4920973777770996,
+          "test_coverage": 0.9717444717444718,
+          "test_error": 0.08470290771175727
+        },
+        {
+          "target_calibration_error": 0.2,
+          "calibration_selected_threshold": 0.35393762588500977,
+          "test_coverage": 0.9987714987714987,
+          "test_error": 0.0984009840098401
+        }
+      ]
+    },
+    {
+      "model": "word_logistic",
+      "confidence_method": "negative_entropy",
+      "group": "temporal",
+      "test_n": 3003,
+      "calibration_threshold": -0.6298035383224487,
+      "test_coverage": 0.8081918081918081,
+      "test_selective_error": 0.047795632468067575,
+      "full_error": 0.11655011655011654,
+      "aurc": 0.023308895311136228,
+      "error_at_exact_80pct_test_ranking": 0.04579517069109076,
+      "error_cluster_ci95": [
+        0.03883088144839892,
+        0.05723445480321466
+      ],
+      "coverage_cluster_ci95": [
+        0.792804861277255,
+        0.823254514298214
+      ],
+      "restaurants": 284,
+      "per_class": [
+        {
+          "class": 0,
+          "n": 804,
+          "accepted": 565,
+          "coverage": 0.7027363184079602,
+          "error": 0.03008849557522124,
+          "error_cluster_ci95": [
+            0.016194939200828193,
+            0.04384485666104553
+          ],
+          "coverage_cluster_ci95": [
+            0.671247478606357,
+            0.7351372011046018
+          ],
+          "restaurants": 225
+        },
+        {
+          "class": 1,
+          "n": 260,
+          "accepted": 95,
+          "coverage": 0.36538461538461536,
+          "error": 0.9368421052631579,
+          "error_cluster_ci95": [
+            0.8888888888888888,
+            0.978021978021978
+          ],
+          "coverage_cluster_ci95": [
+            0.30238846427301813,
+            0.43223938223938224
+          ],
+          "restaurants": 127
+        },
+        {
+          "class": 2,
+          "n": 1939,
+          "accepted": 1767,
+          "coverage": 0.9112944816915935,
+          "error": 0.005659309564233163,
+          "error_cluster_ci95": [
+            0.0023915329353149566,
+            0.009472544990738773
+          ],
+          "coverage_cluster_ci95": [
+            0.8969376845641596,
+            0.9232735895219141
+          ],
+          "restaurants": 239
+        }
+      ],
+      "empirical_calibration_error_targets": [
+        {
+          "target_calibration_error": 0.1,
+          "calibration_selected_threshold": -0.9853631854057312,
+          "test_coverage": 0.9686979686979686,
+          "test_error": 0.10278446201443796
+        },
+        {
+          "target_calibration_error": 0.2,
+          "calibration_selected_threshold": -1.0976629257202148,
+          "test_coverage": 1.0,
+          "test_error": 0.11655011655011654
+        }
+      ]
+    },
+    {
+      "model": "word_logistic",
+      "confidence_method": "negative_entropy",
+      "group": "unseen",
+      "test_n": 814,
+      "calibration_threshold": -0.6298035383224487,
+      "test_coverage": 0.8095823095823096,
+      "test_selective_error": 0.03490136570561457,
+      "full_error": 0.09950859950859951,
+      "aurc": 0.020334856250677043,
+      "error_at_exact_80pct_test_ranking": 0.030721966205837174,
+      "error_cluster_ci95": [
+        0.022148948723449902,
+        0.049525793650793654
+      ],
+      "coverage_cluster_ci95": [
+        0.7814406900484745,
+        0.8407797106638618
+      ],
+      "restaurants": 73,
+      "per_class": [
+        {
+          "class": 0,
+          "n": 206,
+          "accepted": 147,
+          "coverage": 0.7135922330097088,
+          "error": 0.02040816326530612,
+          "error_cluster_ci95": [
+            0.0,
+            0.0469864714897215
+          ],
+          "coverage_cluster_ci95": [
+            0.6519802877376902,
+            0.7714316502463054
+          ],
+          "restaurants": 54
+        },
+        {
+          "class": 1,
+          "n": 69,
+          "accepted": 19,
+          "coverage": 0.2753623188405797,
+          "error": 0.8421052631578947,
+          "error_cluster_ci95": [
+            0.6666666666666666,
+            1.0
+          ],
+          "coverage_cluster_ci95": [
+            0.18460526315789474,
+            0.3888888888888889
+          ],
+          "restaurants": 31
+        },
+        {
+          "class": 2,
+          "n": 539,
+          "accepted": 493,
+          "coverage": 0.9146567717996289,
+          "error": 0.008113590263691683,
+          "error_cluster_ci95": [
+            0.0017451246875969135,
+            0.01917218951055721
+          ],
+          "coverage_cluster_ci95": [
+            0.890388241029861,
+            0.9366920694680592
+          ],
+          "restaurants": 61
+        }
+      ],
+      "empirical_calibration_error_targets": [
+        {
+          "target_calibration_error": 0.1,
+          "calibration_selected_threshold": -0.9853631854057312,
+          "test_coverage": 0.961916461916462,
+          "test_error": 0.08045977011494253
+        },
+        {
+          "target_calibration_error": 0.2,
+          "calibration_selected_threshold": -1.0976629257202148,
+          "test_coverage": 0.9987714987714987,
+          "test_error": 0.0984009840098401
+        }
+      ]
+    },
+    {
+      "model": "word_logistic",
+      "confidence_method": "top_two_margin",
+      "group": "temporal",
+      "test_n": 3003,
+      "calibration_threshold": 0.6315532922744751,
+      "test_coverage": 0.8078588078588078,
+      "test_selective_error": 0.04657873042044518,
+      "full_error": 0.11655011655011654,
+      "aurc": 0.023362349371410664,
+      "error_at_exact_80pct_test_ranking": 0.04537885095753539,
+      "error_cluster_ci95": [
+        0.03703155122960455,
+        0.0555593607305936
+      ],
+      "coverage_cluster_ci95": [
+        0.7915011730504412,
+        0.8239388937021189
+      ],
+      "restaurants": 284,
+      "per_class": [
+        {
+          "class": 0,
+          "n": 804,
+          "accepted": 565,
+          "coverage": 0.7027363184079602,
+          "error": 0.02831858407079646,
+          "error_cluster_ci95": [
+            0.01567538748047579,
+            0.04214769726623175
+          ],
+          "coverage_cluster_ci95": [
+            0.6708825899013061,
+            0.7374599744545013
+          ],
+          "restaurants": 225
+        },
+        {
+          "class": 1,
+          "n": 260,
+          "accepted": 97,
+          "coverage": 0.3730769230769231,
+          "error": 0.9072164948453608,
+          "error_cluster_ci95": [
+            0.8494623655913979,
+            0.9607938320959452
+          ],
+          "coverage_cluster_ci95": [
+            0.3065036359371335,
+            0.44108498780912575
+          ],
+          "restaurants": 127
+        },
+        {
+          "class": 2,
+          "n": 1939,
+          "accepted": 1764,
+          "coverage": 0.9097472924187726,
+          "error": 0.00510204081632653,
+          "error_cluster_ci95": [
+            0.0021005841360934615,
+            0.008794655312507199
+          ],
+          "coverage_cluster_ci95": [
+            0.8948986365019221,
+            0.9217352350109828
+          ],
+          "restaurants": 239
+        }
+      ],
+      "empirical_calibration_error_targets": [
+        {
+          "target_calibration_error": 0.1,
+          "calibration_selected_threshold": 0.10914939641952515,
+          "test_coverage": 0.972027972027972,
+          "test_error": 0.10346008907159986
+        },
+        {
+          "target_calibration_error": 0.2,
+          "calibration_selected_threshold": 0.0008955299854278564,
+          "test_coverage": 1.0,
+          "test_error": 0.11655011655011654
+        }
+      ]
+    },
+    {
+      "model": "word_logistic",
+      "confidence_method": "top_two_margin",
+      "group": "unseen",
+      "test_n": 814,
+      "calibration_threshold": 0.6315532922744751,
+      "test_coverage": 0.816953316953317,
+      "test_selective_error": 0.03458646616541353,
+      "full_error": 0.09950859950859951,
+      "aurc": 0.020467433234537133,
+      "error_at_exact_80pct_test_ranking": 0.03225806451612903,
+      "error_cluster_ci95": [
+        0.022155144976619304,
+        0.04968077956989247
+      ],
+      "coverage_cluster_ci95": [
+        0.78680539921498,
+        0.8494032492955405
+      ],
+      "restaurants": 73,
+      "per_class": [
+        {
+          "class": 0,
+          "n": 206,
+          "accepted": 153,
+          "coverage": 0.7427184466019418,
+          "error": 0.0196078431372549,
+          "error_cluster_ci95": [
+            0.0,
+            0.045162201567340986
+          ],
+          "coverage_cluster_ci95": [
+            0.6844765825491873,
+            0.7971729984701683
+          ],
+          "restaurants": 54
+        },
+        {
+          "class": 1,
+          "n": 69,
+          "accepted": 19,
+          "coverage": 0.2753623188405797,
+          "error": 0.8947368421052632,
+          "error_cluster_ci95": [
+            0.75,
+            1.0
+          ],
+          "coverage_cluster_ci95": [
+            0.17354820936639118,
+            0.40390624999999997
+          ],
+          "restaurants": 31
+        },
+        {
+          "class": 2,
+          "n": 539,
+          "accepted": 493,
+          "coverage": 0.9146567717996289,
+          "error": 0.006085192697768763,
+          "error_cluster_ci95": [
+            0.0,
+            0.01587811973664063
+          ],
+          "coverage_cluster_ci95": [
+            0.8870318930041152,
+            0.9384629294755877
+          ],
+          "restaurants": 61
+        }
+      ],
+      "empirical_calibration_error_targets": [
+        {
+          "target_calibration_error": 0.1,
+          "calibration_selected_threshold": 0.10914939641952515,
+          "test_coverage": 0.9692874692874693,
+          "test_error": 0.08491761723700887
+        },
+        {
+          "target_calibration_error": 0.2,
+          "calibration_selected_threshold": 0.0008955299854278564,
+          "test_coverage": 0.9987714987714987,
+          "test_error": 0.0984009840098401
+        }
+      ]
+    },
+    {
+      "model": "word_logistic",
+      "confidence_method": "prototype_proximity",
+      "group": "temporal",
+      "test_n": 3003,
+      "calibration_threshold": -0.8567098379135132,
+      "test_coverage": 0.8158508158508159,
+      "test_selective_error": 0.09918367346938775,
+      "full_error": 0.11655011655011654,
+      "aurc": 0.08304687113151211,
+      "error_at_exact_80pct_test_ranking": 0.09991673605328892,
+      "error_cluster_ci95": [
+        0.08477039691041834,
+        0.11441693776743357
+      ],
+      "coverage_cluster_ci95": [
+        0.7904898497125873,
+        0.8400502443123298
+      ],
+      "restaurants": 284,
+      "per_class": [
+        {
+          "class": 0,
+          "n": 804,
+          "accepted": 580,
+          "coverage": 0.7213930348258707,
+          "error": 0.06896551724137931,
+          "error_cluster_ci95": [
+            0.04906325442211839,
+            0.09131671472131758
+          ],
+          "coverage_cluster_ci95": [
+            0.6746959333772142,
+            0.7639948193389278
+          ],
+          "restaurants": 225
+        },
+        {
+          "class": 1,
+          "n": 260,
+          "accepted": 203,
+          "coverage": 0.7807692307692308,
+          "error": 0.7438423645320197,
+          "error_cluster_ci95": [
+            0.6866243014020983,
+            0.7991294642857143
+          ],
+          "coverage_cluster_ci95": [
+            0.7163387345679012,
+            0.8339232615507701
+          ],
+          "restaurants": 127
+        },
+        {
+          "class": 2,
+          "n": 1939,
+          "accepted": 1667,
+          "coverage": 0.8597215059308922,
+          "error": 0.03119376124775045,
+          "error_cluster_ci95": [
+            0.02273872445384073,
+            0.04113234046081941
+          ],
+          "coverage_cluster_ci95": [
+            0.8351924969475476,
+            0.8812676924374329
+          ],
+          "restaurants": 239
+        }
+      ],
+      "empirical_calibration_error_targets": [
+        {
+          "target_calibration_error": 0.1,
+          "calibration_selected_threshold": -0.7797569036483765,
+          "test_coverage": 0.5181485181485181,
+          "test_error": 0.08868894601542417
+        },
+        {
+          "target_calibration_error": 0.2,
+          "calibration_selected_threshold": -1.1807608604431152,
+          "test_coverage": 1.0,
+          "test_error": 0.11655011655011654
+        }
+      ]
+    },
+    {
+      "model": "word_logistic",
+      "confidence_method": "prototype_proximity",
+      "group": "unseen",
+      "test_n": 814,
+      "calibration_threshold": -0.8567098379135132,
+      "test_coverage": 0.8488943488943489,
+      "test_selective_error": 0.08827785817655572,
+      "full_error": 0.09950859950859951,
+      "aurc": 0.06538804174593002,
+      "error_at_exact_80pct_test_ranking": 0.08755760368663594,
+      "error_cluster_ci95": [
+        0.057183768002933386,
+        0.11833343083343083
+      ],
+      "coverage_cluster_ci95": [
+        0.8122974224417348,
+        0.8804036296920712
+      ],
+      "restaurants": 73,
+      "per_class": [
+        {
+          "class": 0,
+          "n": 206,
+          "accepted": 156,
+          "coverage": 0.7572815533980582,
+          "error": 0.038461538461538464,
+          "error_cluster_ci95": [
+            0.006848150218991706,
+            0.07778985507246376
+          ],
+          "coverage_cluster_ci95": [
+            0.6758168693009119,
+            0.8296112192232845
+          ],
+          "restaurants": 54
+        },
+        {
+          "class": 1,
+          "n": 69,
+          "accepted": 58,
+          "coverage": 0.8405797101449275,
+          "error": 0.7241379310344828,
+          "error_cluster_ci95": [
+            0.5882352941176471,
+            0.8181818181818182
+          ],
+          "coverage_cluster_ci95": [
+            0.75,
+            0.9167091836734693
+          ],
+          "restaurants": 31
+        },
+        {
+          "class": 2,
+          "n": 539,
+          "accepted": 477,
+          "coverage": 0.8849721706864564,
+          "error": 0.027253668763102725,
+          "error_cluster_ci95": [
+            0.011851119894598154,
+            0.044505075830199345
+          ],
+          "coverage_cluster_ci95": [
+            0.8542899311095677,
+            0.9109752000716674
+          ],
+          "restaurants": 61
+        }
+      ],
+      "empirical_calibration_error_targets": [
+        {
+          "target_calibration_error": 0.1,
+          "calibration_selected_threshold": -0.7797569036483765,
+          "test_coverage": 0.5307125307125307,
+          "test_error": 0.0763888888888889
+        },
+        {
+          "target_calibration_error": 0.2,
+          "calibration_selected_threshold": -1.1807608604431152,
+          "test_coverage": 1.0,
+          "test_error": 0.09950859950859951
+        }
+      ]
+    },
+    {
+      "model": "contextual_logistic",
+      "confidence_method": "maximum_probability",
+      "group": "temporal",
+      "test_n": 3003,
+      "calibration_threshold": 0.7183170318603516,
+      "test_coverage": 0.8111888111888111,
+      "test_selective_error": 0.05993431855500821,
+      "full_error": 0.13053613053613053,
+      "aurc": 0.03061164862096444,
+      "error_at_exact_80pct_test_ranking": 0.057035803497085764,
+      "error_cluster_ci95": [
+        0.05004218699365243,
+        0.07031470805498458
+      ],
+      "coverage_cluster_ci95": [
+        0.7966411264949811,
+        0.8259665141742912
+      ],
+      "restaurants": 284,
+      "per_class": [
+        {
+          "class": 0,
+          "n": 804,
+          "accepted": 605,
+          "coverage": 0.7524875621890548,
+          "error": 0.04297520661157025,
+          "error_cluster_ci95": [
+            0.024663104321877755,
+            0.06227942953831278
+          ],
+          "coverage_cluster_ci95": [
+            0.7219339863245018,
+            0.7861588462253475
+          ],
+          "restaurants": 225
+        },
+        {
+          "class": 1,
+          "n": 260,
+          "accepted": 98,
+          "coverage": 0.3769230769230769,
+          "error": 0.9693877551020408,
+          "error_cluster_ci95": [
+            0.931344049247606,
+            1.0
+          ],
+          "coverage_cluster_ci95": [
+            0.3187154496202043,
+            0.4377413579396777
+          ],
+          "restaurants": 127
+        },
+        {
+          "class": 2,
+          "n": 1939,
+          "accepted": 1733,
+          "coverage": 0.8937596699329551,
+          "error": 0.014425851125216388,
+          "error_cluster_ci95": [
+            0.008982196107986397,
+            0.021113346448512125
+          ],
+          "coverage_cluster_ci95": [
+            0.8789964285714286,
+            0.9060843015269697
+          ],
+          "restaurants": 239
+        }
+      ],
+      "empirical_calibration_error_targets": [
+        {
+          "target_calibration_error": 0.1,
+          "calibration_selected_threshold": 0.5516579151153564,
+          "test_coverage": 0.9137529137529138,
+          "test_error": 0.09110787172011661
+        },
+        {
+          "target_calibration_error": 0.2,
+          "calibration_selected_threshold": 0.3537355363368988,
+          "test_coverage": 0.9993339993339994,
+          "test_error": 0.13028990336554483
+        }
+      ]
+    },
+    {
+      "model": "contextual_logistic",
+      "confidence_method": "maximum_probability",
+      "group": "unseen",
+      "test_n": 814,
+      "calibration_threshold": 0.7183170318603516,
+      "test_coverage": 0.8255528255528255,
+      "test_selective_error": 0.0625,
+      "full_error": 0.12776412776412777,
+      "aurc": 0.030827595237336202,
+      "error_at_exact_80pct_test_ranking": 0.05222734254992319,
+      "error_cluster_ci95": [
+        0.04117553983618764,
+        0.08710964111064345
+      ],
+      "coverage_cluster_ci95": [
+        0.7906656078924257,
+        0.8561823167038035
+      ],
+      "restaurants": 73,
+      "per_class": [
+        {
+          "class": 0,
+          "n": 206,
+          "accepted": 163,
+          "coverage": 0.7912621359223301,
+          "error": 0.049079754601226995,
+          "error_cluster_ci95": [
+            0.019721128059001006,
+            0.08197282730743317
+          ],
+          "coverage_cluster_ci95": [
+            0.7247086002310197,
+            0.8488957169459963
+          ],
+          "restaurants": 54
+        },
+        {
+          "class": 1,
+          "n": 69,
+          "accepted": 26,
+          "coverage": 0.37681159420289856,
+          "error": 1.0,
+          "error_cluster_ci95": [
+            1.0,
+            1.0
+          ],
+          "coverage_cluster_ci95": [
+            0.27689655172413796,
+            0.5
+          ],
+          "restaurants": 31
+        },
+        {
+          "class": 2,
+          "n": 539,
+          "accepted": 483,
+          "coverage": 0.8961038961038961,
+          "error": 0.016563146997929608,
+          "error_cluster_ci95": [
+            0.0059509191692394044,
+            0.03117495070374651
+          ],
+          "coverage_cluster_ci95": [
+            0.8555743043632394,
+            0.9299373510432202
+          ],
+          "restaurants": 61
+        }
+      ],
+      "empirical_calibration_error_targets": [
+        {
+          "target_calibration_error": 0.1,
+          "calibration_selected_threshold": 0.5516579151153564,
+          "test_coverage": 0.9275184275184275,
+          "test_error": 0.09536423841059603
+        },
+        {
+          "target_calibration_error": 0.2,
+          "calibration_selected_threshold": 0.3537355363368988,
+          "test_coverage": 0.9987714987714987,
+          "test_error": 0.12669126691266913
+        }
+      ]
+    },
+    {
+      "model": "contextual_logistic",
+      "confidence_method": "negative_entropy",
+      "group": "temporal",
+      "test_n": 3003,
+      "calibration_threshold": -0.7450471520423889,
+      "test_coverage": 0.8111888111888111,
+      "test_selective_error": 0.05870279146141215,
+      "full_error": 0.13053613053613053,
+      "aurc": 0.03062096101546226,
+      "error_at_exact_80pct_test_ranking": 0.0578684429641965,
+      "error_cluster_ci95": [
+        0.04917840293430023,
+        0.06852286867774235
+      ],
+      "coverage_cluster_ci95": [
+        0.7962574998113255,
+        0.8263417063323488
+      ],
+      "restaurants": 284,
+      "per_class": [
+        {
+          "class": 0,
+          "n": 804,
+          "accepted": 605,
+          "coverage": 0.7524875621890548,
+          "error": 0.04132231404958678,
+          "error_cluster_ci95": [
+            0.024011465198158347,
+            0.06098101017242056
+          ],
+          "coverage_cluster_ci95": [
+            0.7207928683943424,
+            0.788089530506428
+          ],
+          "restaurants": 225
+        },
+        {
+          "class": 1,
+          "n": 260,
+          "accepted": 96,
+          "coverage": 0.36923076923076925,
+          "error": 0.9791666666666666,
+          "error_cluster_ci95": [
+            0.9456521739130435,
+            1.0
+          ],
+          "coverage_cluster_ci95": [
+            0.3096101179155572,
+            0.431100463949505
+          ],
+          "restaurants": 127
+        },
+        {
+          "class": 2,
+          "n": 1939,
+          "accepted": 1735,
+          "coverage": 0.8947911294481692,
+          "error": 0.0138328530259366,
+          "error_cluster_ci95": [
+            0.008422094402869023,
+            0.020933798009890363
+          ],
+          "coverage_cluster_ci95": [
+            0.8787842835130971,
+            0.9077911893071468
+          ],
+          "restaurants": 239
+        }
+      ],
+      "empirical_calibration_error_targets": [
+        {
+          "target_calibration_error": 0.1,
+          "calibration_selected_threshold": -0.9295992851257324,
+          "test_coverage": 0.9074259074259075,
+          "test_error": 0.09211009174311927
+        },
+        {
+          "target_calibration_error": 0.2,
+          "calibration_selected_threshold": -1.0976746082305908,
+          "test_coverage": 1.0,
+          "test_error": 0.13053613053613053
+        }
+      ]
+    },
+    {
+      "model": "contextual_logistic",
+      "confidence_method": "negative_entropy",
+      "group": "unseen",
+      "test_n": 814,
+      "calibration_threshold": -0.7450471520423889,
+      "test_coverage": 0.8218673218673219,
+      "test_selective_error": 0.059790732436472344,
+      "full_error": 0.12776412776412777,
+      "aurc": 0.0303680155708239,
+      "error_at_exact_80pct_test_ranking": 0.055299539170506916,
+      "error_cluster_ci95": [
+        0.0396122000675904,
+        0.08333681135225375
+      ],
+      "coverage_cluster_ci95": [
+        0.7907586282583964,
+        0.8514132575931102
+      ],
+      "restaurants": 73,
+      "per_class": [
+        {
+          "class": 0,
+          "n": 206,
+          "accepted": 160,
+          "coverage": 0.7766990291262136,
+          "error": 0.0375,
+          "error_cluster_ci95": [
+            0.013420581655480985,
+            0.06622616292986516
+          ],
+          "coverage_cluster_ci95": [
+            0.7083216292134832,
+            0.8398311688311688
+          ],
+          "restaurants": 54
+        },
+        {
+          "class": 1,
+          "n": 69,
+          "accepted": 26,
+          "coverage": 0.37681159420289856,
+          "error": 1.0,
+          "error_cluster_ci95": [
+            1.0,
+            1.0
+          ],
+          "coverage_cluster_ci95": [
+            0.27689655172413796,
+            0.5
+          ],
+          "restaurants": 31
+        },
+        {
+          "class": 2,
+          "n": 539,
+          "accepted": 483,
+          "coverage": 0.8961038961038961,
+          "error": 0.016563146997929608,
+          "error_cluster_ci95": [
+            0.0059749145709651515,
+            0.031022031823745397
+          ],
+          "coverage_cluster_ci95": [
+            0.8615947420634921,
+            0.9259259259259259
+          ],
+          "restaurants": 61
+        }
+      ],
+      "empirical_calibration_error_targets": [
+        {
+          "target_calibration_error": 0.1,
+          "calibration_selected_threshold": -0.9295992851257324,
+          "test_coverage": 0.9090909090909091,
+          "test_error": 0.08513513513513514
+        },
+        {
+          "target_calibration_error": 0.2,
+          "calibration_selected_threshold": -1.0976746082305908,
+          "test_coverage": 1.0,
+          "test_error": 0.12776412776412777
+        }
+      ]
+    },
+    {
+      "model": "contextual_logistic",
+      "confidence_method": "top_two_margin",
+      "group": "temporal",
+      "test_n": 3003,
+      "calibration_threshold": 0.5215978026390076,
+      "test_coverage": 0.8125208125208125,
+      "test_selective_error": 0.05983606557377049,
+      "full_error": 0.13053613053613053,
+      "aurc": 0.03080996748420181,
+      "error_at_exact_80pct_test_ranking": 0.05870108243130724,
+      "error_cluster_ci95": [
+        0.050139993831287866,
+        0.07039311137164744
+      ],
+      "coverage_cluster_ci95": [
+        0.7966882715488997,
+        0.8285341392669316
+      ],
+      "restaurants": 284,
+      "per_class": [
+        {
+          "class": 0,
+          "n": 804,
+          "accepted": 605,
+          "coverage": 0.7524875621890548,
+          "error": 0.04132231404958678,
+          "error_cluster_ci95": [
+            0.02340174485125858,
+            0.06122540908255194
+          ],
+          "coverage_cluster_ci95": [
+            0.7207629227545258,
+            0.7883305007318918
+          ],
+          "restaurants": 225
+        },
+        {
+          "class": 1,
+          "n": 260,
+          "accepted": 98,
+          "coverage": 0.3769230769230769,
+          "error": 0.9795918367346939,
+          "error_cluster_ci95": [
+            0.9452017160921271,
+            1.0
+          ],
+          "coverage_cluster_ci95": [
+            0.31751387130659625,
+            0.43911479223487887
+          ],
+          "restaurants": 127
+        },
+        {
+          "class": 2,
+          "n": 1939,
+          "accepted": 1737,
+          "coverage": 0.8958225889633832,
+          "error": 0.014392630972941854,
+          "error_cluster_ci95": [
+            0.008941895675432158,
+            0.021154116620267772
+          ],
+          "coverage_cluster_ci95": [
+            0.8819888544202411,
+            0.9082902906704586
+          ],
+          "restaurants": 239
+        }
+      ],
+      "empirical_calibration_error_targets": [
+        {
+          "target_calibration_error": 0.1,
+          "calibration_selected_threshold": 0.25743454694747925,
+          "test_coverage": 0.906093906093906,
+          "test_error": 0.08857037853730246
+        },
+        {
+          "target_calibration_error": 0.2,
+          "calibration_selected_threshold": 4.3272972106933594e-05,
+          "test_coverage": 1.0,
+          "test_error": 0.13053613053613053
+        }
+      ]
+    },
+    {
+      "model": "contextual_logistic",
+      "confidence_method": "top_two_margin",
+      "group": "unseen",
+      "test_n": 814,
+      "calibration_threshold": 0.5215978026390076,
+      "test_coverage": 0.8243243243243243,
+      "test_selective_error": 0.05812220566318927,
+      "full_error": 0.12776412776412777,
+      "aurc": 0.03150141886454394,
+      "error_at_exact_80pct_test_ranking": 0.053763440860215055,
+      "error_cluster_ci95": [
+        0.03809277078707131,
+        0.08059712027103332
+      ],
+      "coverage_cluster_ci95": [
+        0.7904676589548617,
+        0.8559339868066523
+      ],
+      "restaurants": 73,
+      "per_class": [
+        {
+          "class": 0,
+          "n": 206,
+          "accepted": 162,
+          "coverage": 0.7864077669902912,
+          "error": 0.043209876543209874,
+          "error_cluster_ci95": [
+            0.017639408364501872,
+            0.07335810810810808
+          ],
+          "coverage_cluster_ci95": [
+            0.7209272813127139,
+            0.8461622807017544
+          ],
+          "restaurants": 54
+        },
+        {
+          "class": 1,
+          "n": 69,
+          "accepted": 24,
+          "coverage": 0.34782608695652173,
+          "error": 1.0,
+          "error_cluster_ci95": [
+            1.0,
+            1.0
+          ],
+          "coverage_cluster_ci95": [
+            0.25,
+            0.4815277777777777
+          ],
+          "restaurants": 31
+        },
+        {
+          "class": 2,
+          "n": 539,
+          "accepted": 485,
+          "coverage": 0.8998144712430427,
+          "error": 0.016494845360824743,
+          "error_cluster_ci95": [
+            0.00592798015173517,
+            0.03101584795676725
+          ],
+          "coverage_cluster_ci95": [
+            0.8624652777777778,
+            0.9331103487707262
+          ],
+          "restaurants": 61
+        }
+      ],
+      "empirical_calibration_error_targets": [
+        {
+          "target_calibration_error": 0.1,
+          "calibration_selected_threshold": 0.25743454694747925,
+          "test_coverage": 0.9176904176904177,
+          "test_error": 0.0963855421686747
+        },
+        {
+          "target_calibration_error": 0.2,
+          "calibration_selected_threshold": 4.3272972106933594e-05,
+          "test_coverage": 1.0,
+          "test_error": 0.12776412776412777
+        }
+      ]
+    },
+    {
+      "model": "contextual_logistic",
+      "confidence_method": "prototype_proximity",
+      "group": "temporal",
+      "test_n": 3003,
+      "calibration_threshold": -0.8534377813339233,
+      "test_coverage": 0.8175158175158175,
+      "test_selective_error": 0.12138492871690428,
+      "full_error": 0.13053613053613053,
+      "aurc": 0.1065160361876696,
+      "error_at_exact_80pct_test_ranking": 0.12114904246461282,
+      "error_cluster_ci95": [
+        0.10732512653582169,
+        0.13616959879000157
+      ],
+      "coverage_cluster_ci95": [
+        0.7919568219388388,
+        0.8415686291234428
+      ],
+      "restaurants": 284,
+      "per_class": [
+        {
+          "class": 0,
+          "n": 804,
+          "accepted": 587,
+          "coverage": 0.7300995024875622,
+          "error": 0.11243611584327087,
+          "error_cluster_ci95": [
+            0.0865354938271605,
+            0.1382613439760931
+          ],
+          "coverage_cluster_ci95": [
+            0.6813297042211652,
+            0.7737798641906873
+          ],
+          "restaurants": 225
+        },
+        {
+          "class": 1,
+          "n": 260,
+          "accepted": 207,
+          "coverage": 0.7961538461538461,
+          "error": 0.8260869565217391,
+          "error_cluster_ci95": [
+            0.7786997635933807,
+            0.8733112475759535
+          ],
+          "coverage_cluster_ci95": [
+            0.7400742751767236,
+            0.8439614295824487
+          ],
+          "restaurants": 127
+        },
+        {
+          "class": 2,
+          "n": 1939,
+          "accepted": 1661,
+          "coverage": 0.8566271273852502,
+          "error": 0.03672486453943408,
+          "error_cluster_ci95": [
+            0.027737517338204374,
+            0.0473137224160232
+          ],
+          "coverage_cluster_ci95": [
+            0.8316646533769428,
+            0.8790781936965536
+          ],
+          "restaurants": 239
+        }
+      ],
+      "empirical_calibration_error_targets": [
+        {
+          "target_calibration_error": 0.1,
+          "calibration_selected_threshold": -0.7273399829864502,
+          "test_coverage": 0.2733932733932734,
+          "test_error": 0.10596833130328867
+        },
+        {
+          "target_calibration_error": 0.2,
+          "calibration_selected_threshold": -1.1807608604431152,
+          "test_coverage": 1.0,
+          "test_error": 0.13053613053613053
+        }
+      ]
+    },
+    {
+      "model": "contextual_logistic",
+      "confidence_method": "prototype_proximity",
+      "group": "unseen",
+      "test_n": 814,
+      "calibration_threshold": -0.8534377813339233,
+      "test_coverage": 0.8476658476658476,
+      "test_selective_error": 0.11739130434782609,
+      "full_error": 0.12776412776412777,
+      "aurc": 0.09077906791627348,
+      "error_at_exact_80pct_test_ranking": 0.11981566820276497,
+      "error_cluster_ci95": [
+        0.08107425607425608,
+        0.15279805116315234
+      ],
+      "coverage_cluster_ci95": [
+        0.8102279953145917,
+        0.8778498564936619
+      ],
+      "restaurants": 73,
+      "per_class": [
+        {
+          "class": 0,
+          "n": 206,
+          "accepted": 154,
+          "coverage": 0.7475728155339806,
+          "error": 0.07792207792207792,
+          "error_cluster_ci95": [
+            0.03596479958890031,
+            0.12396995837606323
+          ],
+          "coverage_cluster_ci95": [
+            0.6756756756756757,
+            0.8107057306062281
+          ],
+          "restaurants": 54
+        },
+        {
+          "class": 1,
+          "n": 69,
+          "accepted": 59,
+          "coverage": 0.855072463768116,
+          "error": 0.9152542372881356,
+          "error_cluster_ci95": [
+            0.7948717948717948,
+            0.9848541383989146
+          ],
+          "coverage_cluster_ci95": [
+            0.7575757575757576,
+            0.9268403547671841
+          ],
+          "restaurants": 31
+        },
+        {
+          "class": 2,
+          "n": 539,
+          "accepted": 477,
+          "coverage": 0.8849721706864564,
+          "error": 0.031446540880503145,
+          "error_cluster_ci95": [
+            0.017944352189847766,
+            0.05050748448338809
+          ],
+          "coverage_cluster_ci95": [
+            0.8536451981707317,
+            0.9120530121344453
+          ],
+          "restaurants": 61
+        }
+      ],
+      "empirical_calibration_error_targets": [
+        {
+          "target_calibration_error": 0.1,
+          "calibration_selected_threshold": -0.7273399829864502,
+          "test_coverage": 0.2727272727272727,
+          "test_error": 0.07207207207207207
+        },
+        {
+          "target_calibration_error": 0.2,
+          "calibration_selected_threshold": -1.1807608604431152,
+          "test_coverage": 1.0,
+          "test_error": 0.12776412776412777
+        }
+      ]
+    },
+    {
+      "model": "fusion_logistic",
+      "confidence_method": "maximum_probability",
+      "group": "temporal",
+      "test_n": 3003,
+      "calibration_threshold": 0.785936713218689,
+      "test_coverage": 0.8128538128538129,
+      "test_selective_error": 0.0454731667349447,
+      "full_error": 0.10656010656010656,
+      "aurc": 0.020598509551517475,
+      "error_at_exact_80pct_test_ranking": 0.04121565362198168,
+      "error_cluster_ci95": [
+        0.03585345752531952,
+        0.05628604741651688
+      ],
+      "coverage_cluster_ci95": [
+        0.7968549752412267,
+        0.8291498312193126
+      ],
+      "restaurants": 284,
+      "per_class": [
+        {
+          "class": 0,
+          "n": 804,
+          "accepted": 592,
+          "coverage": 0.736318407960199,
+          "error": 0.018581081081081082,
+          "error_cluster_ci95": [
+            0.0072572513969387685,
+            0.031011246664125042
+          ],
+          "coverage_cluster_ci95": [
+            0.7031341349986713,
+            0.7718666842240988
+          ],
+          "restaurants": 225
+        },
+        {
+          "class": 1,
+          "n": 260,
+          "accepted": 95,
+          "coverage": 0.36538461538461536,
+          "error": 0.8947368421052632,
+          "error_cluster_ci95": [
+            0.8317678252651475,
+            0.9469142990218911
+          ],
+          "coverage_cluster_ci95": [
+            0.29998898678414093,
+            0.4275870772337203
+          ],
+          "restaurants": 127
+        },
+        {
+          "class": 2,
+          "n": 1939,
+          "accepted": 1754,
+          "coverage": 0.9045899948427024,
+          "error": 0.00855188141391106,
+          "error_cluster_ci95": [
+            0.00445560135067679,
+            0.013751417652859959
+          ],
+          "coverage_cluster_ci95": [
+            0.889998743718593,
+            0.9166708167330677
+          ],
+          "restaurants": 239
+        }
+      ],
+      "empirical_calibration_error_targets": [
+        {
+          "target_calibration_error": 0.1,
+          "calibration_selected_threshold": 0.48256760835647583,
+          "test_coverage": 0.9760239760239761,
+          "test_error": 0.09621289662231321
+        },
+        {
+          "target_calibration_error": 0.2,
+          "calibration_selected_threshold": 0.34857362508773804,
+          "test_coverage": 1.0,
+          "test_error": 0.10656010656010656
+        }
+      ]
+    },
+    {
+      "model": "fusion_logistic",
+      "confidence_method": "maximum_probability",
+      "group": "unseen",
+      "test_n": 814,
+      "calibration_threshold": 0.785936713218689,
+      "test_coverage": 0.8353808353808354,
+      "test_selective_error": 0.03676470588235294,
+      "full_error": 0.09950859950859951,
+      "aurc": 0.020561099800096284,
+      "error_at_exact_80pct_test_ranking": 0.03379416282642089,
+      "error_cluster_ci95": [
+        0.023254775747508307,
+        0.052953524921418936
+      ],
+      "coverage_cluster_ci95": [
+        0.8086705363963768,
+        0.8642738631117266
+      ],
+      "restaurants": 73,
+      "per_class": [
+        {
+          "class": 0,
+          "n": 206,
+          "accepted": 168,
+          "coverage": 0.8155339805825242,
+          "error": 0.017857142857142856,
+          "error_cluster_ci95": [
+            0.0,
+            0.04054446888749214
+          ],
+          "coverage_cluster_ci95": [
+            0.7510833333333333,
+            0.870038990825688
+          ],
+          "restaurants": 54
+        },
+        {
+          "class": 1,
+          "n": 69,
+          "accepted": 20,
+          "coverage": 0.2898550724637681,
+          "error": 0.85,
+          "error_cluster_ci95": [
+            0.6818181818181818,
+            1.0
+          ],
+          "coverage_cluster_ci95": [
+            0.20427829414980866,
+            0.4027960526315789
+          ],
+          "restaurants": 31
+        },
+        {
+          "class": 2,
+          "n": 539,
+          "accepted": 492,
+          "coverage": 0.9128014842300557,
+          "error": 0.01016260162601626,
+          "error_cluster_ci95": [
+            0.002002451504951651,
+            0.022126352015732546
+          ],
+          "coverage_cluster_ci95": [
+            0.887001409167417,
+            0.9367095065874451
+          ],
+          "restaurants": 61
+        }
+      ],
+      "empirical_calibration_error_targets": [
+        {
+          "target_calibration_error": 0.1,
+          "calibration_selected_threshold": 0.48256760835647583,
+          "test_coverage": 0.9754299754299754,
+          "test_error": 0.09319899244332494
+        },
+        {
+          "target_calibration_error": 0.2,
+          "calibration_selected_threshold": 0.34857362508773804,
+          "test_coverage": 1.0,
+          "test_error": 0.09950859950859951
+        }
+      ]
+    },
+    {
+      "model": "fusion_logistic",
+      "confidence_method": "negative_entropy",
+      "group": "temporal",
+      "test_n": 3003,
+      "calibration_threshold": -0.6034454107284546,
+      "test_coverage": 0.8035298035298035,
+      "test_selective_error": 0.04102776626605885,
+      "full_error": 0.10656010656010656,
+      "aurc": 0.020656746715589962,
+      "error_at_exact_80pct_test_ranking": 0.03996669442131557,
+      "error_cluster_ci95": [
+        0.03195425659242971,
+        0.05100910352883418
+      ],
+      "coverage_cluster_ci95": [
+        0.7869672439180273,
+        0.819789569619778
+      ],
+      "restaurants": 284,
+      "per_class": [
+        {
+          "class": 0,
+          "n": 804,
+          "accepted": 584,
+          "coverage": 0.7263681592039801,
+          "error": 0.017123287671232876,
+          "error_cluster_ci95": [
+            0.0068143100511073255,
+            0.02837005404179736
+          ],
+          "coverage_cluster_ci95": [
+            0.691380760721001,
+            0.7648517303843991
+          ],
+          "restaurants": 225
+        },
+        {
+          "class": 1,
+          "n": 260,
+          "accepted": 85,
+          "coverage": 0.3269230769230769,
+          "error": 0.8941176470588236,
+          "error_cluster_ci95": [
+            0.8235140931372549,
+            0.9480619895568348
+          ],
+          "coverage_cluster_ci95": [
+            0.26819236608111036,
+            0.3857743307997356
+          ],
+          "restaurants": 127
+        },
+        {
+          "class": 2,
+          "n": 1939,
+          "accepted": 1744,
+          "coverage": 0.8994326972666323,
+          "error": 0.007454128440366973,
+          "error_cluster_ci95": [
+            0.003601224921106167,
+            0.01256272110450155
+          ],
+          "coverage_cluster_ci95": [
+            0.8834949944046215,
+            0.9118373140468577
+          ],
+          "restaurants": 239
+        }
+      ],
+      "empirical_calibration_error_targets": [
+        {
+          "target_calibration_error": 0.1,
+          "calibration_selected_threshold": -1.022793173789978,
+          "test_coverage": 0.9823509823509824,
+          "test_error": 0.09694915254237288
+        },
+        {
+          "target_calibration_error": 0.2,
+          "calibration_selected_threshold": -1.097586750984192,
+          "test_coverage": 1.0,
+          "test_error": 0.10656010656010656
+        }
+      ]
+    },
+    {
+      "model": "fusion_logistic",
+      "confidence_method": "negative_entropy",
+      "group": "unseen",
+      "test_n": 814,
+      "calibration_threshold": -0.6034454107284546,
+      "test_coverage": 0.8267813267813268,
+      "test_selective_error": 0.03417533432392273,
+      "full_error": 0.09950859950859951,
+      "aurc": 0.020309420747441718,
+      "error_at_exact_80pct_test_ranking": 0.03379416282642089,
+      "error_cluster_ci95": [
+        0.021673686616384236,
+        0.05133140868829429
+      ],
+      "coverage_cluster_ci95": [
+        0.7972686425618504,
+        0.8584794359959621
+      ],
+      "restaurants": 73,
+      "per_class": [
+        {
+          "class": 0,
+          "n": 206,
+          "accepted": 165,
+          "coverage": 0.8009708737864077,
+          "error": 0.01818181818181818,
+          "error_cluster_ci95": [
+            0.0,
+            0.04142628205128205
+          ],
+          "coverage_cluster_ci95": [
+            0.7340248226950354,
+            0.8615476190476191
+          ],
+          "restaurants": 54
+        },
+        {
+          "class": 1,
+          "n": 69,
+          "accepted": 20,
+          "coverage": 0.2898550724637681,
+          "error": 0.8,
+          "error_cluster_ci95": [
+            0.6153846153846154,
+            0.95
+          ],
+          "coverage_cluster_ci95": [
+            0.18885416666666666,
+            0.4186125078566939
+          ],
+          "restaurants": 31
+        },
+        {
+          "class": 2,
+          "n": 539,
+          "accepted": 488,
+          "coverage": 0.9053803339517625,
+          "error": 0.00819672131147541,
+          "error_cluster_ci95": [
+            0.0016045649877074995,
+            0.01919171689036239
+          ],
+          "coverage_cluster_ci95": [
+            0.8749942449355432,
+            0.9302674663666983
+          ],
+          "restaurants": 61
+        }
+      ],
+      "empirical_calibration_error_targets": [
+        {
+          "target_calibration_error": 0.1,
+          "calibration_selected_threshold": -1.022793173789978,
+          "test_coverage": 0.9717444717444718,
+          "test_error": 0.08596713021491782
+        },
+        {
+          "target_calibration_error": 0.2,
+          "calibration_selected_threshold": -1.097586750984192,
+          "test_coverage": 1.0,
+          "test_error": 0.09950859950859951
+        }
+      ]
+    },
+    {
+      "model": "fusion_logistic",
+      "confidence_method": "top_two_margin",
+      "group": "temporal",
+      "test_n": 3003,
+      "calibration_threshold": 0.6255053877830505,
+      "test_coverage": 0.8125208125208125,
+      "test_selective_error": 0.04549180327868853,
+      "full_error": 0.10656010656010656,
+      "aurc": 0.02078449951884866,
+      "error_at_exact_80pct_test_ranking": 0.041631973355537054,
+      "error_cluster_ci95": [
+        0.03572963400052501,
+        0.05627523018005769
+      ],
+      "coverage_cluster_ci95": [
+        0.7968172558704788,
+        0.8287968873674496
+      ],
+      "restaurants": 284,
+      "per_class": [
+        {
+          "class": 0,
+          "n": 804,
+          "accepted": 590,
+          "coverage": 0.7338308457711443,
+          "error": 0.01694915254237288,
+          "error_cluster_ci95": [
+            0.006587378848499113,
+            0.028895400434975536
+          ],
+          "coverage_cluster_ci95": [
+            0.701560405256068,
+            0.7688438948895278
+          ],
+          "restaurants": 225
+        },
+        {
+          "class": 1,
+          "n": 260,
+          "accepted": 98,
+          "coverage": 0.3769230769230769,
+          "error": 0.8877551020408163,
+          "error_cluster_ci95": [
+            0.8181818181818182,
+            0.9462508579272478
+          ],
+          "coverage_cluster_ci95": [
+            0.3119850877192982,
+            0.43686743935651395
+          ],
+          "restaurants": 127
+        },
+        {
+          "class": 2,
+          "n": 1939,
+          "accepted": 1752,
+          "coverage": 0.9035585353274884,
+          "error": 0.007990867579908675,
+          "error_cluster_ci95": [
+            0.003943484213228374,
+            0.012959313525188254
+          ],
+          "coverage_cluster_ci95": [
+            0.8889986180904522,
+            0.9154691866508775
+          ],
+          "restaurants": 239
+        }
+      ],
+      "empirical_calibration_error_targets": [
+        {
+          "target_calibration_error": 0.1,
+          "calibration_selected_threshold": 0.1015923023223877,
+          "test_coverage": 0.9746919746919747,
+          "test_error": 0.09702767338571916
+        },
+        {
+          "target_calibration_error": 0.2,
+          "calibration_selected_threshold": 0.0008005499839782715,
+          "test_coverage": 0.9996669996669997,
+          "test_error": 0.10659560293137908
+        }
+      ]
+    },
+    {
+      "model": "fusion_logistic",
+      "confidence_method": "top_two_margin",
+      "group": "unseen",
+      "test_n": 814,
+      "calibration_threshold": 0.6255053877830505,
+      "test_coverage": 0.8366093366093366,
+      "test_selective_error": 0.0381791483113069,
+      "full_error": 0.09950859950859951,
+      "aurc": 0.020823734265329602,
+      "error_at_exact_80pct_test_ranking": 0.03379416282642089,
+      "error_cluster_ci95": [
+        0.023635291206071603,
+        0.054224784662406225
+      ],
+      "coverage_cluster_ci95": [
+        0.8100372150530591,
+        0.8647452498073039
+      ],
+      "restaurants": 73,
+      "per_class": [
+        {
+          "class": 0,
+          "n": 206,
+          "accepted": 169,
+          "coverage": 0.8203883495145631,
+          "error": 0.01775147928994083,
+          "error_cluster_ci95": [
+            0.0,
+            0.04027184597654396
+          ],
+          "coverage_cluster_ci95": [
+            0.7555496453900709,
+            0.875
+          ],
+          "restaurants": 54
+        },
+        {
+          "class": 1,
+          "n": 69,
+          "accepted": 21,
+          "coverage": 0.30434782608695654,
+          "error": 0.8571428571428571,
+          "error_cluster_ci95": [
+            0.6875,
+            1.0
+          ],
+          "coverage_cluster_ci95": [
+            0.22806462358427715,
+            0.40356598016781076
+          ],
+          "restaurants": 31
+        },
+        {
+          "class": 2,
+          "n": 539,
+          "accepted": 491,
+          "coverage": 0.9109461966604824,
+          "error": 0.010183299389002037,
+          "error_cluster_ci95": [
+            0.002006375014621593,
+            0.022230046948356803
+          ],
+          "coverage_cluster_ci95": [
+            0.8825268337432314,
+            0.9368849015677768
+          ],
+          "restaurants": 61
+        }
+      ],
+      "empirical_calibration_error_targets": [
+        {
+          "target_calibration_error": 0.1,
+          "calibration_selected_threshold": 0.1015923023223877,
+          "test_coverage": 0.9791154791154791,
+          "test_error": 0.09661229611041405
+        },
+        {
+          "target_calibration_error": 0.2,
+          "calibration_selected_threshold": 0.0008005499839782715,
+          "test_coverage": 1.0,
+          "test_error": 0.09950859950859951
+        }
+      ]
+    },
+    {
+      "model": "fusion_logistic",
+      "confidence_method": "prototype_proximity",
+      "group": "temporal",
+      "test_n": 3003,
+      "calibration_threshold": -0.8546624779701233,
+      "test_coverage": 0.8158508158508159,
+      "test_selective_error": 0.09591836734693877,
+      "full_error": 0.10656010656010656,
+      "aurc": 0.08760374885204283,
+      "error_at_exact_80pct_test_ranking": 0.09658617818484597,
+      "error_cluster_ci95": [
+        0.08231247983350938,
+        0.11005461706617914
+      ],
+      "coverage_cluster_ci95": [
+        0.7893974183784686,
+        0.8405897244842043
+      ],
+      "restaurants": 284,
+      "per_class": [
+        {
+          "class": 0,
+          "n": 804,
+          "accepted": 589,
+          "coverage": 0.7325870646766169,
+          "error": 0.07470288624787776,
+          "error_cluster_ci95": [
+            0.05132230945639201,
+            0.09667450539338479
+          ],
+          "coverage_cluster_ci95": [
+            0.6850565243901464,
+            0.7762813105279716
+          ],
+          "restaurants": 225
+        },
+        {
+          "class": 1,
+          "n": 260,
+          "accepted": 203,
+          "coverage": 0.7807692307692308,
+          "error": 0.7093596059113301,
+          "error_cluster_ci95": [
+            0.6560778885197489,
+            0.767574806949807
+          ],
+          "coverage_cluster_ci95": [
+            0.721509858812074,
+            0.8322203196347032
+          ],
+          "restaurants": 127
+        },
+        {
+          "class": 2,
+          "n": 1939,
+          "accepted": 1658,
+          "coverage": 0.8550799381124291,
+          "error": 0.028347406513872134,
+          "error_cluster_ci95": [
+            0.020386251315338322,
+            0.03757444091568157
+          ],
+          "coverage_cluster_ci95": [
+            0.8306651198037223,
+            0.8766346178945261
+          ],
+          "restaurants": 239
+        }
+      ],
+      "empirical_calibration_error_targets": [
+        {
+          "target_calibration_error": 0.1,
+          "calibration_selected_threshold": -0.8041189908981323,
+          "test_coverage": 0.6336996336996337,
+          "test_error": 0.08933263268523384
+        },
+        {
+          "target_calibration_error": 0.2,
+          "calibration_selected_threshold": -1.1807608604431152,
+          "test_coverage": 1.0,
+          "test_error": 0.10656010656010656
+        }
+      ]
+    },
+    {
+      "model": "fusion_logistic",
+      "confidence_method": "prototype_proximity",
+      "group": "unseen",
+      "test_n": 814,
+      "calibration_threshold": -0.8546624779701233,
+      "test_coverage": 0.8501228501228502,
+      "test_selective_error": 0.09248554913294797,
+      "full_error": 0.09950859950859951,
+      "aurc": 0.06275173108235592,
+      "error_at_exact_80pct_test_ranking": 0.09062980030721966,
+      "error_cluster_ci95": [
+        0.05991346963859804,
+        0.1246691035901222
+      ],
+      "coverage_cluster_ci95": [
+        0.8129899034798069,
+        0.8796159744877954
+      ],
+      "restaurants": 73,
+      "per_class": [
+        {
+          "class": 0,
+          "n": 206,
+          "accepted": 156,
+          "coverage": 0.7572815533980582,
+          "error": 0.04487179487179487,
+          "error_cluster_ci95": [
+            0.011756302521008403,
+            0.08443587662337661
+          ],
+          "coverage_cluster_ci95": [
+            0.6867481203007519,
+            0.8206971051511281
+          ],
+          "restaurants": 54
+        },
+        {
+          "class": 1,
+          "n": 69,
+          "accepted": 58,
+          "coverage": 0.8405797101449275,
+          "error": 0.7241379310344828,
+          "error_cluster_ci95": [
+            0.5951298701298702,
+            0.8275862068965517
+          ],
+          "coverage_cluster_ci95": [
+            0.7321428571428571,
+            0.9166666666666666
+          ],
+          "restaurants": 31
+        },
+        {
+          "class": 2,
+          "n": 539,
+          "accepted": 478,
+          "coverage": 0.8868274582560297,
+          "error": 0.03138075313807531,
+          "error_cluster_ci95": [
+            0.01723952937694243,
+            0.04891399361508057
+          ],
+          "coverage_cluster_ci95": [
+            0.8584194514197412,
+            0.9120530121344453
+          ],
+          "restaurants": 61
+        }
+      ],
+      "empirical_calibration_error_targets": [
+        {
+          "target_calibration_error": 0.1,
+          "calibration_selected_threshold": -0.8041189908981323,
+          "test_coverage": 0.6609336609336609,
+          "test_error": 0.07992565055762081
+        },
+        {
+          "target_calibration_error": 0.2,
+          "calibration_selected_threshold": -1.1807608604431152,
+          "test_coverage": 1.0,
+          "test_error": 0.09950859950859951
+        }
+      ]
+    }
+  ],
+  "classwise_calibration": [
+    {
+      "model": "word_logistic",
+      "group": "temporal",
+      "class": 0,
+      "n": 3003,
+      "positives": 804,
+      "ovr_ece": 0.013188502060009412,
+      "ovr_brier": 0.05537596772434605
+    },
+    {
+      "model": "word_logistic",
+      "group": "temporal",
+      "class": 1,
+      "n": 3003,
+      "positives": 260,
+      "ovr_ece": 0.027032910909130306,
+      "ovr_brier": 0.06444693778427055
+    },
+    {
+      "model": "word_logistic",
+      "group": "temporal",
+      "class": 2,
+      "n": 3003,
+      "positives": 1939,
+      "ovr_ece": 0.02237978369702191,
+      "ovr_brier": 0.05202640072558895
+    },
+    {
+      "model": "word_logistic",
+      "group": "unseen",
+      "class": 0,
+      "n": 814,
+      "positives": 206,
+      "ovr_ece": 0.03311981896455662,
+      "ovr_brier": 0.048573175623402694
+    },
+    {
+      "model": "word_logistic",
+      "group": "unseen",
+      "class": 1,
+      "n": 814,
+      "positives": 69,
+      "ovr_ece": 0.022818302076666887,
+      "ovr_brier": 0.0593938132890842
+    },
+    {
+      "model": "word_logistic",
+      "group": "unseen",
+      "class": 2,
+      "n": 814,
+      "positives": 539,
+      "ovr_ece": 0.021538770201567952,
+      "ovr_brier": 0.045016511301307405
+    },
+    {
+      "model": "contextual_logistic",
+      "group": "temporal",
+      "class": 0,
+      "n": 3003,
+      "positives": 804,
+      "ovr_ece": 0.013286616816952996,
+      "ovr_brier": 0.06489362186248253
+    },
+    {
+      "model": "contextual_logistic",
+      "group": "temporal",
+      "class": 1,
+      "n": 3003,
+      "positives": 260,
+      "ovr_ece": 0.0057650717838114976,
+      "ovr_brier": 0.06661026152759096
+    },
+    {
+      "model": "contextual_logistic",
+      "group": "temporal",
+      "class": 2,
+      "n": 3003,
+      "positives": 1939,
+      "ovr_ece": 0.0200894447989437,
+      "ovr_brier": 0.06224014978945698
+    },
+    {
+      "model": "contextual_logistic",
+      "group": "unseen",
+      "class": 0,
+      "n": 814,
+      "positives": 206,
+      "ovr_ece": 0.02707427925331843,
+      "ovr_brier": 0.06415765314465036
+    },
+    {
+      "model": "contextual_logistic",
+      "group": "unseen",
+      "class": 1,
+      "n": 814,
+      "positives": 69,
+      "ovr_ece": 0.010002638986768973,
+      "ovr_brier": 0.06351242781634811
+    },
+    {
+      "model": "contextual_logistic",
+      "group": "unseen",
+      "class": 2,
+      "n": 814,
+      "positives": 539,
+      "ovr_ece": 0.033009642806059766,
+      "ovr_brier": 0.062406809921899606
+    },
+    {
+      "model": "fusion_logistic",
+      "group": "temporal",
+      "class": 0,
+      "n": 3003,
+      "positives": 804,
+      "ovr_ece": 0.012542526234255166,
+      "ovr_brier": 0.052620778467509385
+    },
+    {
+      "model": "fusion_logistic",
+      "group": "temporal",
+      "class": 1,
+      "n": 3003,
+      "positives": 260,
+      "ovr_ece": 0.015319310117524104,
+      "ovr_brier": 0.06182069678394567
+    },
+    {
+      "model": "fusion_logistic",
+      "group": "temporal",
+      "class": 2,
+      "n": 3003,
+      "positives": 1939,
+      "ovr_ece": 0.01504217216864727,
+      "ovr_brier": 0.04529875455294219
+    },
+    {
+      "model": "fusion_logistic",
+      "group": "unseen",
+      "class": 0,
+      "n": 814,
+      "positives": 206,
+      "ovr_ece": 0.031025087758349546,
+      "ovr_brier": 0.04919288238612287
+    },
+    {
+      "model": "fusion_logistic",
+      "group": "unseen",
+      "class": 1,
+      "n": 814,
+      "positives": 69,
+      "ovr_ece": 0.023528676296993907,
+      "ovr_brier": 0.05683331295827313
+    },
+    {
+      "model": "fusion_logistic",
+      "group": "unseen",
+      "class": 2,
+      "n": 814,
+      "positives": 539,
+      "ovr_ece": 0.019595437662570735,
+      "ovr_brier": 0.044590171294340814
+    }
+  ],
+  "limitations": "Intervals cluster restaurants, not time shocks. No finite-sample risk guarantee or automatic preservation of calibration under shift is claimed. Zero-accepted bootstrap draws are assigned zero empirical error and should not be overinterpreted when coverage is tiny."
+}

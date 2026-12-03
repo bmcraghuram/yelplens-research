@@ -1,0 +1,116 @@
+{
+  "frozen_choices": true,
+  "cohort_fingerprint": "d1ec12580eb960acd9e5a748fed225d63c9d187329f43ec300f0269ae1f9b8e7",
+  "development_trials": [
+    {
+      "model": "word_logistic",
+      "parameter": 0.5,
+      "development_macro_f1": 0.4243129432624113
+    },
+    {
+      "model": "word_logistic",
+      "parameter": 2.0,
+      "development_macro_f1": 0.5312164750957854
+    },
+    {
+      "model": "word_svm",
+      "parameter": 0.5,
+      "development_macro_f1": 0.54314427630819
+    },
+    {
+      "model": "word_svm",
+      "parameter": 2.0,
+      "development_macro_f1": 0.6075232587043682
+    },
+    {
+      "model": "word_nb",
+      "parameter": 0.5,
+      "development_macro_f1": 0.3520482603815937
+    },
+    {
+      "model": "word_nb",
+      "parameter": 2.0,
+      "development_macro_f1": 0.2751805397187381
+    },
+    {
+      "model": "char_logistic",
+      "parameter": 0.5,
+      "development_macro_f1": 0.4662701840107264
+    },
+    {
+      "model": "char_logistic",
+      "parameter": 2.0,
+      "development_macro_f1": 0.5301332973697263
+    },
+    {
+      "model": "contextual_logistic",
+      "parameter": 0.5,
+      "development_macro_f1": 0.54957805907173
+    },
+    {
+      "model": "contextual_logistic",
+      "parameter": 2.0,
+      "development_macro_f1": 0.5787430892324963
+    },
+    {
+      "model": "contextual_svm",
+      "parameter": 0.5,
+      "development_macro_f1": 0.575552608311229
+    },
+    {
+      "model": "contextual_svm",
+      "parameter": 2.0,
+      "development_macro_f1": 0.5858957411384442
+    },
+    {
+      "model": "contextual_mlp",
+      "parameter": 1.0,
+      "development_macro_f1": 0.5902129887069646
+    },
+    {
+      "model": "fusion_logistic",
+      "parameter": 0.5,
+      "development_macro_f1": 0.5575035111156784
+    },
+    {
+      "model": "fusion_logistic",
+      "parameter": 2.0,
+      "development_macro_f1": 0.5832187857961054
+    }
+  ],
+  "timings": {
+    "feature_extraction_seconds": 4.027882399997907,
+    "word_logistic": {
+      "selection_and_calibration_seconds": 0.33309090000693686,
+      "selected_parameter": 2.0
+    },
+    "word_svm": {
+      "selection_and_calibration_seconds": 0.07711770001333207,
+      "selected_parameter": 2.0
+    },
+    "word_nb": {
+      "selection_and_calibration_seconds": 0.03533820001757704,
+      "selected_parameter": 0.5
+    },
+    "char_logistic": {
+      "selection_and_calibration_seconds": 0.7677451999916229,
+      "selected_parameter": 2.0
+    },
+    "contextual_logistic": {
+      "selection_and_calibration_seconds": 0.10904419998405501,
+      "selected_parameter": 2.0
+    },
+    "contextual_svm": {
+      "selection_and_calibration_seconds": 0.2856503000075463,
+      "selected_parameter": 2.0
+    },
+    "contextual_mlp": {
+      "selection_and_calibration_seconds": 0.6942396000085864,
+      "selected_parameter": 1.0
+    },
+    "fusion_logistic": {
+      "selection_and_calibration_seconds": 0.6188423999992665,
+      "selected_parameter": 2.0
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "normalization_year": 2019,
+  "threshold_year": 2020,
+  "threshold_quantile": 0.75,
+  "means": [
+    0.0036035925149917603,
+    0.002029853267572933,
+    0.4334099094072978
+  ],
+  "std": [
+    0.0006972529597946921,
+    0.001001202654741757,
+    0.018554518850670977
+  ],
+  "thresholds": {
+    "semantic": 0.015035837888717651,
+    "topic": 0.004846712188156844,
+    "uncertainty": 0.45208170264959335,
+    "mmd": 0.006121701328083873,
+    "psi": 0.045378432655105966,
+    "composite": 5.94159776524481,
+    "without_semantic": 1.2681814902675907,
+    "without_topic": 7.505480680023163,
+    "without_uncertainty": 9.32461017075583,
+    "page_hinkley": 0.04853945811589535
+  },
+  "components": [
+    "semantic",
+    "topic",
+    "uncertainty"
+  ],
+  "PageHinkley": "fixed-reference cumulative upward deviation, delta.005; not ADWIN",
+  "performance": [
+    {
+      "detector": "semantic",
+      "2021_alerts": 0,
+      "2021_windows": 12,
+      "association_with_next_month_error_spearman": -0.2545454545454546,
+      "interpretation": "Natural events have no ground-truth drift onset; alerts are not automatically false or true."
+    },
+    {
+      "detector": "topic",
+      "2021_alerts": 5,
+      "2021_windows": 12,
+      "association_with_next_month_error_spearman": 0.14545454545454548,
+      "interpretation": "Natural events have no ground-truth drift onset; alerts are not automatically false or true."
+    },
+    {
+      "detector": "uncertainty",
+      "2021_alerts": 1,
+      "2021_windows": 12,
+      "association_with_next_month_error_spearman": -0.4090909090909091,
+      "interpretation": "Natural events have no ground-truth drift onset; alerts are not automatically false or true."
+    },
+    {
+      "detector": "mmd",
+      "2021_alerts": 0,
+      "2021_windows": 12,
+      "association_with_next_month_error_spearman": -0.03636363636363637,
+      "interpretation": "Natural events have no ground-truth drift onset; alerts are not automatically false or true."
+    },
+    {
+      "detector": "psi",
+      "2021_alerts": 1,
+      "2021_windows": 12,
+      "association_with_next_month_error_spearman": -0.10909090909090911,
+      "interpretation": "Natural events have no ground-truth drift onset; alerts are not automatically false or true."
+    },
+    {
+      "detector": "composite",
+      "2021_alerts": 1,
+      "2021_windows": 12,
+      "association_with_next_month_error_spearman": -0.018181818181818184,
+      "interpretation": "Natural events have no ground-truth drift onset; alerts are not automatically false or true."
+    },
+    {
+      "detector": "without_semantic",
+      "2021_alerts": 5,
+      "2021_windows": 12,
+      "association_with_next_month_error_spearman": 0.08181818181818183,
+      "interpretation": "Natural events have no ground-truth drift onset; alerts are not automatically false or true."
+    },
+    {
+      "detector": "without_topic",
+      "2021_alerts": 0,
+      "2021_windows": 12,
+      "association_with_next_month_error_spearman": -0.18181818181818182,
+      "interpretation": "Natural events have no ground-truth drift onset; alerts are not automatically false or true."
+    },
+    {
+      "detector": "without_uncertainty",
+      "2021_alerts": 1,
+      "2021_windows": 12,
+      "association_with_next_month_error_spearman": -0.14545454545454548,
+      "interpretation": "Natural events have no ground-truth drift onset; alerts are not automatically false or true."
+    },
+    {
+      "detector": "page_hinkley",
+      "2021_alerts": 0,
+      "2021_windows": 12,
+      "association_with_next_month_error_spearman": -0.026967994498529685,
+      "interpretation": "Natural events have no ground-truth drift onset; alerts are not automatically false or true."
+    }
+  ]
+}

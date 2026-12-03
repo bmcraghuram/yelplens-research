@@ -1,0 +1,23 @@
+# Original project audit — historical evidence only
+
+The original CIS509 Team430 notebook was provided for an ASU MS Business Analytics course project. Its question is how restaurant customer sentiment, concerns and platform engagement differ around COVID-related periods. The extension preserves this question while adding reliability and prospective evaluation. The exact division of historical team labor is not established by the notebook.
+
+All141 cell sources and textual saved outputs were inspected. All four saved PNG charts were extracted and visually inspected. Rich HTML/Plotly output structures are retained locally for inspection; no new execution of the original Colab notebook is claimed. Original and untouched preservation-copy hashes match. See runs/original_all_cells_and_outputs.json and runs/source_file_hashes.json. The notebook has null execution counters despite saved outputs and Colab GPU/T4 metadata.
+
+## Historical methodology and saved evidence
+
+Cells4–12 load business JSON in pandas, then substring-filter AZ restaurant categories. Saved counts:150,346 businesses and2,671 AZ restaurants. Check-ins are fully loaded, joined, split into timestamps and exploded;18 cities are reported. Reviews are read in100,000-row chunks, filtered and concatenated. Cells29–35 report2,671 businesses and267,036 reviews. These are historical claims, not independently reproduced current counts.
+
+Cells38–48 aggregate monthly check-ins, stars, reviews and reviewer counts. Check-ins per observed restaurant condition on having a check-in in that month; the denominator changes. This is platform activity, not a count of all customer visits. The saved check-in series declines during2020 but has no counterfactual supporting causal attribution. VADER uses compound>0 / ==0 / <0 rather than conventional±.05. Its saved plot is strongly positive-skewed. Review lengths are right-skewed; the word cloud emphasizes food/service but is not quantitative topic evidence. The reviewer histogram indicates repeated reviewer observations.
+
+Cells56–85 lowercase, remove stopwords/nonalphabetic tokens, and lemmatize, then fit independent BERTopic/UMAP models to three periods. Seed100 controls UMAP, but embedding/model revisions and complete environments are not frozen. Saved topic-table counts including outlier topic−1 are192,173,110. Saved outlier counts17,269 /17,602 /7,862 imply substantial assignment exclusions. Independent topic IDs have no shared semantics; plots cannot establish aligned evolution. Representative review excerpts appear in outputs and must remain local. LDA is specified in cell134 (five topics, two passes, two workers), but no saved topic output establishes completed execution or quality.
+
+## Reproducibility and statistical weaknesses
+
+Cell38 comment describes a different end date than its actual2023-12-30 setting; cell44 uses2019-03-10 to2022-07-07. Cell59 constructs nominally duration-matched periods but is downstream of prior filtering, and observed later coverage is shorter. Cell123 instead uses2020-03-01. July2021 is not an established end of the pandemic.
+
+Cell58 saves74,542 rows; cells60–62 save28,906,43,757 and12,856, summing to85,519. Saved shapes alternate9 and12 columns across transformed data. These discrepancies prevent trusting a single execution state. Cell117 attributes acquisition to an API although JSON academic files are read. Cell126 reports a narrow normal confidence interval3.7203926603–3.7312767775 assuming independent reviews. Repeated restaurant/reviewer observations and composition changes undermine that precision claim. Cell132 whole-row duplicate checking does not replace review-ID, normalized-text or near-duplicate audits. Cell125 assumes sample size alone establishes high confidence; it does not.
+
+No temporal holdout, business holdout, train-only vocabulary fitting, calibration, paired uncertainty, human topic validation or predictive business outcome test is established. Removing stopword negation can harm sentiment features. Full business/check-in loads, concatenated filtered review chunks and giant joined text strings are memory hazards. Google Drive paths, inline package installs, downloads and missing version locks prevent local replay. Closure-by-last-checkin code is commented out and cannot establish closure date or pandemic causation. Word-cloud interpretations in cell120 are exploratory and unsupported by measured effect sizes.
+
+The untouched original stays local. The Git-intended copy strips every output, execution counter, attachment and initial personal-name attribution. New results must never be represented as the user's historical coursework.

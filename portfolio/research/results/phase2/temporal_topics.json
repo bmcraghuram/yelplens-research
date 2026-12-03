@@ -1,0 +1,2410 @@
+{
+  "status": "executed_retrospective_exploration",
+  "threshold": 0.8957125625918647,
+  "threshold_basis": "2018 split-half reference stability,10th percentile minus.05; fixed before2019–2021 topic inspection",
+  "period_models": [
+    {
+      "period": "2018",
+      "n": 5315,
+      "top_words": [
+        [
+          "place",
+          "love",
+          "best",
+          "amazing",
+          "tucson",
+          "staff",
+          "food",
+          "friendly",
+          "ve",
+          "delicious"
+        ],
+        [
+          "order",
+          "time",
+          "minutes",
+          "food",
+          "came",
+          "table",
+          "took",
+          "got",
+          "server",
+          "service"
+        ],
+        [
+          "ramen",
+          "spicy",
+          "broth",
+          "tonkotsu",
+          "noodles",
+          "bowl",
+          "raijin",
+          "miso",
+          "garlic",
+          "worth"
+        ],
+        [
+          "good",
+          "chicken",
+          "really",
+          "sauce",
+          "like",
+          "pretty",
+          "rice",
+          "pork",
+          "flavor",
+          "nice"
+        ],
+        [
+          "great",
+          "service",
+          "food",
+          "atmosphere",
+          "friendly",
+          "nice",
+          "excellent",
+          "fun",
+          "good",
+          "dinner"
+        ],
+        [
+          "burger",
+          "fries",
+          "burgers",
+          "cheese",
+          "onion",
+          "like",
+          "rings",
+          "bacon",
+          "just",
+          "good"
+        ],
+        [
+          "pizza",
+          "crust",
+          "salad",
+          "cheese",
+          "slice",
+          "delivery",
+          "pizzas",
+          "wings",
+          "salads",
+          "bread"
+        ],
+        [
+          "breakfast",
+          "eggs",
+          "coffee",
+          "pancake",
+          "benedict",
+          "delicious",
+          "pancakes",
+          "snickerdoodle",
+          "bacon",
+          "toast"
+        ]
+      ],
+      "prevalence": [
+        816,
+        1158,
+        255,
+        1323,
+        708,
+        358,
+        231,
+        466
+      ],
+      "within_topic_negative": [
+        0.06862745098039216,
+        0.5898100172711571,
+        0.09411764705882353,
+        0.17611489040060468,
+        0.06497175141242938,
+        0.22905027932960895,
+        0.22510822510822512,
+        0.06652360515021459
+      ],
+      "seed_alignment": [
+        {
+          "seed": 42,
+          "alignment": [
+            {
+              "old": 0,
+              "new": 0,
+              "combined_similarity": 0.9999998079459054,
+              "word_cosine": 0.999999622700879,
+              "semantic_cosine": 0.9999999931909316,
+              "margin_to_next": 0.41509624790784627,
+              "accepted": true,
+              "possible_split_targets": [
+                0
+              ],
+              "possible_merge_sources": [
+                0
+              ]
+            },
+            {
+              "old": 1,
+              "new": 1,
+              "combined_similarity": 0.9999999835399667,
+              "word_cosine": 0.9999999677489063,
+              "semantic_cosine": 0.9999999993310269,
+              "margin_to_next": 0.3968628974235857,
+              "accepted": true,
+              "possible_split_targets": [
+                1
+              ],
+              "possible_merge_sources": [
+                1
+              ]
+            },
+            {
+              "old": 2,
+              "new": 2,
+              "combined_similarity": 0.9999999871780654,
+              "word_cosine": 0.9999999772918473,
+              "semantic_cosine": 0.9999999970642833,
+              "margin_to_next": 0.482056001228213,
+              "accepted": true,
+              "possible_split_targets": [
+                2
+              ],
+              "possible_merge_sources": [
+                2
+              ]
+            },
+            {
+              "old": 3,
+              "new": 7,
+              "combined_similarity": 0.9999997749225438,
+              "word_cosine": 0.9999995597419105,
+              "semantic_cosine": 0.9999999901031772,
+              "margin_to_next": 0.3969191078478609,
+              "accepted": true,
+              "possible_split_targets": [
+                7
+              ],
+              "possible_merge_sources": [
+                3
+              ]
+            },
+            {
+              "old": 4,
+              "new": 4,
+              "combined_similarity": 0.9999997866305099,
+              "word_cosine": 0.9999995757812311,
+              "semantic_cosine": 0.9999999974797886,
+              "margin_to_next": 0.4153855348237939,
+              "accepted": true,
+              "possible_split_targets": [
+                4
+              ],
+              "possible_merge_sources": [
+                4
+              ]
+            },
+            {
+              "old": 5,
+              "new": 3,
+              "combined_similarity": 0.99999998689256,
+              "word_cosine": 0.9999999767472406,
+              "semantic_cosine": 0.9999999970378795,
+              "margin_to_next": 0.43580900253759336,
+              "accepted": true,
+              "possible_split_targets": [
+                3
+              ],
+              "possible_merge_sources": [
+                5
+              ]
+            },
+            {
+              "old": 6,
+              "new": 6,
+              "combined_similarity": 0.999999989947508,
+              "word_cosine": 0.9999999827499352,
+              "semantic_cosine": 0.999999997145081,
+              "margin_to_next": 0.4874281095687728,
+              "accepted": true,
+              "possible_split_targets": [
+                6
+              ],
+              "possible_merge_sources": [
+                6
+              ]
+            },
+            {
+              "old": 7,
+              "new": 5,
+              "combined_similarity": 0.9999999676235787,
+              "word_cosine": 0.9999999376677343,
+              "semantic_cosine": 0.9999999975794229,
+              "margin_to_next": 0.43724548828890586,
+              "accepted": true,
+              "possible_split_targets": [
+                5
+              ],
+              "possible_merge_sources": [
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 123,
+          "alignment": [
+            {
+              "old": 0,
+              "new": 0,
+              "combined_similarity": 0.9999998732048982,
+              "word_cosine": 0.9999997509011028,
+              "semantic_cosine": 0.9999999955086936,
+              "margin_to_next": 0.4151271824542324,
+              "accepted": true,
+              "possible_split_targets": [
+                0
+              ],
+              "possible_merge_sources": [
+                0
+              ]
+            },
+            {
+              "old": 1,
+              "new": 1,
+              "combined_similarity": 0.9999999840002303,
+              "word_cosine": 0.9999999686017462,
+              "semantic_cosine": 0.9999999993987143,
+              "margin_to_next": 0.39686539432209633,
+              "accepted": true,
+              "possible_split_targets": [
+                1
+              ],
+              "possible_merge_sources": [
+                1
+              ]
+            },
+            {
+              "old": 2,
+              "new": 2,
+              "combined_similarity": 0.9999999892232998,
+              "word_cosine": 0.9999999809753718,
+              "semantic_cosine": 0.9999999974712277,
+              "margin_to_next": 0.4820576015497454,
+              "accepted": true,
+              "possible_split_targets": [
+                2
+              ],
+              "possible_merge_sources": [
+                2
+              ]
+            },
+            {
+              "old": 3,
+              "new": 7,
+              "combined_similarity": 0.9999997899313435,
+              "word_cosine": 0.9999995890864886,
+              "semantic_cosine": 0.9999999907761985,
+              "margin_to_next": 0.3969167596869788,
+              "accepted": true,
+              "possible_split_targets": [
+                7
+              ],
+              "possible_merge_sources": [
+                3
+              ]
+            },
+            {
+              "old": 4,
+              "new": 4,
+              "combined_similarity": 0.999999831968663,
+              "word_cosine": 0.9999996660085897,
+              "semantic_cosine": 0.9999999979287364,
+              "margin_to_next": 0.4153629793583653,
+              "accepted": true,
+              "possible_split_targets": [
+                4
+              ],
+              "possible_merge_sources": [
+                4
+              ]
+            },
+            {
+              "old": 5,
+              "new": 3,
+              "combined_similarity": 0.999999988235198,
+              "word_cosine": 0.9999999791933261,
+              "semantic_cosine": 0.99999999727707,
+              "margin_to_next": 0.43580943459500054,
+              "accepted": true,
+              "possible_split_targets": [
+                3
+              ],
+              "possible_merge_sources": [
+                5
+              ]
+            },
+            {
+              "old": 6,
+              "new": 6,
+              "combined_similarity": 0.9999999923744187,
+              "word_cosine": 0.999999987173345,
+              "semantic_cosine": 0.9999999975754923,
+              "margin_to_next": 0.48742867175631244,
+              "accepted": true,
+              "possible_split_targets": [
+                6
+              ],
+              "possible_merge_sources": [
+                6
+              ]
+            },
+            {
+              "old": 7,
+              "new": 5,
+              "combined_similarity": 0.9999999766635153,
+              "word_cosine": 0.9999999551118137,
+              "semantic_cosine": 0.9999999982152168,
+              "margin_to_next": 0.437234798030794,
+              "accepted": true,
+              "possible_split_targets": [
+                5
+              ],
+              "possible_merge_sources": [
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "review_bootstrap_stability": [
+        {
+          "replicate": 0,
+          "n": 2000,
+          "mean_similarity": 0.9458152674133962,
+          "accepted_fraction": 0.75
+        },
+        {
+          "replicate": 1,
+          "n": 2000,
+          "mean_similarity": 0.9027987994185436,
+          "accepted_fraction": 0.875
+        },
+        {
+          "replicate": 2,
+          "n": 2000,
+          "mean_similarity": 0.9206958795321911,
+          "accepted_fraction": 0.75
+        },
+        {
+          "replicate": 3,
+          "n": 2000,
+          "mean_similarity": 0.9741443800985858,
+          "accepted_fraction": 1.0
+        },
+        {
+          "replicate": 4,
+          "n": 2000,
+          "mean_similarity": 0.9661177826903468,
+          "accepted_fraction": 1.0
+        }
+      ]
+    },
+    {
+      "period": "2019",
+      "n": 4794,
+      "top_words": [
+        [
+          "good",
+          "really",
+          "food",
+          "nice",
+          "place",
+          "pretty",
+          "service",
+          "little",
+          "price",
+          "clean"
+        ],
+        [
+          "time",
+          "order",
+          "minutes",
+          "food",
+          "wait",
+          "table",
+          "came",
+          "just",
+          "said",
+          "asked"
+        ],
+        [
+          "chicken",
+          "ordered",
+          "sauce",
+          "rice",
+          "sandwich",
+          "delicious",
+          "cheese",
+          "meat",
+          "salad",
+          "pork"
+        ],
+        [
+          "pizza",
+          "crust",
+          "cheese",
+          "best",
+          "pepperoni",
+          "salad",
+          "brooklyn",
+          "slice",
+          "pizzas",
+          "sauce"
+        ],
+        [
+          "ramen",
+          "noodles",
+          "broth",
+          "spicy",
+          "noodle",
+          "bowl",
+          "garlic",
+          "tonkotsu",
+          "pork",
+          "udon"
+        ],
+        [
+          "place",
+          "amazing",
+          "best",
+          "friendly",
+          "staff",
+          "love",
+          "breakfast",
+          "delicious",
+          "tucson",
+          "ve"
+        ],
+        [
+          "great",
+          "food",
+          "service",
+          "atmosphere",
+          "excellent",
+          "awesome",
+          "prices",
+          "recommend",
+          "customer",
+          "drinks"
+        ],
+        [
+          "burger",
+          "fries",
+          "burgers",
+          "like",
+          "cooked",
+          "cheese",
+          "patty",
+          "veggie",
+          "zinburger",
+          "robin"
+        ]
+      ],
+      "prevalence": [
+        427,
+        1134,
+        823,
+        243,
+        214,
+        1140,
+        548,
+        265
+      ],
+      "within_topic_negative": [
+        0.11241217798594848,
+        0.6049382716049383,
+        0.24058323207776428,
+        0.205761316872428,
+        0.14953271028037382,
+        0.05,
+        0.04744525547445255,
+        0.23018867924528302
+      ],
+      "seed_alignment": [
+        {
+          "seed": 42,
+          "alignment": [
+            {
+              "old": 0,
+              "new": 5,
+              "combined_similarity": 0.999999383685015,
+              "word_cosine": 0.9999987855459315,
+              "semantic_cosine": 0.9999999818240983,
+              "margin_to_next": 0.396701647642721,
+              "accepted": true,
+              "possible_split_targets": [
+                5
+              ],
+              "possible_merge_sources": [
+                0
+              ]
+            },
+            {
+              "old": 1,
+              "new": 1,
+              "combined_similarity": 0.9999999677587177,
+              "word_cosine": 0.9999999371362769,
+              "semantic_cosine": 0.9999999983811584,
+              "margin_to_next": 0.4133383073746897,
+              "accepted": true,
+              "possible_split_targets": [
+                1
+              ],
+              "possible_merge_sources": [
+                1
+              ]
+            },
+            {
+              "old": 2,
+              "new": 2,
+              "combined_similarity": 0.9999994031981889,
+              "word_cosine": 0.9999988337981718,
+              "semantic_cosine": 0.9999999725982059,
+              "margin_to_next": 0.4135072920645314,
+              "accepted": true,
+              "possible_split_targets": [
+                2
+              ],
+              "possible_merge_sources": [
+                2
+              ]
+            },
+            {
+              "old": 3,
+              "new": 3,
+              "combined_similarity": 0.9999998408132516,
+              "word_cosine": 0.999999717373081,
+              "semantic_cosine": 0.9999999642534221,
+              "margin_to_next": 0.494438286738786,
+              "accepted": true,
+              "possible_split_targets": [
+                3
+              ],
+              "possible_merge_sources": [
+                3
+              ]
+            },
+            {
+              "old": 4,
+              "new": 4,
+              "combined_similarity": 0.9999999122190517,
+              "word_cosine": 0.9999998418191866,
+              "semantic_cosine": 0.9999999826189169,
+              "margin_to_next": 0.45741233227208844,
+              "accepted": true,
+              "possible_split_targets": [
+                4
+              ],
+              "possible_merge_sources": [
+                4
+              ]
+            },
+            {
+              "old": 5,
+              "new": 0,
+              "combined_similarity": 0.9999946656588774,
+              "word_cosine": 0.9999895632566287,
+              "semantic_cosine": 0.9999997680611261,
+              "margin_to_next": 0.3974747270037582,
+              "accepted": true,
+              "possible_split_targets": [
+                0
+              ],
+              "possible_merge_sources": [
+                5
+              ]
+            },
+            {
+              "old": 6,
+              "new": 6,
+              "combined_similarity": 0.9999966571563841,
+              "word_cosine": 0.9999933501700432,
+              "semantic_cosine": 0.9999999641427251,
+              "margin_to_next": 0.4130265894118874,
+              "accepted": true,
+              "possible_split_targets": [
+                6
+              ],
+              "possible_merge_sources": [
+                6
+              ]
+            },
+            {
+              "old": 7,
+              "new": 7,
+              "combined_similarity": 0.999999977082679,
+              "word_cosine": 0.9999999553485346,
+              "semantic_cosine": 0.9999999988168233,
+              "margin_to_next": 0.45409593960759553,
+              "accepted": true,
+              "possible_split_targets": [
+                7
+              ],
+              "possible_merge_sources": [
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 123,
+          "alignment": [
+            {
+              "old": 0,
+              "new": 0,
+              "combined_similarity": 0.9999999988585069,
+              "word_cosine": 0.9999999977509104,
+              "semantic_cosine": 0.9999999999661033,
+              "margin_to_next": 0.39714068851198336,
+              "accepted": true,
+              "possible_split_targets": [
+                0
+              ],
+              "possible_merge_sources": [
+                0
+              ]
+            },
+            {
+              "old": 1,
+              "new": 1,
+              "combined_similarity": 0.9999999999838103,
+              "word_cosine": 0.999999999968047,
+              "semantic_cosine": 0.9999999999995737,
+              "margin_to_next": 0.41347833167434256,
+              "accepted": true,
+              "possible_split_targets": [
+                1
+              ],
+              "possible_merge_sources": [
+                1
+              ]
+            },
+            {
+              "old": 2,
+              "new": 2,
+              "combined_similarity": 0.9999999996006244,
+              "word_cosine": 0.9999999992243143,
+              "semantic_cosine": 0.9999999999769345,
+              "margin_to_next": 0.41347727734416684,
+              "accepted": true,
+              "possible_split_targets": [
+                2
+              ],
+              "possible_merge_sources": [
+                2
+              ]
+            },
+            {
+              "old": 3,
+              "new": 3,
+              "combined_similarity": 0.9999999999212544,
+              "word_cosine": 0.9999999998578943,
+              "semantic_cosine": 0.9999999999846145,
+              "margin_to_next": 0.49450660556925463,
+              "accepted": true,
+              "possible_split_targets": [
+                3
+              ],
+              "possible_merge_sources": [
+                3
+              ]
+            },
+            {
+              "old": 4,
+              "new": 4,
+              "combined_similarity": 0.9999999999618094,
+              "word_cosine": 0.9999999999298783,
+              "semantic_cosine": 0.9999999999937405,
+              "margin_to_next": 0.45741651326620447,
+              "accepted": true,
+              "possible_split_targets": [
+                4
+              ],
+              "possible_merge_sources": [
+                4
+              ]
+            },
+            {
+              "old": 5,
+              "new": 5,
+              "combined_similarity": 0.9999999977151705,
+              "word_cosine": 0.9999999955460053,
+              "semantic_cosine": 0.9999999998843356,
+              "margin_to_next": 0.3971136271585388,
+              "accepted": true,
+              "possible_split_targets": [
+                5
+              ],
+              "possible_merge_sources": [
+                5
+              ]
+            },
+            {
+              "old": 6,
+              "new": 6,
+              "combined_similarity": 0.9999999990766489,
+              "word_cosine": 0.9999999981626697,
+              "semantic_cosine": 0.9999999999906282,
+              "margin_to_next": 0.4138206705869,
+              "accepted": true,
+              "possible_split_targets": [
+                6
+              ],
+              "possible_merge_sources": [
+                6
+              ]
+            },
+            {
+              "old": 7,
+              "new": 7,
+              "combined_similarity": 0.9999999999876812,
+              "word_cosine": 0.9999999999759787,
+              "semantic_cosine": 0.9999999999993837,
+              "margin_to_next": 0.45414127046805974,
+              "accepted": true,
+              "possible_split_targets": [
+                7
+              ],
+              "possible_merge_sources": [
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "review_bootstrap_stability": [
+        {
+          "replicate": 0,
+          "n": 2000,
+          "mean_similarity": 0.9060618459580996,
+          "accepted_fraction": 0.875
+        },
+        {
+          "replicate": 1,
+          "n": 2000,
+          "mean_similarity": 0.9531667568399731,
+          "accepted_fraction": 0.875
+        },
+        {
+          "replicate": 2,
+          "n": 2000,
+          "mean_similarity": 0.95328451598923,
+          "accepted_fraction": 1.0
+        },
+        {
+          "replicate": 3,
+          "n": 2000,
+          "mean_similarity": 0.9295418937384039,
+          "accepted_fraction": 0.875
+        },
+        {
+          "replicate": 4,
+          "n": 2000,
+          "mean_similarity": 0.8784648865146963,
+          "accepted_fraction": 0.75
+        }
+      ]
+    },
+    {
+      "period": "2020",
+      "n": 3344,
+      "top_words": [
+        [
+          "good",
+          "really",
+          "fries",
+          "burger",
+          "food",
+          "nice",
+          "pretty",
+          "like",
+          "got",
+          "just"
+        ],
+        [
+          "order",
+          "time",
+          "minutes",
+          "food",
+          "got",
+          "ordered",
+          "just",
+          "said",
+          "wait",
+          "came"
+        ],
+        [
+          "chicken",
+          "noodles",
+          "soup",
+          "delicious",
+          "rice",
+          "spicy",
+          "beef",
+          "pork",
+          "sauce",
+          "ordered"
+        ],
+        [
+          "pizza",
+          "crust",
+          "fiamme",
+          "slice",
+          "brooklyn",
+          "cheese",
+          "pepperoni",
+          "dough",
+          "pizzas",
+          "toppings"
+        ],
+        [
+          "tacos",
+          "taco",
+          "asada",
+          "carne",
+          "salsa",
+          "fish",
+          "mexican",
+          "chips",
+          "al",
+          "meat"
+        ],
+        [
+          "best",
+          "tucson",
+          "ve",
+          "love",
+          "place",
+          "ramen",
+          "favorite",
+          "town",
+          "amazing",
+          "bbq"
+        ],
+        [
+          "breakfast",
+          "burrito",
+          "burritos",
+          "coffee",
+          "delicious",
+          "wait",
+          "chorizo",
+          "line",
+          "barrio",
+          "morning"
+        ],
+        [
+          "great",
+          "food",
+          "service",
+          "recommend",
+          "amazing",
+          "place",
+          "highly",
+          "friendly",
+          "staff",
+          "delicious"
+        ]
+      ],
+      "prevalence": [
+        355,
+        910,
+        524,
+        149,
+        224,
+        400,
+        254,
+        528
+      ],
+      "within_topic_negative": [
+        0.15211267605633802,
+        0.6153846153846154,
+        0.14122137404580154,
+        0.22818791946308725,
+        0.25892857142857145,
+        0.065,
+        0.08661417322834646,
+        0.045454545454545456
+      ],
+      "seed_alignment": [
+        {
+          "seed": 42,
+          "alignment": [
+            {
+              "old": 0,
+              "new": 0,
+              "combined_similarity": 0.9999999115462661,
+              "word_cosine": 0.9999998270357453,
+              "semantic_cosine": 0.9999999960567869,
+              "margin_to_next": 0.40541710790367114,
+              "accepted": true,
+              "possible_split_targets": [
+                0
+              ],
+              "possible_merge_sources": [
+                0
+              ]
+            },
+            {
+              "old": 1,
+              "new": 1,
+              "combined_similarity": 0.9999999903888381,
+              "word_cosine": 0.999999981599202,
+              "semantic_cosine": 0.9999999991784742,
+              "margin_to_next": 0.41031283675031804,
+              "accepted": true,
+              "possible_split_targets": [
+                1
+              ],
+              "possible_merge_sources": [
+                1
+              ]
+            },
+            {
+              "old": 2,
+              "new": 2,
+              "combined_similarity": 0.9999990912580811,
+              "word_cosine": 0.9999982170141841,
+              "semantic_cosine": 0.999999965501978,
+              "margin_to_next": 0.42224537733602585,
+              "accepted": true,
+              "possible_split_targets": [
+                2
+              ],
+              "possible_merge_sources": [
+                2
+              ]
+            },
+            {
+              "old": 3,
+              "new": 3,
+              "combined_similarity": 0.9999994992238477,
+              "word_cosine": 0.9999990361993697,
+              "semantic_cosine": 0.9999999622483257,
+              "margin_to_next": 0.5197041419558863,
+              "accepted": true,
+              "possible_split_targets": [
+                3
+              ],
+              "possible_merge_sources": [
+                3
+              ]
+            },
+            {
+              "old": 4,
+              "new": 4,
+              "combined_similarity": 0.9999998829348133,
+              "word_cosine": 0.9999997708890823,
+              "semantic_cosine": 0.9999999949805443,
+              "margin_to_next": 0.4808678510541994,
+              "accepted": true,
+              "possible_split_targets": [
+                4
+              ],
+              "possible_merge_sources": [
+                4
+              ]
+            },
+            {
+              "old": 5,
+              "new": 5,
+              "combined_similarity": 0.9999778113657565,
+              "word_cosine": 0.9999566170847496,
+              "semantic_cosine": 0.9999990056467634,
+              "margin_to_next": 0.42195611555475543,
+              "accepted": true,
+              "possible_split_targets": [
+                5
+              ],
+              "possible_merge_sources": [
+                5
+              ]
+            },
+            {
+              "old": 6,
+              "new": 6,
+              "combined_similarity": 0.9999996781413718,
+              "word_cosine": 0.9999993643274034,
+              "semantic_cosine": 0.9999999919553402,
+              "margin_to_next": 0.45247121506592536,
+              "accepted": true,
+              "possible_split_targets": [
+                6
+              ],
+              "possible_merge_sources": [
+                6
+              ]
+            },
+            {
+              "old": 7,
+              "new": 7,
+              "combined_similarity": 0.9999966642267388,
+              "word_cosine": 0.9999934014400992,
+              "semantic_cosine": 0.9999999270133786,
+              "margin_to_next": 0.40552832020039253,
+              "accepted": true,
+              "possible_split_targets": [
+                7
+              ],
+              "possible_merge_sources": [
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 123,
+          "alignment": [
+            {
+              "old": 0,
+              "new": 0,
+              "combined_similarity": 0.9995340083064499,
+              "word_cosine": 0.9990862904014598,
+              "semantic_cosine": 0.9999817262114401,
+              "margin_to_next": 0.40895929974354284,
+              "accepted": true,
+              "possible_split_targets": [
+                0
+              ],
+              "possible_merge_sources": [
+                0
+              ]
+            },
+            {
+              "old": 1,
+              "new": 1,
+              "combined_similarity": 0.9997576753389588,
+              "word_cosine": 0.9995409317637226,
+              "semantic_cosine": 0.9999744189141949,
+              "margin_to_next": 0.40745574612003455,
+              "accepted": true,
+              "possible_split_targets": [
+                1
+              ],
+              "possible_merge_sources": [
+                1
+              ]
+            },
+            {
+              "old": 2,
+              "new": 2,
+              "combined_similarity": 0.9959335143299356,
+              "word_cosine": 0.992109763479408,
+              "semantic_cosine": 0.9997572651804632,
+              "margin_to_next": 0.3964236698277087,
+              "accepted": true,
+              "possible_split_targets": [
+                2
+              ],
+              "possible_merge_sources": [
+                2
+              ]
+            },
+            {
+              "old": 3,
+              "new": 3,
+              "combined_similarity": 0.9999355023519265,
+              "word_cosine": 0.9998763427920735,
+              "semantic_cosine": 0.9999946619117797,
+              "margin_to_next": 0.5190791785547875,
+              "accepted": true,
+              "possible_split_targets": [
+                3
+              ],
+              "possible_merge_sources": [
+                3
+              ]
+            },
+            {
+              "old": 4,
+              "new": 4,
+              "combined_similarity": 0.9939557451394849,
+              "word_cosine": 0.9887238845523594,
+              "semantic_cosine": 0.9991876057266106,
+              "margin_to_next": 0.4779400175633053,
+              "accepted": true,
+              "possible_split_targets": [
+                4
+              ],
+              "possible_merge_sources": [
+                4
+              ]
+            },
+            {
+              "old": 5,
+              "new": 5,
+              "combined_similarity": 0.9964390703962778,
+              "word_cosine": 0.9929242628986897,
+              "semantic_cosine": 0.9999538778938659,
+              "margin_to_next": 0.41591137559472346,
+              "accepted": true,
+              "possible_split_targets": [
+                5
+              ],
+              "possible_merge_sources": [
+                5
+              ]
+            },
+            {
+              "old": 6,
+              "new": 6,
+              "combined_similarity": 0.75006529290313,
+              "word_cosine": 0.5273524672372205,
+              "semantic_cosine": 0.9727781185690394,
+              "margin_to_next": 0.19319825533851964,
+              "accepted": false,
+              "possible_split_targets": [],
+              "possible_merge_sources": []
+            },
+            {
+              "old": 7,
+              "new": 7,
+              "combined_similarity": 0.9539856984037607,
+              "word_cosine": 0.9083178831186777,
+              "semantic_cosine": 0.9996535136888438,
+              "margin_to_next": 0.18547561716962835,
+              "accepted": true,
+              "possible_split_targets": [
+                7
+              ],
+              "possible_merge_sources": [
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "review_bootstrap_stability": [
+        {
+          "replicate": 0,
+          "n": 2000,
+          "mean_similarity": 0.8777103162354408,
+          "accepted_fraction": 0.75
+        },
+        {
+          "replicate": 1,
+          "n": 2000,
+          "mean_similarity": 0.8826341170722682,
+          "accepted_fraction": 0.75
+        },
+        {
+          "replicate": 2,
+          "n": 2000,
+          "mean_similarity": 0.8556556577326868,
+          "accepted_fraction": 0.625
+        },
+        {
+          "replicate": 3,
+          "n": 2000,
+          "mean_similarity": 0.9016584480105679,
+          "accepted_fraction": 0.75
+        },
+        {
+          "replicate": 4,
+          "n": 2000,
+          "mean_similarity": 0.877289639463962,
+          "accepted_fraction": 0.75
+        }
+      ]
+    },
+    {
+      "period": "2021",
+      "n": 3817,
+      "top_words": [
+        [
+          "great",
+          "service",
+          "food",
+          "atmosphere",
+          "good",
+          "excellent",
+          "awesome",
+          "customer",
+          "come",
+          "place"
+        ],
+        [
+          "order",
+          "minutes",
+          "time",
+          "wait",
+          "food",
+          "asked",
+          "just",
+          "told",
+          "said",
+          "table"
+        ],
+        [
+          "good",
+          "chicken",
+          "really",
+          "got",
+          "sauce",
+          "rice",
+          "like",
+          "salad",
+          "beef",
+          "ordered"
+        ],
+        [
+          "pizza",
+          "crust",
+          "pepperoni",
+          "pizzas",
+          "detroit",
+          "cheese",
+          "sauce",
+          "salad",
+          "toppings",
+          "slice"
+        ],
+        [
+          "amazing",
+          "love",
+          "place",
+          "best",
+          "tucson",
+          "ve",
+          "recommend",
+          "favorite",
+          "highly",
+          "breakfast"
+        ],
+        [
+          "tacos",
+          "taco",
+          "salsa",
+          "chips",
+          "asada",
+          "carne",
+          "burrito",
+          "pastor",
+          "salsas",
+          "street"
+        ],
+        [
+          "burger",
+          "fries",
+          "burgers",
+          "cheese",
+          "sweet",
+          "try",
+          "menu",
+          "potato",
+          "ordered",
+          "onion"
+        ],
+        [
+          "staff",
+          "friendly",
+          "delicious",
+          "nice",
+          "super",
+          "food",
+          "definitely",
+          "helpful",
+          "menu",
+          "clean"
+        ]
+      ],
+      "prevalence": [
+        355,
+        942,
+        622,
+        174,
+        602,
+        284,
+        217,
+        621
+      ],
+      "within_topic_negative": [
+        0.03380281690140845,
+        0.6645435244161358,
+        0.21221864951768488,
+        0.27011494252873564,
+        0.054817275747508304,
+        0.2007042253521127,
+        0.2626728110599078,
+        0.07407407407407407
+      ],
+      "seed_alignment": [
+        {
+          "seed": 42,
+          "alignment": [
+            {
+              "old": 0,
+              "new": 0,
+              "combined_similarity": 0.9999999834805735,
+              "word_cosine": 0.9999999673379956,
+              "semantic_cosine": 0.9999999996231513,
+              "margin_to_next": 0.4206578189896495,
+              "accepted": true,
+              "possible_split_targets": [
+                0
+              ],
+              "possible_merge_sources": [
+                0
+              ]
+            },
+            {
+              "old": 1,
+              "new": 1,
+              "combined_similarity": 0.9999999988427357,
+              "word_cosine": 0.9999999977826833,
+              "semantic_cosine": 0.9999999999027882,
+              "margin_to_next": 0.4189496369425585,
+              "accepted": true,
+              "possible_split_targets": [
+                1
+              ],
+              "possible_merge_sources": [
+                1
+              ]
+            },
+            {
+              "old": 2,
+              "new": 2,
+              "combined_similarity": 0.999999981688001,
+              "word_cosine": 0.9999999645658421,
+              "semantic_cosine": 0.99999999881016,
+              "margin_to_next": 0.419003141463581,
+              "accepted": true,
+              "possible_split_targets": [
+                2
+              ],
+              "possible_merge_sources": [
+                2
+              ]
+            },
+            {
+              "old": 3,
+              "new": 3,
+              "combined_similarity": 0.9999999961988957,
+              "word_cosine": 0.9999999926546826,
+              "semantic_cosine": 0.9999999997431086,
+              "margin_to_next": 0.5054882363589766,
+              "accepted": true,
+              "possible_split_targets": [
+                3
+              ],
+              "possible_merge_sources": [
+                3
+              ]
+            },
+            {
+              "old": 4,
+              "new": 4,
+              "combined_similarity": 0.9999996254529314,
+              "word_cosine": 0.9999992591107083,
+              "semantic_cosine": 0.9999999917951545,
+              "margin_to_next": 0.41042243254639654,
+              "accepted": true,
+              "possible_split_targets": [
+                4
+              ],
+              "possible_merge_sources": [
+                4
+              ]
+            },
+            {
+              "old": 5,
+              "new": 5,
+              "combined_similarity": 0.9999999959728715,
+              "word_cosine": 0.9999999921441983,
+              "semantic_cosine": 0.9999999998015446,
+              "margin_to_next": 0.45561098732104466,
+              "accepted": true,
+              "possible_split_targets": [
+                5
+              ],
+              "possible_merge_sources": [
+                5
+              ]
+            },
+            {
+              "old": 6,
+              "new": 6,
+              "combined_similarity": 0.9999999960085704,
+              "word_cosine": 0.999999992448222,
+              "semantic_cosine": 0.9999999995689186,
+              "margin_to_next": 0.44259011043286534,
+              "accepted": true,
+              "possible_split_targets": [
+                6
+              ],
+              "possible_merge_sources": [
+                6
+              ]
+            },
+            {
+              "old": 7,
+              "new": 7,
+              "combined_similarity": 0.9999996292606494,
+              "word_cosine": 0.9999992623587057,
+              "semantic_cosine": 0.999999996162593,
+              "margin_to_next": 0.410191668848945,
+              "accepted": true,
+              "possible_split_targets": [
+                7
+              ],
+              "possible_merge_sources": [
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 123,
+          "alignment": [
+            {
+              "old": 0,
+              "new": 0,
+              "combined_similarity": 0.999999999962777,
+              "word_cosine": 0.9999999999260215,
+              "semantic_cosine": 0.9999999999995325,
+              "margin_to_next": 0.42052616929679343,
+              "accepted": true,
+              "possible_split_targets": [
+                0
+              ],
+              "possible_merge_sources": [
+                0
+              ]
+            },
+            {
+              "old": 1,
+              "new": 1,
+              "combined_similarity": 0.9999999999977756,
+              "word_cosine": 0.999999999995638,
+              "semantic_cosine": 0.9999999999999132,
+              "margin_to_next": 0.4189895731839579,
+              "accepted": true,
+              "possible_split_targets": [
+                1
+              ],
+              "possible_merge_sources": [
+                1
+              ]
+            },
+            {
+              "old": 2,
+              "new": 2,
+              "combined_similarity": 0.9999999999679459,
+              "word_cosine": 0.9999999999366426,
+              "semantic_cosine": 0.999999999999249,
+              "margin_to_next": 0.4189898907719829,
+              "accepted": true,
+              "possible_split_targets": [
+                2
+              ],
+              "possible_merge_sources": [
+                2
+              ]
+            },
+            {
+              "old": 3,
+              "new": 3,
+              "combined_similarity": 0.9999999999866648,
+              "word_cosine": 0.9999999999737994,
+              "semantic_cosine": 0.9999999999995302,
+              "margin_to_next": 0.5054975961361226,
+              "accepted": true,
+              "possible_split_targets": [
+                3
+              ],
+              "possible_merge_sources": [
+                3
+              ]
+            },
+            {
+              "old": 4,
+              "new": 4,
+              "combined_similarity": 0.9999999989468789,
+              "word_cosine": 0.9999999979211426,
+              "semantic_cosine": 0.999999999972615,
+              "margin_to_next": 0.4102641665013983,
+              "accepted": true,
+              "possible_split_targets": [
+                4
+              ],
+              "possible_merge_sources": [
+                4
+              ]
+            },
+            {
+              "old": 5,
+              "new": 5,
+              "combined_similarity": 0.9999999999948063,
+              "word_cosine": 0.9999999999900044,
+              "semantic_cosine": 0.9999999999996081,
+              "margin_to_next": 0.4556232920286517,
+              "accepted": true,
+              "possible_split_targets": [
+                5
+              ],
+              "possible_merge_sources": [
+                5
+              ]
+            },
+            {
+              "old": 6,
+              "new": 6,
+              "combined_similarity": 0.9999999999878795,
+              "word_cosine": 0.9999999999760859,
+              "semantic_cosine": 0.9999999999996729,
+              "margin_to_next": 0.44260011275300737,
+              "accepted": true,
+              "possible_split_targets": [
+                6
+              ],
+              "possible_merge_sources": [
+                6
+              ]
+            },
+            {
+              "old": 7,
+              "new": 7,
+              "combined_similarity": 0.9999999990760862,
+              "word_cosine": 0.9999999981800127,
+              "semantic_cosine": 0.9999999999721597,
+              "margin_to_next": 0.4102879367179919,
+              "accepted": true,
+              "possible_split_targets": [
+                7
+              ],
+              "possible_merge_sources": [
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "review_bootstrap_stability": [
+        {
+          "replicate": 0,
+          "n": 2000,
+          "mean_similarity": 0.79557675033461,
+          "accepted_fraction": 0.375
+        },
+        {
+          "replicate": 1,
+          "n": 2000,
+          "mean_similarity": 0.8750900433847314,
+          "accepted_fraction": 0.625
+        },
+        {
+          "replicate": 2,
+          "n": 2000,
+          "mean_similarity": 0.8795957256057746,
+          "accepted_fraction": 0.5
+        },
+        {
+          "replicate": 3,
+          "n": 2000,
+          "mean_similarity": 0.9485808706166823,
+          "accepted_fraction": 0.875
+        },
+        {
+          "replicate": 4,
+          "n": 2000,
+          "mean_similarity": 0.8476690966861233,
+          "accepted_fraction": 0.5
+        }
+      ]
+    }
+  ],
+  "alignment": [
+    {
+      "old_period": "2018",
+      "new_period": "2019",
+      "matches": [
+        {
+          "old": 0,
+          "new": 5,
+          "combined_similarity": 0.9524884823479373,
+          "word_cosine": 0.9068409501767805,
+          "semantic_cosine": 0.9981360145190941,
+          "margin_to_next": 0.34549449939739507,
+          "accepted": true,
+          "possible_split_targets": [
+            5
+          ],
+          "possible_merge_sources": [
+            0
+          ]
+        },
+        {
+          "old": 1,
+          "new": 1,
+          "combined_similarity": 0.9841337518188453,
+          "word_cosine": 0.9704254632648552,
+          "semantic_cosine": 0.9978420403728353,
+          "margin_to_next": 0.37475036146587193,
+          "accepted": true,
+          "possible_split_targets": [
+            1
+          ],
+          "possible_merge_sources": [
+            1
+          ]
+        },
+        {
+          "old": 2,
+          "new": 4,
+          "combined_similarity": 0.9647921050515003,
+          "word_cosine": 0.9428161502835469,
+          "semantic_cosine": 0.9867680598194537,
+          "margin_to_next": 0.46972040096983736,
+          "accepted": true,
+          "possible_split_targets": [
+            4
+          ],
+          "possible_merge_sources": [
+            2
+          ]
+        },
+        {
+          "old": 3,
+          "new": 0,
+          "combined_similarity": 0.8429721427202712,
+          "word_cosine": 0.6950277990899295,
+          "semantic_cosine": 0.9909164863506128,
+          "margin_to_next": 0.0,
+          "accepted": false,
+          "possible_split_targets": [],
+          "possible_merge_sources": []
+        },
+        {
+          "old": 4,
+          "new": 6,
+          "combined_similarity": 0.9827781893425785,
+          "word_cosine": 0.9671593539404699,
+          "semantic_cosine": 0.9983970247446872,
+          "margin_to_next": 0.36696658205474786,
+          "accepted": true,
+          "possible_split_targets": [
+            6
+          ],
+          "possible_merge_sources": [
+            4
+          ]
+        },
+        {
+          "old": 5,
+          "new": 7,
+          "combined_similarity": 0.9724264331075998,
+          "word_cosine": 0.9476478188555959,
+          "semantic_cosine": 0.9972050473596037,
+          "margin_to_next": 0.4034273713602703,
+          "accepted": true,
+          "possible_split_targets": [
+            7
+          ],
+          "possible_merge_sources": [
+            5
+          ]
+        },
+        {
+          "old": 6,
+          "new": 3,
+          "combined_similarity": 0.9811826482055557,
+          "word_cosine": 0.9661943358174607,
+          "semantic_cosine": 0.9961709605936507,
+          "margin_to_next": 0.4630587920595196,
+          "accepted": true,
+          "possible_split_targets": [
+            3
+          ],
+          "possible_merge_sources": [
+            6
+          ]
+        },
+        {
+          "old": 7,
+          "new": 2,
+          "combined_similarity": 0.5712352923823886,
+          "word_cosine": 0.20515301431556004,
+          "semantic_cosine": 0.9373175704492172,
+          "margin_to_next": 0.0,
+          "accepted": false,
+          "possible_split_targets": [],
+          "possible_merge_sources": []
+        }
+      ],
+      "unmatched_old": [
+        3,
+        7
+      ],
+      "unmatched_new": [
+        0,
+        2
+      ]
+    },
+    {
+      "old_period": "2019",
+      "new_period": "2020",
+      "matches": [
+        {
+          "old": 0,
+          "new": 0,
+          "combined_similarity": 0.9373619526894098,
+          "word_cosine": 0.8805877611435315,
+          "semantic_cosine": 0.9941361442352881,
+          "margin_to_next": 0.32792617628132226,
+          "accepted": true,
+          "possible_split_targets": [
+            0
+          ],
+          "possible_merge_sources": [
+            0
+          ]
+        },
+        {
+          "old": 1,
+          "new": 1,
+          "combined_similarity": 0.9596950609793604,
+          "word_cosine": 0.927797978836848,
+          "semantic_cosine": 0.9915921431218728,
+          "margin_to_next": 0.36975016563736374,
+          "accepted": true,
+          "possible_split_targets": [
+            1
+          ],
+          "possible_merge_sources": [
+            1
+          ]
+        },
+        {
+          "old": 2,
+          "new": 2,
+          "combined_similarity": 0.8977349697045507,
+          "word_cosine": 0.8094164153906781,
+          "semantic_cosine": 0.9860535240184232,
+          "margin_to_next": 0.25582715621604957,
+          "accepted": true,
+          "possible_split_targets": [
+            2
+          ],
+          "possible_merge_sources": [
+            2
+          ]
+        },
+        {
+          "old": 3,
+          "new": 3,
+          "combined_similarity": 0.9741185076793742,
+          "word_cosine": 0.9555065365082509,
+          "semantic_cosine": 0.9927304788504976,
+          "margin_to_next": 0.4774544111074765,
+          "accepted": true,
+          "possible_split_targets": [
+            3
+          ],
+          "possible_merge_sources": [
+            3
+          ]
+        },
+        {
+          "old": 4,
+          "new": 5,
+          "combined_similarity": 0.5595921520359289,
+          "word_cosine": 0.25544450909595917,
+          "semantic_cosine": 0.8637397949758987,
+          "margin_to_next": 0.0,
+          "accepted": false,
+          "possible_split_targets": [],
+          "possible_merge_sources": []
+        },
+        {
+          "old": 5,
+          "new": 6,
+          "combined_similarity": 0.6996466473436638,
+          "word_cosine": 0.43442504421961803,
+          "semantic_cosine": 0.9648682504677095,
+          "margin_to_next": -0.04839126978450048,
+          "accepted": false,
+          "possible_split_targets": [],
+          "possible_merge_sources": []
+        },
+        {
+          "old": 6,
+          "new": 7,
+          "combined_similarity": 0.9313687589139689,
+          "word_cosine": 0.8664639252439977,
+          "semantic_cosine": 0.99627359258394,
+          "margin_to_next": 0.3739812733197114,
+          "accepted": true,
+          "possible_split_targets": [
+            7
+          ],
+          "possible_merge_sources": [
+            6
+          ]
+        },
+        {
+          "old": 7,
+          "new": 4,
+          "combined_similarity": 0.44430258805987066,
+          "word_cosine": 0.0549771384772371,
+          "semantic_cosine": 0.8336280376425043,
+          "margin_to_next": -0.06891913435425812,
+          "accepted": false,
+          "possible_split_targets": [],
+          "possible_merge_sources": []
+        }
+      ],
+      "unmatched_old": [
+        4,
+        5,
+        7
+      ],
+      "unmatched_new": [
+        5,
+        6,
+        4
+      ]
+    },
+    {
+      "old_period": "2020",
+      "new_period": "2021",
+      "matches": [
+        {
+          "old": 0,
+          "new": 6,
+          "combined_similarity": 0.6490760304160005,
+          "word_cosine": 0.344118077185884,
+          "semantic_cosine": 0.9540339836461169,
+          "margin_to_next": 0.0,
+          "accepted": false,
+          "possible_split_targets": [],
+          "possible_merge_sources": []
+        },
+        {
+          "old": 1,
+          "new": 1,
+          "combined_similarity": 0.974564310108655,
+          "word_cosine": 0.952389545617835,
+          "semantic_cosine": 0.9967390745994751,
+          "margin_to_next": 0.36428268342039294,
+          "accepted": true,
+          "possible_split_targets": [
+            1
+          ],
+          "possible_merge_sources": [
+            1
+          ]
+        },
+        {
+          "old": 2,
+          "new": 2,
+          "combined_similarity": 0.8468559360928631,
+          "word_cosine": 0.7055752741061275,
+          "semantic_cosine": 0.9881365980795989,
+          "margin_to_next": 0.2635717891328653,
+          "accepted": false,
+          "possible_split_targets": [],
+          "possible_merge_sources": []
+        },
+        {
+          "old": 3,
+          "new": 3,
+          "combined_similarity": 0.9720727000857587,
+          "word_cosine": 0.9495022585578479,
+          "semantic_cosine": 0.9946431416136695,
+          "margin_to_next": 0.481575574945946,
+          "accepted": true,
+          "possible_split_targets": [
+            3
+          ],
+          "possible_merge_sources": [
+            3
+          ]
+        },
+        {
+          "old": 4,
+          "new": 5,
+          "combined_similarity": 0.9592363008853066,
+          "word_cosine": 0.9219994616735321,
+          "semantic_cosine": 0.9964731400970812,
+          "margin_to_next": 0.42119567910778355,
+          "accepted": true,
+          "possible_split_targets": [
+            5
+          ],
+          "possible_merge_sources": [
+            4
+          ]
+        },
+        {
+          "old": 5,
+          "new": 4,
+          "combined_similarity": 0.8739141404048058,
+          "word_cosine": 0.7547888046580182,
+          "semantic_cosine": 0.9930394761515933,
+          "margin_to_next": 0.3090262621370834,
+          "accepted": false,
+          "possible_split_targets": [],
+          "possible_merge_sources": []
+        },
+        {
+          "old": 6,
+          "new": 7,
+          "combined_similarity": 0.6386782464003777,
+          "word_cosine": 0.32480905178531627,
+          "semantic_cosine": 0.9525474410154393,
+          "margin_to_next": 0.023848431200285014,
+          "accepted": false,
+          "possible_split_targets": [],
+          "possible_merge_sources": []
+        },
+        {
+          "old": 7,
+          "new": 0,
+          "combined_similarity": 0.9222920384877027,
+          "word_cosine": 0.8478632338655586,
+          "semantic_cosine": 0.9967208431098467,
+          "margin_to_next": 0.1836651336863735,
+          "accepted": true,
+          "possible_split_targets": [
+            0
+          ],
+          "possible_merge_sources": [
+            7
+          ]
+        }
+      ],
+      "unmatched_old": [
+        0,
+        2,
+        5,
+        6
+      ],
+      "unmatched_new": [
+        6,
+        2,
+        4,
+        7
+      ]
+    }
+  ],
+  "composition_controls": [
+    {
+      "period": "2019",
+      "n": 4794,
+      "common_prevalence": [
+        0.18997205817585203,
+        0.1456404852487155,
+        0.04246863364110807,
+        0.17235271800676713,
+        0.059223930545794945,
+        0.13251950179186592,
+        0.08773478556687776,
+        0.1698792929470914
+      ],
+      "restaurant_ci95": [
+        [
+          0.17398502979473052,
+          0.20727422642852528
+        ],
+        [
+          0.13749347941986872,
+          0.15339722849860912
+        ],
+        [
+          0.027975876383659476,
+          0.06028603584447795
+        ],
+        [
+          0.1571939469693209,
+          0.18876461603785114
+        ],
+        [
+          0.04060206973465896,
+          0.08024010263543736
+        ],
+        [
+          0.12666359270110655,
+          0.13878188265390198
+        ],
+        [
+          0.07196294899749647,
+          0.10454892837481056
+        ],
+        [
+          0.15427926830223987,
+          0.18643044227632585
+        ]
+      ],
+      "persistent_n": 4236,
+      "persistent_prevalence": [
+        0.1893689684385681,
+        0.14645329080237707,
+        0.042154372182820594,
+        0.1740694116173562,
+        0.06187200395548249,
+        0.13318033638156182,
+        0.08223293940972254,
+        0.1704326054462955
+      ],
+      "rating_standardized_to2019": [
+        0.1899720581758519,
+        0.1456404852487154,
+        0.04246863364110803,
+        0.17235271800676707,
+        0.059223930545795,
+        0.13251950179186578,
+        0.0877347855668778,
+        0.16987929294709087
+      ]
+    },
+    {
+      "period": "2020",
+      "n": 3344,
+      "common_prevalence": [
+        0.20112989354547287,
+        0.13922381646946788,
+        0.04363503689421947,
+        0.1708676428741595,
+        0.05503321482594662,
+        0.12065903279517251,
+        0.09640562897241146,
+        0.17304573362314984
+      ],
+      "restaurant_ci95": [
+        [
+          0.1843289403628637,
+          0.21896562108034104
+        ],
+        [
+          0.12788776628099302,
+          0.14928186790995202
+        ],
+        [
+          0.02691806424956617,
+          0.06496899836838498
+        ],
+        [
+          0.1555594386417397,
+          0.1875197496171775
+        ],
+        [
+          0.03963322931540941,
+          0.07269591357528563
+        ],
+        [
+          0.11423915745208137,
+          0.12737000452122274
+        ],
+        [
+          0.07964586940372231,
+          0.11732357697880876
+        ],
+        [
+          0.15663483061395062,
+          0.18966284442175982
+        ]
+      ],
+      "persistent_n": 2884,
+      "persistent_prevalence": [
+        0.20760277226264978,
+        0.13691352115246763,
+        0.04518373656024175,
+        0.16791997108790147,
+        0.058255443027544734,
+        0.12069095701634613,
+        0.08854740825635929,
+        0.17488619063649014
+      ],
+      "rating_standardized_to2019": [
+        0.1991541679852354,
+        0.13865000829921204,
+        0.04378393045202507,
+        0.17025973647142031,
+        0.05510522352850044,
+        0.12229515227423497,
+        0.09631222741215945,
+        0.1744395535772125
+      ]
+    },
+    {
+      "period": "2021",
+      "n": 3817,
+      "common_prevalence": [
+        0.20879881085602164,
+        0.14551922912152565,
+        0.04334214778197783,
+        0.17276354209542832,
+        0.051222465423977584,
+        0.11985404218836672,
+        0.094332047776461,
+        0.16416771475624092
+      ],
+      "restaurant_ci95": [
+        [
+          0.19455926156966627,
+          0.225470454154541
+        ],
+        [
+          0.13447188697989973,
+          0.15616893445954316
+        ],
+        [
+          0.02724637185690763,
+          0.06501790704553446
+        ],
+        [
+          0.15806619088769516,
+          0.18852870229805896
+        ],
+        [
+          0.03656080891235492,
+          0.0693718985085316
+        ],
+        [
+          0.1131667030790145,
+          0.12694177605070653
+        ],
+        [
+          0.07099265432605058,
+          0.12025541843381034
+        ],
+        [
+          0.14932327823004038,
+          0.17938123468778297
+        ]
+      ],
+      "persistent_n": 2978,
+      "persistent_prevalence": [
+        0.2130220628015988,
+        0.1421082053877154,
+        0.04224039102965212,
+        0.17236801348701986,
+        0.05471625943115638,
+        0.1180440806108192,
+        0.0950123684906075,
+        0.1624886187614301
+      ],
+      "rating_standardized_to2019": [
+        0.202879138421072,
+        0.14717311351457954,
+        0.04328292283713693,
+        0.17430323334293912,
+        0.05160651738513569,
+        0.12102304958145144,
+        0.09464622205405541,
+        0.16508580286363012
+      ]
+    }
+  ],
+  "persistent_restaurants": 281,
+  "keyword_baseline": [
+    {
+      "period": "2019",
+      "concern_dictionary": "food_quality",
+      "n": 4794,
+      "mentions": 1096,
+      "review_fraction": 0.22861910721735504
+    },
+    {
+      "period": "2019",
+      "concern_dictionary": "pricing",
+      "n": 4794,
+      "mentions": 387,
+      "review_fraction": 0.08072590738423029
+    },
+    {
+      "period": "2019",
+      "concern_dictionary": "service",
+      "n": 4794,
+      "mentions": 1969,
+      "review_fraction": 0.41072173550271174
+    },
+    {
+      "period": "2019",
+      "concern_dictionary": "waiting",
+      "n": 4794,
+      "mentions": 776,
+      "review_fraction": 0.16186900292031706
+    },
+    {
+      "period": "2019",
+      "concern_dictionary": "delivery",
+      "n": 4794,
+      "mentions": 77,
+      "review_fraction": 0.01606174384647476
+    },
+    {
+      "period": "2019",
+      "concern_dictionary": "takeout",
+      "n": 4794,
+      "mentions": 56,
+      "review_fraction": 0.011681268251981644
+    },
+    {
+      "period": "2019",
+      "concern_dictionary": "cleanliness",
+      "n": 4794,
+      "mentions": 364,
+      "review_fraction": 0.07592824363788069
+    },
+    {
+      "period": "2019",
+      "concern_dictionary": "safety",
+      "n": 4794,
+      "mentions": 12,
+      "review_fraction": 0.0025031289111389237
+    },
+    {
+      "period": "2019",
+      "concern_dictionary": "staffing",
+      "n": 4794,
+      "mentions": 728,
+      "review_fraction": 0.15185648727576137
+    },
+    {
+      "period": "2020",
+      "concern_dictionary": "food_quality",
+      "n": 3344,
+      "mentions": 827,
+      "review_fraction": 0.2473086124401914
+    },
+    {
+      "period": "2020",
+      "concern_dictionary": "pricing",
+      "n": 3344,
+      "mentions": 261,
+      "review_fraction": 0.07805023923444976
+    },
+    {
+      "period": "2020",
+      "concern_dictionary": "service",
+      "n": 3344,
+      "mentions": 1254,
+      "review_fraction": 0.375
+    },
+    {
+      "period": "2020",
+      "concern_dictionary": "waiting",
+      "n": 3344,
+      "mentions": 554,
+      "review_fraction": 0.16566985645933013
+    },
+    {
+      "period": "2020",
+      "concern_dictionary": "delivery",
+      "n": 3344,
+      "mentions": 124,
+      "review_fraction": 0.03708133971291866
+    },
+    {
+      "period": "2020",
+      "concern_dictionary": "takeout",
+      "n": 3344,
+      "mentions": 152,
+      "review_fraction": 0.045454545454545456
+    },
+    {
+      "period": "2020",
+      "concern_dictionary": "cleanliness",
+      "n": 3344,
+      "mentions": 228,
+      "review_fraction": 0.06818181818181818
+    },
+    {
+      "period": "2020",
+      "concern_dictionary": "safety",
+      "n": 3344,
+      "mentions": 322,
+      "review_fraction": 0.09629186602870814
+    },
+    {
+      "period": "2020",
+      "concern_dictionary": "staffing",
+      "n": 3344,
+      "mentions": 411,
+      "review_fraction": 0.1229066985645933
+    },
+    {
+      "period": "2021",
+      "concern_dictionary": "food_quality",
+      "n": 3817,
+      "mentions": 841,
+      "review_fraction": 0.22033010217448257
+    },
+    {
+      "period": "2021",
+      "concern_dictionary": "pricing",
+      "n": 3817,
+      "mentions": 282,
+      "review_fraction": 0.07388001047943411
+    },
+    {
+      "period": "2021",
+      "concern_dictionary": "service",
+      "n": 3817,
+      "mentions": 1511,
+      "review_fraction": 0.39586062352632956
+    },
+    {
+      "period": "2021",
+      "concern_dictionary": "waiting",
+      "n": 3817,
+      "mentions": 673,
+      "review_fraction": 0.17631647891013885
+    },
+    {
+      "period": "2021",
+      "concern_dictionary": "delivery",
+      "n": 3817,
+      "mentions": 91,
+      "review_fraction": 0.023840712601519518
+    },
+    {
+      "period": "2021",
+      "concern_dictionary": "takeout",
+      "n": 3817,
+      "mentions": 107,
+      "review_fraction": 0.02803248624574273
+    },
+    {
+      "period": "2021",
+      "concern_dictionary": "cleanliness",
+      "n": 3817,
+      "mentions": 235,
+      "review_fraction": 0.061566675399528425
+    },
+    {
+      "period": "2021",
+      "concern_dictionary": "safety",
+      "n": 3817,
+      "mentions": 223,
+      "review_fraction": 0.058422845166361016
+    },
+    {
+      "period": "2021",
+      "concern_dictionary": "staffing",
+      "n": 3817,
+      "mentions": 583,
+      "review_fraction": 0.15273775216138327
+    }
+  ],
+  "density_baseline": {
+    "name": "PCA plus sklearn HDBSCAN; NOT full BERTopic",
+    "development_training_reviews": 3000,
+    "clusters": 2,
+    "outlier_proportion": 0.717,
+    "assignment_coverage": 0.283
+  },
+  "limitations": "Alignment margins/seed and5 bootstrap fits quantify instability, not human semantic truth. Split/merge edges are candidate similarities, not verified semantic events. Combined period vocabulary is retrospective and never used for predictive confirmation. Period-specific bootstrap resamples reviews; primary prevalence intervals cluster restaurants. Full BERTopic separately blocked by missing native hdbscan wheel."
+}

@@ -1,0 +1,1383 @@
+{
+  "status": "private code release verified; complete local evidence inventory",
+  "artifacts": [
+    {
+      "path": ".gitignore",
+      "bytes": 1027,
+      "sha256": "7d2d058a003e24dc3305f3c19cfcef579b9bee02829c5190628fcce656d084fb",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5094,
+      "sha256": "2c1fac637653745a5f2838c84ca8a0c666025516c1d5e626c73ac26fff1cf1da",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "app/Home.py",
+      "bytes": 142,
+      "sha256": "722813b56568021943e376f62c20adfc94a13ea7ec52005ca4846bce4bf5d02d",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "configs/main.yaml",
+      "bytes": 101,
+      "sha256": "dd390b2ad770bdbafdab3b0d8ae6071edd74c8145a93ff2adb626910ee07eaca",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "configs/pilot.yaml",
+      "bytes": 101,
+      "sha256": "840f0f2a1c12eaac9459a06798a83c4cff5198ae697eb0b2fbb238523cca0bab",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "configs/research_protocol.yaml",
+      "bytes": 1020,
+      "sha256": "1804092575df1cc5ea998a97d15ac4db507a2697edb811113d68ddc63d726b25",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "configs/source_files.json",
+      "bytes": 826,
+      "sha256": "d33598e5214dbee7f9f675778b6cd81d192d87b0dc0c67abfcf6c3af8d15f4e6",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "docs/CONTRIBUTION_RECORD.md",
+      "bytes": 1798,
+      "sha256": "b60a584e4df3d1ea1ac663210b5f00f6519e31a7a40e26f6a5dcb9807924f5ae",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "docs/DATA_LICENSE.md",
+      "bytes": 1944,
+      "sha256": "38c1ff113d57a9857989ca0b5ef5fed3451e300e3d22112f00a8b0360e99b52c",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "docs/DATA_PROVENANCE.md",
+      "bytes": 1391,
+      "sha256": "c18bc00df1aebbad5c6360f3803c1a532c62447ed1142c08f4159be019cde809",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "docs/ENVIRONMENT_REPORT.md",
+      "bytes": 1778,
+      "sha256": "4f45e252c1768f0ecaa9f775e7283f3daf513e9d90c736376e19d18aad45f95c",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "docs/EXECUTION_PLAN.md",
+      "bytes": 1712,
+      "sha256": "6468f24801b67a7e127690dd621187139a109c2889103b9b510b41ca88fac93e",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "docs/FACULTY_RESEARCH_SUMMARY.md",
+      "bytes": 1577,
+      "sha256": "4f722907a74ea7b6a1de222fb3cff8ce41c324c29b02934404d7f51129fd0ad0",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "docs/FAILURE_ANALYSIS.md",
+      "bytes": 2006,
+      "sha256": "fdf7c9293b89142aac9f3db74a33b741a37d30f3c74070ebe69535d82de11c20",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "docs/HYPOTHESES.md",
+      "bytes": 2328,
+      "sha256": "f79a2715bbb037d88360f841b42559f1cc29ef82e2e1cf9f8e7b9c00b8566981",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "docs/INTERVIEW_QUESTIONS_AND_ANSWERS.md",
+      "bytes": 4626,
+      "sha256": "88cb304a5497f4f530607ed4a89e71b425c126e15dc907c741a6dc3213960635",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "docs/LITERATURE_REVIEW.md",
+      "bytes": 5432,
+      "sha256": "ecd92308801f4c5dd51a78976a3de66904c28154fb32a4b598815812f7435818",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "docs/MATHEMATICAL_FOUNDATIONS.md",
+      "bytes": 4012,
+      "sha256": "7ed9bdfa20d0fc30e6394230099bc813f2d1515009c9760176725c8495dc9949",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "docs/MODEL_CARDS.md",
+      "bytes": 2690,
+      "sha256": "d79d37e3d8380ce3d471dc057ab9d1d352ee14a33ae9a1d94f80d5813d17661a",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "docs/PHD_RESUME_ENTRY.md",
+      "bytes": 1408,
+      "sha256": "1e2e9d5c198bb5edf9722f9c4d141581fc94e9d697e237c67284bc7b0e040d84",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "docs/PROJECT_EXPLANATION_GUIDE.md",
+      "bytes": 3072,
+      "sha256": "832bef48b22f40a05276a94e27b50ad8d711babe325e38305aeb509278f8f062",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "docs/REPRODUCIBILITY.md",
+      "bytes": 2636,
+      "sha256": "8b85446b5152148700ef93d9120407ab5d1174a8d2c5ab8eee1fb048d0600eac",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "docs/RESEARCH_LIMITATIONS.md",
+      "bytes": 3226,
+      "sha256": "5bf8d3abb874f6dd3246d114bda0f57e54a109221790819f1f586ac08601a40b",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "docs/RESEARCH_METHODOLOGY.md",
+      "bytes": 3343,
+      "sha256": "8f72c7a569a1b804622c0cb75cdc9ac2c46c9454dd842f3a0b4c20943cf96afd",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "docs/RESEARCH_PROTOCOL.md",
+      "bytes": 3346,
+      "sha256": "5186fb1b5c100821c2c4045cddd8bca7c859315def468cff77b3e5079f340ea1",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "docs/RESEARCH_QUESTIONS.md",
+      "bytes": 1522,
+      "sha256": "5e4c5a75ebc66590718c4c0aa4b93968fd23ddf49856fbb597daa422a0505a67",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "docs/SOP_RESEARCH_PARAGRAPH.md",
+      "bytes": 1319,
+      "sha256": "5338f421408aefe61433742e2e4771efcb7a4420288658c7b404e1deb20a495a",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "notebooks/audit_evidence.ipynb",
+      "bytes": 3015,
+      "sha256": "8ac6dd69498895ef37670475add8717c3af96037250a64d3722ccd3249561a18",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "notebooks/research_evidence.ipynb",
+      "bytes": 3618,
+      "sha256": "c66705180be836ceef7d53c2d61281bdd877b7650951d113fc185ce642ce089b",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 592,
+      "sha256": "e683b78e9cd2539bb6860d4fd3b0a0d304fe3af5ddfd9f5be910eba27056f5b4",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "reference/original/README.md",
+      "bytes": 437,
+      "sha256": "063971ccdd5f4c0c07a72f3a81794d710689212b751da3b10a47171c50a18a38",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "references.bib",
+      "bytes": 6145,
+      "sha256": "2de616145bcd6935a0247f591c20c5b39ac3e2e97a66ca79fae1444b351c7314",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "requirements.lock",
+      "bytes": 1490,
+      "sha256": "f76e89a4d0aed5509629c76ac4abf5b15f5bad0c16d44769b4f80f9fd8d75421",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "scripts/artifact_manifest.py",
+      "bytes": 1400,
+      "sha256": "49561a55e9b996bcfbb0a5571bd7ab04c9336b25a4cbdad8e4d19a7db293a187",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "scripts/audit.py",
+      "bytes": 2644,
+      "sha256": "25a476a99cb92183d5324e55562c7772db7c4173a56d1284b44f608e0499bb3c",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "scripts/audit_plotly.py",
+      "bytes": 1263,
+      "sha256": "745b3d940e84d1a2d197343be8bef0117f8e58da36b8b9a580e9c189f3b599fe",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "scripts/browser_validation.py",
+      "bytes": 5025,
+      "sha256": "1a3eaa4475aaf2426310b2e5e649a1b97b7ad57055cb57ee084f68822c901c33",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "scripts/clean_install.py",
+      "bytes": 2952,
+      "sha256": "8e0f50407bcb08c96eb7cc2c84b66f42075c61474e45f1364e661a3398a26499",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "scripts/encoder_parity.py",
+      "bytes": 3144,
+      "sha256": "f16234a4f4396a064e63871306a864f534bbf72e309019297801cc7f33b429c3",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "scripts/execute_evidence_notebook.py",
+      "bytes": 3487,
+      "sha256": "2df8bcbfd748bf8322dba6c276cdd8a7108ac46e781c57da9946067bf25b97da",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "scripts/execute_research_notebook.py",
+      "bytes": 3925,
+      "sha256": "d0231028cbaa9b7831e6fc744e148bf7536e12b974346e95ca780493d40469ae",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "scripts/export_release_tree.py",
+      "bytes": 2446,
+      "sha256": "26d5d6a6ea63bcf92c87dd78addb95b81e33a4c7f99766c6ec06465b50675009",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "scripts/finalize_experiments.py",
+      "bytes": 3172,
+      "sha256": "a0002075ccfa3c389cdef4a31284a68e954f1d57682ca183db4bc4d7b0742f94",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "scripts/postprocess.py",
+      "bytes": 1341,
+      "sha256": "2061e77617a98c77bb38af040f520512acd8e1adc6c286d2754360e02c6255fa",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "scripts/privacy_scan.py",
+      "bytes": 3093,
+      "sha256": "90deb1a133eee5ce51d8946b731b2eee168ec37e07fd1944a662152862e6a1b9",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "scripts/recover_wheels.py",
+      "bytes": 1302,
+      "sha256": "6fa0d9c4b146a70fcf77898366d55f87dc197525bf66ba405c4a001bd195e4d5",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "scripts/refresh_clean_validation.py",
+      "bytes": 2331,
+      "sha256": "2bcb2e726d5365da429be6d8cc1e4722ca70624ae71f56e15e1e4d7cb263502f",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "scripts/release_private.ps1",
+      "bytes": 3813,
+      "sha256": "dcb9e54de8fd7a1180c80356c9f94fa52572637de1a10fe4b110a56c32df462b",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "scripts/render_manuscript.py",
+      "bytes": 2449,
+      "sha256": "b967c6c409266c6edfec31166d9511f75e61e5041da0aaf48029cd2ab2b40618",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "scripts/run_logged.py",
+      "bytes": 395,
+      "sha256": "024ccb3b47956f869991644eff10a9547744155c2fe512182f71482f4eba4650",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "src/yelplens/__init__.py",
+      "bytes": 107,
+      "sha256": "0e4602bc45d5c53b9484cfc178d6b57ac02573375c1cb3cbe676a6e5ca262a2b",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "src/yelplens/adaptation.py",
+      "bytes": 6156,
+      "sha256": "b60a6e5ea9ec41933cb05c3f71240792156e28cffc1d196be55ff4758ae775b9",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "src/yelplens/analysis.py",
+      "bytes": 8253,
+      "sha256": "f2c0017cbf9a074b59b2135fe22978ce620c543b368bef43c365af165d59ff8b",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "src/yelplens/cli.py",
+      "bytes": 3986,
+      "sha256": "24cf254d981b727f228148a81923e9eed5647f53163d1ee2eb7e1ff0b9005393",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "src/yelplens/common.py",
+      "bytes": 3014,
+      "sha256": "cd0ff1de54ba1242586b30359d46c5a88a2c04ac206125bede031772d3833ac3",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "src/yelplens/dashboard.py",
+      "bytes": 11266,
+      "sha256": "ba4c420bfe6461f838b505fa28d5eb41d113ff1d83c5d3a4168aeaab6f197896",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "src/yelplens/dashboard_views.py",
+      "bytes": 11255,
+      "sha256": "e863573b2dc5b91933e10ba883d528ce08f2d94f01ed62ed7abae05649e19d17",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "src/yelplens/data.py",
+      "bytes": 11342,
+      "sha256": "3e13643d0b6b132ea97ea50789092741a1fcdb0e47431f3bc9f2e50525930f83",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "src/yelplens/drift.py",
+      "bytes": 4179,
+      "sha256": "d8179697b330c138d8359623e39021fdcd48d2ef1824324c7843adf948ab2ece",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "src/yelplens/drift_sensitivity.py",
+      "bytes": 3869,
+      "sha256": "18640b36ea244e92307d2bd74f7d904efe8e7ab2b2875834bd333e37902f62ac",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "src/yelplens/embeddings.py",
+      "bytes": 8802,
+      "sha256": "3375f6a3ff94312bf9744c6e41283206c6373c388b903651ea0e53e22b39943b",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "src/yelplens/evaluation.py",
+      "bytes": 5568,
+      "sha256": "c0362cb441a9bcb24bff96dda52f6d5524f39177c582fde732fe329dd539ea47",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "src/yelplens/failure_analysis.py",
+      "bytes": 1692,
+      "sha256": "ff966ec9e570be355527843146439d5145a742811220b24eb4fab28fe6dae184",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "src/yelplens/figures.py",
+      "bytes": 5253,
+      "sha256": "e38969b17f0153af247ae6d865379cd6bacd37b92e969977fe0cc4182da95e87",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "src/yelplens/impact.py",
+      "bytes": 6130,
+      "sha256": "ed7f7f6f54f0c80482cffdddcad3e60690fca9d74a9b37a43fd9174877166f32",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "src/yelplens/reporting.py",
+      "bytes": 21840,
+      "sha256": "dee48edb75aea818301ddca79f157b4eb1008efb26b5e042ea77884b4cb26a20",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "src/yelplens/sensitivity.py",
+      "bytes": 4168,
+      "sha256": "feceadcdcdd0b4648b9c78712c12572a4c5cd426c144f19818fe95e6e35ac08c",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "src/yelplens/sentiment.py",
+      "bytes": 8071,
+      "sha256": "0a7a1bb249dde71455a5f14ccde31724e6d1dc6079617ff1cb99f686a7dbd702",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "src/yelplens/statistics.py",
+      "bytes": 3942,
+      "sha256": "f983abb766b622911c9969d698bd43c51cd3cc35ffb36d9d3a6588d7b708eb62",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "src/yelplens/topic_sensitivity.py",
+      "bytes": 1925,
+      "sha256": "43be6645879400070bc1adb7825a190d1068761de325a069a070af66a0e1d123",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "src/yelplens/topics.py",
+      "bytes": 4789,
+      "sha256": "a3e551811f3b2fa0b992218f83294c4c2b762c2133797bc23ab9f7c4d412d1c4",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "src/yelplens/uncertainty.py",
+      "bytes": 5649,
+      "sha256": "c5e37475fd67e20bd337f9fe0ac795d978228393eff5c9bd5c8e5651babbe65e",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "src/yelplens/verification.py",
+      "bytes": 7083,
+      "sha256": "614b1f86ab6c5e55984364cc6c9b00b483d984a37ee0538d6dc317a94df917a2",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "technical_handoff/CONTRIBUTION_RECORD.md",
+      "bytes": 1798,
+      "sha256": "b60a584e4df3d1ea1ac663210b5f00f6519e31a7a40e26f6a5dcb9807924f5ae",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "technical_handoff/RELEASE_CHECKLIST.md",
+      "bytes": 1977,
+      "sha256": "20156f1ceff9a52f30c044e35458063a70ab4dc6e2623e81262f75738f78c1e4",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "tests/conftest.py",
+      "bytes": 2218,
+      "sha256": "9a93628b8ec22e03e7d84b5ef052e5d41a0dc35b6370b427d6e82b50c3fe8f80",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "tests/test_core.py",
+      "bytes": 5573,
+      "sha256": "675732bb5637a573024a3446ec5746bd3ad1244ab8cfbc519d54e91fa80347e3",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "tests/test_embedding_cache.py",
+      "bytes": 919,
+      "sha256": "c171ee7a841e5f8a57612cf4fd137267c8a02146fd1077c4a66a0c51156a21a2",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "tests/test_encoder.py",
+      "bytes": 2167,
+      "sha256": "4967adb34a9da315e5d8843149d9fd56feef34d84d745e513db344148a844784",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "tests/test_integration.py",
+      "bytes": 3253,
+      "sha256": "b9cc3875456740f15564fda13a6318cf8e9c60f9f5923a3ca8ca1420db9a96f5",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "tests/test_streaming.py",
+      "bytes": 1988,
+      "sha256": "89025363eaa18df0d3fb9d7e4fbc0f18f4fd2bbe894165c35d2de57527f606d2",
+      "class": "authored_candidate; staged scan and license review still required"
+    },
+    {
+      "path": "runs/tests.xml",
+      "bytes": 3012,
+      "sha256": "2938b545d9702c594f9353919a19c2a40dd389508872609e41064c906f08a06f",
+      "class": "local audit/QA evidence; not approved for upload"
+    },
+    {
+      "path": "runs/browser_validation.json",
+      "bytes": 7004,
+      "sha256": "cc6bbd0ac7fb3e891554d4b89b122c1ab4f525db75c5cb7ed2cd52f431fad19d",
+      "class": "local audit/QA evidence; not approved for upload"
+    },
+    {
+      "path": "runs/environment.json",
+      "bytes": 771,
+      "sha256": "77d1d5ea3a368a9261a21100e643b9f0e52e73ec4a0bf5064ebc191105c2b0d4",
+      "class": "local audit/QA evidence; not approved for upload"
+    },
+    {
+      "path": "runs/notebook_execution.json",
+      "bytes": 135,
+      "sha256": "0fc7aec099ddf51dd0d04e12ff3c7913ae4e827bfa0dc97af89e1988d1058226",
+      "class": "local audit/QA evidence; not approved for upload"
+    },
+    {
+      "path": "runs/encoder_smoke.json",
+      "bytes": 428,
+      "sha256": "23ce5bcf040f094e8ad59eed941a7ba33fc66586fd938e4e0893f326c47e43f2",
+      "class": "local audit/QA evidence; not approved for upload"
+    },
+    {
+      "path": "runs/clean_install.json",
+      "bytes": 4630,
+      "sha256": "4912290d90cd2f320dfbad45fbc810f7ca897a4a484568059cdbb0f6a06e8430",
+      "class": "local audit/QA evidence; not approved for upload"
+    },
+    {
+      "path": "runs/privacy_scan.json",
+      "bytes": 168,
+      "sha256": "c4e2afee300c1635b2feb0c8d19f933b18693253acddd72f036a55281e3df731",
+      "class": "local audit/QA evidence; not approved for upload"
+    },
+    {
+      "path": "runs/privacy_candidates.json",
+      "bytes": 239,
+      "sha256": "d0fb8520c3f6871830996fd1a0cf8ed7edb4656b8ad55174551fa6887f3b3621",
+      "class": "local audit/QA evidence; not approved for upload"
+    },
+    {
+      "path": "docs/ORIGINAL_PROJECT_AUDIT.md",
+      "bytes": 4698,
+      "sha256": "30486790a88f1a0bf0805ef1c809e9dabb4c414ad0c4eb943009e987d9ef048a",
+      "class": "local audit/QA evidence; not approved for upload"
+    },
+    {
+      "path": "docs/CONSOLIDATED_RESEARCH_REPORT.md",
+      "bytes": 19164,
+      "sha256": "50123e099cdd12c6d9d3fea921782cb57893069feb41ccb2e46632fd8c0a657f",
+      "class": "local audit/QA evidence; not approved for upload"
+    },
+    {
+      "path": "notebooks/audit_evidence_executed_LOCAL.ipynb",
+      "bytes": 25579,
+      "sha256": "7589f096883909bf54421fc811c79970eecf2e5bfbdb65ae0858488a7f5ee1f8",
+      "class": "local audit/QA evidence; not approved for upload"
+    },
+    {
+      "path": "research/results/attrition.json",
+      "bytes": 5613,
+      "sha256": "60adfb4e5025fa20990be148c5c643cc3bd7fbb67ac76448bc8bff7a46729b07",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/main/adaptation.json",
+      "bytes": 56093,
+      "sha256": "70b4824565a43f5552f1bfe68bb2ea7d004ed2ea1eadc9e077c821ed7c37e65d",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/main/adaptation_predictions.parquet",
+      "bytes": 306076,
+      "sha256": "d4b7ecc98acc0b7b8abd554b7e42069a42e3bd88cd1f1eec8f8be093cd866768",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/main/adaptation_verification.json",
+      "bytes": 4785,
+      "sha256": "dbb42935ee0cfc9f4f3e9e7b8e51815d400ff98f4042e171ecb337b975fb9553",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/main/annotation_status.json",
+      "bytes": 558,
+      "sha256": "75ef5ed769c0cc6ed5fee6dde89fec920c87d3a7f1876ea14890490c0515fad8",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/main/business_predictions.parquet",
+      "bytes": 45237,
+      "sha256": "ec60c9b9cbee55a75adbcd7afebec1165612ac22a8a5eb711534ff2b76577a77",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/main/checkins.json",
+      "bytes": 21152,
+      "sha256": "a799885209c5ccbb82f9c0bd8759f8c4d6330cc63a1056933fd75f4279e62968",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/main/cohort.json",
+      "bytes": 6610,
+      "sha256": "ce662bb84b18f708441f878a33ea54e417f87830474822325981b7e526e7cd26",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/main/completed.json",
+      "bytes": 194,
+      "sha256": "027c50267eb3c2e663c3e645d2473df5a4ebf3888c3ec20fdc4124b93ac03333",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/main/drift.json",
+      "bytes": 15900,
+      "sha256": "cad15e0afd34834982f11a0df3a7d5f456a3deec7cb4f56f45900142c6bc7ad8",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/main/drift_sensitivity.json",
+      "bytes": 8098,
+      "sha256": "c4babc109a5eada3c08c1305d1cbae9562f28ec199d4d32cfe187bbe69ab2b40",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/main/eda.json",
+      "bytes": 46383,
+      "sha256": "78e16e40a1a1c4ce26a49fc5da13f6ad198b0e99ffa2fb66ba96d5d95af354fb",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/main/embeddings.json",
+      "bytes": 716,
+      "sha256": "83a0dfc17da87c83cfe148dc289094e441e86213703949db9a4c5fcc5e57faf3",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/main/extended_verification.json",
+      "bytes": 1580,
+      "sha256": "cf5496149adf40453f1f1f2d74321bb2e14220599871f132a5b4117071a86511",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/main/failure_analysis.json",
+      "bytes": 9910,
+      "sha256": "0ab41ca96aa1854139181a01c5015af65c4e335c442338f01d01a3ac4e71cd8a",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/main/finalized.json",
+      "bytes": 408,
+      "sha256": "d844305190529abd9fb8537e041318288bce83b76d2e0442b9e623039f24b650",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/main/impact.json",
+      "bytes": 2647,
+      "sha256": "30e8c8051a1098e7997457d4cf4e2e853d5fa2118ca56c66372d0f988e72aae2",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/main/model_selection.json",
+      "bytes": 3100,
+      "sha256": "05d11204a7a4f301302b331d479420f7b0e83ff0f4ca5ca201508c00f0c4286c",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/main/monthly.csv",
+      "bytes": 16040,
+      "sha256": "d6a24e7ce8b271d7a34b2722f5c4b897da4da49c4909834fbe234297ec0becd3",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/main/predictions_char_logistic.parquet",
+      "bytes": 5560484,
+      "sha256": "1e9ddfdb58265ef10ec5e7c02f8d51d9a41426fbc84f1c341f8604634b92011e",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/main/predictions_contextual_logistic.parquet",
+      "bytes": 5561857,
+      "sha256": "ca91edbf2a8b0168cb7e66ec812ac4b4aa94d3e2759b2b2d5ed07d8516cae3e5",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/main/predictions_contextual_mlp.parquet",
+      "bytes": 5556999,
+      "sha256": "0914fd6a4e064cf5a2cf3bd703ec392d53874551b88e7d9eb9c9a73a423e437c",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/main/predictions_contextual_svm.parquet",
+      "bytes": 5393101,
+      "sha256": "2ad2427df907aa21f2aaa45fc3971aafce3811425114dff13c79b548c2e35bae",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/main/predictions_fusion_logistic.parquet",
+      "bytes": 5560079,
+      "sha256": "10b9e05029a4508798877a9592d8b8ae66faefd7cbe322382685661182d8aab9",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/main/predictions_majority.parquet",
+      "bytes": 4497022,
+      "sha256": "0b32c28213e3a40c80166ce7c91a406308474ed011fe352022c897a6c39d4ce4",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/main/predictions_vader.parquet",
+      "bytes": 4501522,
+      "sha256": "81c6099380ab3b15f30ca1ff8c2db820ea908595e41516f827ffeb612e7d19b8",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/main/predictions_word_logistic.parquet",
+      "bytes": 5560060,
+      "sha256": "544e5072e367770366a2cda409626c6269a8f41e6f47440555cd4c9b972abbf0",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/main/predictions_word_nb.parquet",
+      "bytes": 6283464,
+      "sha256": "4ddce2f504ac210206972c3fb9567fed861cda0b08df965469b03d64aac6a50e",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/main/predictions_word_svm.parquet",
+      "bytes": 5393156,
+      "sha256": "257850d6769cc53f9a039e98338adb2948d6feebdbb846c03d75ccadcc952ea1",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/main/representativeness.json",
+      "bytes": 7414,
+      "sha256": "45789318e5392366dd1b09479d710c3a35910471f7756b5756e14c024297c278",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/main/sensitivity.json",
+      "bytes": 46853,
+      "sha256": "d081a826f05fe7edcc2781285db235c0951ef46d0fdf363bd3a0f81c7e006fb0",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/main/sentiment.json",
+      "bytes": 295285,
+      "sha256": "ba8c7d1f3b8391a48e83e55515a47969ed044ed51e819e0ea361fd9d95660d8b",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/main/statistical_intervals.json",
+      "bytes": 6386,
+      "sha256": "4c1dbd4affeeec47ad4612e1e3d6664af1ac1778c8781375e1986a7ba2879f30",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/main/topics.json",
+      "bytes": 18176,
+      "sha256": "5563bf0caaf7bafadb5201538a9bd5f320614c7904037556aae20e363c8925b6",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/main/topic_assignments_contextual_ctfidf.parquet",
+      "bytes": 1186565,
+      "sha256": "95a36fba0ddfa00c5d6629d0fcafdb38868e1ee8111511fcd5e5f423f3b171d6",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/main/topic_assignments_lda.parquet",
+      "bytes": 3522433,
+      "sha256": "5cc50f82860fe2bda6f3ef4782fc20534a90273a5d753eb41db81a26dde61ece",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/main/topic_assignments_nmf.parquet",
+      "bytes": 2794455,
+      "sha256": "625a2af72b9e802dee4044dcaa089fd7b7664dafddcde59ee8080bb5805024b8",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/main/topic_bootstrap.json",
+      "bytes": 17804,
+      "sha256": "33321116564d3645d565305f7ddb41472b46b8cd625784885ded7dffdd10ee08",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/main/uncertainty.json",
+      "bytes": 64512,
+      "sha256": "74b8620c65d1ba7cdb5cae10b1cb72c72ba8e51fae2378fc08b81bf3cd523841",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/main/verification.json",
+      "bytes": 8542,
+      "sha256": "4ec3b6cfb6628f84b4f7fe47b1fb4691f5cd3f857d03df1a11b53bf34171b46e",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/pilot/adaptation.json",
+      "bytes": 38796,
+      "sha256": "ce02145a2394c15cc052f292d1196cc2986f546b93e2f4bd8e6a0771db753751",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/pilot/annotation_status.json",
+      "bytes": 558,
+      "sha256": "f9da78d6368298ecfbe5dbfc250608407e5c94e17c01d7823ee7fdafa9b7e11a",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/pilot/checkins.json",
+      "bytes": 18207,
+      "sha256": "31a1971b0393b1d40744bac162145d1d3534c5ea1655cd305f47f86814d4f3e1",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/pilot/cohort.json",
+      "bytes": 1949,
+      "sha256": "0cf0e6b6b49e7d9afdb26cce709a50fe95f4676e087fd7d6b46fadbb91cd289c",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/pilot/completed.json",
+      "bytes": 194,
+      "sha256": "6176e91801cb6d049136b481cc5f23ac9d62f8ae67db0266c5516e28848034a0",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/pilot/drift.json",
+      "bytes": 13607,
+      "sha256": "3bb101b83b9a76f3984c5f179b51419dd2122d94da20b7007bef2ae8a5f56d7e",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/pilot/eda.json",
+      "bytes": 38656,
+      "sha256": "8a521007f447a896cc9c6258d8255223391c2b2d37b053e025e154df4f6db55c",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/pilot/embeddings.json",
+      "bytes": 620,
+      "sha256": "f127aef506cc2a29f5935422aa72a3a4d58bb10f3a6e690579067f4ce9e3c413",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/pilot/failure_analysis.json",
+      "bytes": 9872,
+      "sha256": "b94463ea4ccd234bc6fa023888ccf9fe6afcd886b82451d798dc5d33098aa3f7",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/pilot/impact.json",
+      "bytes": 573,
+      "sha256": "6d367176593902611a293e202bcb4d3cb673404ec0a71c8b2e0716add82e9e09",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/pilot/model_selection.json",
+      "bytes": 3102,
+      "sha256": "54bf1ab2f3c83d1a6e5cfeabfebb8ec08a5f527305c846352dd260ac590abcb2",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/pilot/monthly.csv",
+      "bytes": 12530,
+      "sha256": "8d8f666964220fb35496ebb0d5fc1f9b7f3110ab913341c8a7fed7972d378a6a",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/pilot/predictions_char_logistic.parquet",
+      "bytes": 613607,
+      "sha256": "7b6c5c4598d721fb4249dc1436ff2862871327f74fec252b9008d19b94d9d44d",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/pilot/predictions_contextual_logistic.parquet",
+      "bytes": 613606,
+      "sha256": "62646dd535769f2feb6e70fcf56a131b59eccbf1e057d4126aa47e5aaea176d9",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/pilot/predictions_contextual_mlp.parquet",
+      "bytes": 613597,
+      "sha256": "aca299d3566817c799c8f8f947c39304dc79466a311486eacc0d5fc2e8f012f8",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/pilot/predictions_contextual_svm.parquet",
+      "bytes": 598612,
+      "sha256": "248a45f59981e32d2a70bcf3db64bc3547aa54669ab44fb12752149daed89a5e",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/pilot/predictions_fusion_logistic.parquet",
+      "bytes": 613604,
+      "sha256": "cb3dc1dd5ecdd1337714cd451305977f45a3e1ea712e515de08d510a6affc603",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/pilot/predictions_majority.parquet",
+      "bytes": 512298,
+      "sha256": "bb88e9b4fff540cde622530555987feb4e605a518ce62e6cc49daacd0fe2d94c",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/pilot/predictions_vader.parquet",
+      "bytes": 511408,
+      "sha256": "fcaef0cb9339b78a069ca8959bd7cc0f1c3fb2fa591da44030ed08b11aafb0d0",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/pilot/predictions_word_logistic.parquet",
+      "bytes": 613590,
+      "sha256": "a0aa74c3165daa98a7d548033a7cc7d567086f408160676a495dcbf485fd54c8",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/pilot/predictions_word_nb.parquet",
+      "bytes": 685428,
+      "sha256": "4cc54b044764c27537270b4b60213031a2dd0210e5d072ddc66186b1f7ff0200",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/pilot/predictions_word_svm.parquet",
+      "bytes": 598609,
+      "sha256": "6e88d1eae37e2f4c97ef3045691df55081c06b7892789658c7fb49a12a391f68",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/pilot/representativeness.json",
+      "bytes": 7059,
+      "sha256": "d4d6c38e10698c456d6e5a5dce95f790bd351eb828432aee8619329c616e9385",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/pilot/sensitivity.json",
+      "bytes": 37765,
+      "sha256": "1d0523318d339fa6f5948d2ddf18009c14c5530a0fc7d96ff1d27333ac710a2f",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/pilot/sentiment.json",
+      "bytes": 253782,
+      "sha256": "17094294a32e9b8b7625a28f995e3ec99dd0c3916a2385c8d63c13059d184a25",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/pilot/statistical_intervals.json",
+      "bytes": 6375,
+      "sha256": "22b0a0977b8008393d6b1a7d6fc7635f68255715262813446e5417a7ea155ed1",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/pilot/topics.json",
+      "bytes": 18182,
+      "sha256": "04972668bbf09d1a4730a946e5823317268fe06cafe00eac54ef0ae394084bef",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/pilot/topic_assignments_contextual_ctfidf.parquet",
+      "bytes": 135293,
+      "sha256": "d5f245478531a3a49007df4e8589b4ce99d636627e82f22a6d28ed830fd032bf",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/pilot/topic_assignments_lda.parquet",
+      "bytes": 360208,
+      "sha256": "5e3993766fa3013718de36e2b55f9a86c69b3aa018bad1ee1a8235e61e5864fc",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/pilot/topic_assignments_nmf.parquet",
+      "bytes": 292720,
+      "sha256": "7c63e9e6dbe0e8d5f7934a0aa7a3305aada554ea8a8e0c6532ba18b9498544d6",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/pilot/uncertainty.json",
+      "bytes": 28821,
+      "sha256": "45b192a940c12c42c541b85a96f7d1ccff3b2cec16d6a0826cc752e3c989784c",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/results/pilot/verification.json",
+      "bytes": 8543,
+      "sha256": "d0cb5b79e0c00cdcab1b116e22e232647e7913d74106e7b97a65e07f9ee56edc",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/figures/main/business_backtest.pdf",
+      "bytes": 14154,
+      "sha256": "1746838992cf52dda937460bd0e25b39e26a3d4e9cda203859361e102d0d4d4e",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/figures/main/business_backtest.png",
+      "bytes": 50243,
+      "sha256": "1dc5cb5efb5e6f469cbc2e15586d4b113bf5d120e58d0e3a1c2e2a6fa0a1972a",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/figures/main/business_backtest.svg",
+      "bytes": 35202,
+      "sha256": "4d3b5e1d3cc72d76c39a2d7383a78ee55e062920807474ab66712733b20fb77f",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/figures/main/calibration_selective.pdf",
+      "bytes": 33437,
+      "sha256": "41281111a14e2272e5cb5d124b314b6464007c46ab81e8bfaa6d5b70fa64448c",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/figures/main/calibration_selective.png",
+      "bytes": 162662,
+      "sha256": "eaf67857681c67041e86ebc3a27e9a6d7d201dcb9308000f3f075bf7c30433d6",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/figures/main/calibration_selective.svg",
+      "bytes": 94030,
+      "sha256": "5a5aa7d2ca7bf8f0bd3a847243ae9571f92452db5659f9797cd86b7dbb96a93f",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/figures/main/drift_timeline.pdf",
+      "bytes": 19023,
+      "sha256": "44c56079a1d85c8df646f6b17fb9d5a316ea88bae21c433c4d3f36905c65eca4",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/figures/main/drift_timeline.png",
+      "bytes": 253432,
+      "sha256": "dce58b98b72d82cc83614c992b5513de5503dfe23625c05fedb3432b59dbb70a",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/figures/main/drift_timeline.svg",
+      "bytes": 62894,
+      "sha256": "750fa01edd23e9b202b3629d8c876e0c67b4091bea7e913a62b8ad4de7acc3e2",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/figures/main/longitudinal.pdf",
+      "bytes": 20234,
+      "sha256": "aab1ebf2b30274e1ecc280f95fec15285b796b75ba9b345a095150ddebe0e291",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/figures/main/longitudinal.png",
+      "bytes": 261108,
+      "sha256": "0de36ce0d33a94501358c3135c07529d3468895d5a7191b54fd3ac528435bc7a",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/figures/main/longitudinal.svg",
+      "bytes": 63447,
+      "sha256": "3972a9f4ace2dd05114f9642acfab1c3691932bb1a07e1ecd7dc1174e44da815",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/figures/main/sentiment_comparison.pdf",
+      "bytes": 18754,
+      "sha256": "698e56139abf22727a1c85011b661b78a6a2a112a4c31b3c680d97aa50d899eb",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/figures/main/sentiment_comparison.png",
+      "bytes": 108016,
+      "sha256": "44344458f0c6c3cb5168928bb155a7da92c867b2f346cdd1c424300982eac3b2",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/figures/main/sentiment_comparison.svg",
+      "bytes": 70837,
+      "sha256": "33109333f6b931df03273bd28e5f2fa5817acb53c8d452dd47c6cd4f0c06f3e0",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/figures/main/topic_evolution.pdf",
+      "bytes": 24936,
+      "sha256": "2f397e0eb1b7d69ebffe1df3a7f8634f8ecd395c9ac55f0d00d28f9453969615",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/figures/main/topic_evolution.png",
+      "bytes": 249090,
+      "sha256": "3643de98f66713347c5c0d6afdae7bbd5f0731751a64633ff1193248cdf867bb",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/figures/main/topic_evolution.svg",
+      "bytes": 99881,
+      "sha256": "950a7bb37350eb0d0a3dad29ce4ea9256503fe8b5db54c9c121c7f7e10a1b060",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/figures/main/update_policies.pdf",
+      "bytes": 17041,
+      "sha256": "bc0f5a145cf727d9fbfdca3e5d4a449220feaad31419b8ed2e5c5d04c2f5d849",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/figures/main/update_policies.png",
+      "bytes": 116373,
+      "sha256": "a63accf8e181fcf0e6b5827248c7cd24e8158950ccdf19ab08c0da9a351d4410",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/figures/main/update_policies.svg",
+      "bytes": 46160,
+      "sha256": "6e365fe268766c212dc34e4526cced685ccb10d2dd7ea1f03c36df6b60d85d93",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/figures/pilot/longitudinal.pdf",
+      "bytes": 19295,
+      "sha256": "5f23c462a0a40c5093d3bafab483abb745a548b35c9d76e7ec947de50646dd9d",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/figures/pilot/longitudinal.png",
+      "bytes": 241624,
+      "sha256": "277a18278f4e655ce48b737d99088c57eb203477310d7a7c09a23394b56aae59",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/figures/pilot/longitudinal.svg",
+      "bytes": 57901,
+      "sha256": "641be4819ffa37df223840be067f3a2d9fce3abe92f027988ca144594590cc5b",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/figures/qa/executed_tests.pdf",
+      "bytes": 14001,
+      "sha256": "847ca7ffb8405e256853faa7e6e682b15dace64d8bce6026d8b740a98150b1d9",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/figures/qa/executed_tests.png",
+      "bytes": 28471,
+      "sha256": "52536d69b9651d9249eb7d76543a4815167ddab3d19563b54a0761828634882a",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/figures/qa/executed_tests.svg",
+      "bytes": 27282,
+      "sha256": "8f25dd3e11ba279e786b2150c17a13f1844be8a4fcc1ee592eba63b729aedd37",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/reports/MANUSCRIPT_DRAFT.html",
+      "bytes": 1281195,
+      "sha256": "947dfd65ac8bc2cfb9e0d44ac755c1efe7fece4ce32c37761f91009455c27064",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/reports/MANUSCRIPT_DRAFT.md",
+      "bytes": 19309,
+      "sha256": "a01c85587fa5566c973da1522b3505ab15d7bf77769536502ddcf46c780e6dc4",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "research/reports/MANUSCRIPT_DRAFT.pdf",
+      "bytes": 897642,
+      "sha256": "4c07813efbdef4b8b63af416998abffad7962d5ca0517baefd9131dca80bc60e",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "models/main/char_logistic.joblib",
+      "bytes": 731658,
+      "sha256": "4f794afc136e3c62d64a40d6bd336a44c2a43dd54467b565481c0b0433d5c7ac",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "models/main/char_vectorizer.joblib",
+      "bytes": 909515,
+      "sha256": "4bf509dd7ad2cd84c91d2ef8a300af8d95e36ee966ddb9a1e1a9daed486a1e7c",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "models/main/contextual_logistic.joblib",
+      "bytes": 376272,
+      "sha256": "c7ae8748b2d2171a24b071b56fda582ce0bb2d6e369b4d00cbaa68eae8afef86",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "models/main/contextual_mlp.joblib",
+      "bytes": 777497,
+      "sha256": "3c031a5c1b752531aa6032ec1d19a705d82e04ef6e5bde05664e41ecdeadeeb8",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "models/main/contextual_svm.joblib",
+      "bytes": 381321,
+      "sha256": "02f0807432e7ff9fe22d5bf3ad7cbb9c0b5419ef394082c9fd931d5ac4093e3d",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "models/main/fusion_logistic.joblib",
+      "bytes": 616268,
+      "sha256": "f86ae932081830339e5feb55d8635d8d279eccb5990b8a24fe0e28fba0ba43fb",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "models/main/topics_contextual_ctfidf.joblib",
+      "bytes": 675746,
+      "sha256": "9113d7787fd105f6c06bd1105e5345943e745ce0d42f334059fc71483c551ef3",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "models/main/topics_lda.joblib",
+      "bytes": 1377442,
+      "sha256": "faa3cfe937335ad0ee61519e522b37f9ce2365726328e34765983c769fe33c9e",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "models/main/topics_nmf.joblib",
+      "bytes": 987810,
+      "sha256": "e820789967b95beb607741281a2260b6c9a36d8d24f537cedc89fe8fa5b79eed",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "models/main/word_logistic.joblib",
+      "bytes": 611658,
+      "sha256": "fc1a6de4733513c25998123ca25d45128208cc2eb08fce869de34a022db8a8ad",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "models/main/word_nb.joblib",
+      "bytes": 1331590,
+      "sha256": "664b57a6d70cca531d5308d763222067168b7aa90fc7068b5ca3cc738d1a75b7",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "models/main/word_svm.joblib",
+      "bytes": 852099,
+      "sha256": "a0eed307b68d60b3ee24afa2ad5ee6daac6398942b2b161567b6ea050e168cb9",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "models/main/word_vectorizer.joblib",
+      "bytes": 696259,
+      "sha256": "eeb8dfb326ba1fd700217cd6c7a425eec1007db0d8e5b90abe6da11e978080d9",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "models/pilot/char_logistic.joblib",
+      "bytes": 313105,
+      "sha256": "42760c5c16fe1f0dc4ef8e64acfca1df74157e0f553173bbd3dab83160b5d0a7",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "models/pilot/char_vectorizer.joblib",
+      "bytes": 713875,
+      "sha256": "e5721898d39ffd8a84b870fd5f363cc2ba2bf7054228e816ea639f335063700d",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "models/pilot/contextual_logistic.joblib",
+      "bytes": 34951,
+      "sha256": "f33f34b3605dd83cbc36d148afe8451a36382a84a970a88a9874d628073be789",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "models/pilot/contextual_mlp.joblib",
+      "bytes": 436176,
+      "sha256": "13ce40269f9168d2a97da738385cd1d416db16aa5093a5e2c9163f255f0d9079",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "models/pilot/contextual_svm.joblib",
+      "bytes": 40000,
+      "sha256": "44241bcb405f6ad3752f7c101914e37e67ddc42cd4b113455ecb07aeae369e3f",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "models/pilot/fusion_logistic.joblib",
+      "bytes": 223939,
+      "sha256": "2fe11a6a21a2fa00c8bb8e64a798ca1863b89ea48a44d47fe308f349d96b2abc",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "models/pilot/topics_contextual_ctfidf.joblib",
+      "bytes": 265762,
+      "sha256": "194e04b40f0a7ac29b91fe826a5f7d6f1884408108b1399b31584bf50189bd30",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "models/pilot/topics_lda.joblib",
+      "bytes": 569698,
+      "sha256": "feef6ed56dccfe6c77093feb5895da0879a9de1d7f876eca65f440a7cbaa96eb",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "models/pilot/topics_nmf.joblib",
+      "bytes": 406242,
+      "sha256": "410fc07eebcea8b1aaf1d29eed4e9a0f675b71e029ebe5604d6a9aadb4265003",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "models/pilot/word_logistic.joblib",
+      "bytes": 219329,
+      "sha256": "1e2d7ced48656ba7c87bb1ac401941cd6d829ae518d530a9161161b3fc6de510",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "models/pilot/word_nb.joblib",
+      "bytes": 786205,
+      "sha256": "9c9313eaf915fe273efbc377404244cc2a7bb5ad5fe7667edce26ba0e41e6c52",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "models/pilot/word_svm.joblib",
+      "bytes": 408762,
+      "sha256": "84ea48acccbfbcadc964e7271f8ac5d706ed5f158bb1b93038d66987b260c181",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "models/pilot/word_vectorizer.joblib",
+      "bytes": 549319,
+      "sha256": "18c13c3d2d3419c53b312554ea4ed4458fbc1019c7f139fa4957d880a9646f52",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "data/processed/main.parquet",
+      "bytes": 16007402,
+      "sha256": "f37a62112cd4e142478cc7334608b6a7d76b64277c5b5b435e4a294fa321df9f",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "data/processed/main_annotation_template_LOCAL_ONLY.csv",
+      "bytes": 91594,
+      "sha256": "b0e98ec56918e8f8fb2f4c701c4fade9bd0ae0b6f514a79259ef0a5eab8a39bf",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "data/processed/main_embeddings.npy",
+      "bytes": 46067840,
+      "sha256": "eab69302bb607175bc61a1c830200b0fa58a643e7b8c4b6468bf53847c7f0e57",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "data/processed/pilot.parquet",
+      "bytes": 1670876,
+      "sha256": "d158fe276bd153c93c71c0775f695faec4561af46be13dcb7a64b092ffa0dea5",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "data/processed/pilot_annotation_template_LOCAL_ONLY.csv",
+      "bytes": 60555,
+      "sha256": "0ab0188a90600e0ebe8856fd6bb3952a40579133a62a67e5c003bf2ed417ffd5",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "data/processed/pilot_embeddings.npy",
+      "bytes": 4608128,
+      "sha256": "00f3855f8611a603fe8fce97f16a6e1c671d95c061ab142ef521cc19074eeb23",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "data/processed/source.sqlite",
+      "bytes": 304467968,
+      "sha256": "5c6b37155e91f921b592bb9fc21c552901d572cd3a2caecb5b9411731b2ff6e1",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "data/embeddings/vectors.sqlite",
+      "bytes": 64024576,
+      "sha256": "1c2e6635aaa22ad019f33f750f4f5bec23fcc52009b8944fc818f7a32d2f77c6",
+      "class": "restricted/local research artifact; not uploaded"
+    },
+    {
+      "path": "technical_handoff/local/FINAL_EVIDENCE_REPORT.md",
+      "bytes": 9243,
+      "sha256": "331bb981146007fa156f7eb8f50c2013fbb290f80f2ed6934ccbaa5217185c73",
+      "class": "local empirical handoff; not uploaded"
+    }
+  ],
+  "restricted_data": "payloads excluded; input hashes recorded separately",
+  "release_commit": "450c7a93c5f50651201f572dddc814d418bdb12e",
+  "published_code_files": 81,
+  "remote_content_verification": "all81 exact local raw-byte Git blob hashes match"
+}

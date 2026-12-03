@@ -1,0 +1,18 @@
+{
+  "repository": "https://github.com/bmcraghuram/yelplens-research",
+  "visibility": "private",
+  "branch": "main",
+  "commit": "fa80a80bb84a28fc5a10a1f4fa48d085604f2208",
+  "parent": [
+    "450c7a93c5f50651201f572dddc814d418bdb12e"
+  ],
+  "expected_parent": "450c7a93c5f50651201f572dddc814d418bdb12e",
+  "released_files": 104,
+  "local_candidate_files": 104,
+  "file_hash_discrepancies": [],
+  "prohibited_paths": [],
+  "force_push": false,
+  "method": "Authorized GitHub connector; local .git metadata is read-only/unborn, so local checkout HEAD parity is not claimed",
+  "research_evidence": "Kept local; release contains permitted code, methodology, reconstruction instructions and tests",
+  "status": "verified"
+}

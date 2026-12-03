@@ -1,0 +1,704 @@
+{
+  "fit_population": "train seen businesses only",
+  "common_reference_space": true,
+  "results": [
+    {
+      "method": "lda",
+      "seed": 21,
+      "top_words": [
+        [
+          "pizza",
+          "salad",
+          "sandwich",
+          "cheese",
+          "bread",
+          "sauce",
+          "good",
+          "chicken",
+          "ordered",
+          "meat"
+        ],
+        [
+          "good",
+          "place",
+          "bar",
+          "like",
+          "really",
+          "food",
+          "just",
+          "staff",
+          "time",
+          "night"
+        ],
+        [
+          "sushi",
+          "ramen",
+          "good",
+          "place",
+          "tucson",
+          "cream",
+          "spicy",
+          "ice",
+          "noodles",
+          "like"
+        ],
+        [
+          "food",
+          "great",
+          "good",
+          "place",
+          "service",
+          "delicious",
+          "best",
+          "friendly",
+          "tucson",
+          "love"
+        ],
+        [
+          "food",
+          "order",
+          "place",
+          "time",
+          "just",
+          "like",
+          "location",
+          "don",
+          "service",
+          "ve"
+        ],
+        [
+          "breakfast",
+          "coffee",
+          "eggs",
+          "brunch",
+          "benedict",
+          "pancake",
+          "toast",
+          "cafe",
+          "pancakes",
+          "bacon"
+        ],
+        [
+          "burger",
+          "fries",
+          "like",
+          "just",
+          "ordered",
+          "wings",
+          "good",
+          "burgers",
+          "hour",
+          "don"
+        ],
+        [
+          "food",
+          "service",
+          "came",
+          "ordered",
+          "time",
+          "server",
+          "table",
+          "got",
+          "order",
+          "minutes"
+        ]
+      ],
+      "umass_development_document_cooccurrence": -1.8259762743258345,
+      "topic_diversity_top10": 0.7,
+      "assignment_coverage": 1.0,
+      "outlier_rate": 0.0,
+      "interpretation": "Top-word labels require local human validation; contextual method is KMeans plus c-TF-IDF, not BERTopic/UMAP/HDBSCAN.",
+      "development_perplexity": 2019.3191644651486,
+      "seed_stability": [
+        {
+          "seed": 42,
+          "alignment_to_seed21": [
+            {
+              "reference": 0,
+              "current": 0,
+              "cosine": 0.7908804094503573,
+              "margin_over_next": 0.5014666430567283,
+              "matched": true
+            },
+            {
+              "reference": 1,
+              "current": 7,
+              "cosine": 0.6481296745773208,
+              "margin_over_next": 0.0,
+              "matched": true
+            },
+            {
+              "reference": 2,
+              "current": 5,
+              "cosine": 0.590318778802502,
+              "margin_over_next": 0.0,
+              "matched": true
+            },
+            {
+              "reference": 3,
+              "current": 2,
+              "cosine": 0.7327181074047667,
+              "margin_over_next": 0.0,
+              "matched": true
+            },
+            {
+              "reference": 4,
+              "current": 6,
+              "cosine": 0.833015425084086,
+              "margin_over_next": 0.17570115355641747,
+              "matched": true
+            },
+            {
+              "reference": 5,
+              "current": 4,
+              "cosine": 0.04408354062904549,
+              "margin_over_next": -0.11514596959801202,
+              "matched": false
+            },
+            {
+              "reference": 6,
+              "current": 1,
+              "cosine": 0.4571555554253831,
+              "margin_over_next": 0.0,
+              "matched": true
+            },
+            {
+              "reference": 7,
+              "current": 3,
+              "cosine": 0.8704028291835274,
+              "margin_over_next": 0.059480843249936854,
+              "matched": true
+            }
+          ]
+        },
+        {
+          "seed": 123,
+          "alignment_to_seed21": [
+            {
+              "reference": 0,
+              "current": 4,
+              "cosine": 0.5205691141800116,
+              "margin_over_next": 0.0,
+              "matched": true
+            },
+            {
+              "reference": 1,
+              "current": 1,
+              "cosine": 0.6695346084637734,
+              "margin_over_next": 0.007373940202545115,
+              "matched": true
+            },
+            {
+              "reference": 2,
+              "current": 0,
+              "cosine": 0.5571736684187317,
+              "margin_over_next": 0.04259701561581308,
+              "matched": true
+            },
+            {
+              "reference": 3,
+              "current": 3,
+              "cosine": 0.9503178009452373,
+              "margin_over_next": 0.16850915591749305,
+              "matched": true
+            },
+            {
+              "reference": 4,
+              "current": 2,
+              "cosine": 0.5322925910149956,
+              "margin_over_next": -0.04434691579885641,
+              "matched": true
+            },
+            {
+              "reference": 5,
+              "current": 5,
+              "cosine": 0.23728696543853392,
+              "margin_over_next": 0.028341965122566093,
+              "matched": false
+            },
+            {
+              "reference": 6,
+              "current": 7,
+              "cosine": 0.5877511523260388,
+              "margin_over_next": 0.10922161075032233,
+              "matched": true
+            },
+            {
+              "reference": 7,
+              "current": 6,
+              "cosine": 0.9074688494706546,
+              "margin_over_next": 0.4139226464018436,
+              "matched": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "method": "nmf",
+      "seed": 21,
+      "top_words": [
+        [
+          "order",
+          "time",
+          "food",
+          "minutes",
+          "came",
+          "table",
+          "just",
+          "took",
+          "wait",
+          "didn"
+        ],
+        [
+          "great",
+          "service",
+          "food",
+          "atmosphere",
+          "excellent",
+          "awesome",
+          "friendly",
+          "happy",
+          "drinks",
+          "recommend"
+        ],
+        [
+          "pizza",
+          "crust",
+          "salad",
+          "slice",
+          "pizzas",
+          "pepperoni",
+          "cheese",
+          "best",
+          "wings",
+          "beer"
+        ],
+        [
+          "place",
+          "love",
+          "breakfast",
+          "amazing",
+          "friendly",
+          "staff",
+          "tucson",
+          "best",
+          "delicious",
+          "coffee"
+        ],
+        [
+          "sushi",
+          "ramen",
+          "roll",
+          "rolls",
+          "tucson",
+          "spicy",
+          "ve",
+          "noodles",
+          "best",
+          "miso"
+        ],
+        [
+          "good",
+          "food",
+          "really",
+          "service",
+          "pretty",
+          "nice",
+          "place",
+          "prices",
+          "price",
+          "little"
+        ],
+        [
+          "tacos",
+          "mexican",
+          "salsa",
+          "best",
+          "chips",
+          "taco",
+          "carne",
+          "food",
+          "asada",
+          "tucson"
+        ],
+        [
+          "chicken",
+          "burger",
+          "fries",
+          "cheese",
+          "ordered",
+          "salad",
+          "sauce",
+          "sandwich",
+          "got",
+          "like"
+        ]
+      ],
+      "umass_development_document_cooccurrence": -1.937420612511178,
+      "topic_diversity_top10": 0.8375,
+      "assignment_coverage": 0.9999666577754067,
+      "outlier_rate": 0.0,
+      "interpretation": "Top-word labels require local human validation; contextual method is KMeans plus c-TF-IDF, not BERTopic/UMAP/HDBSCAN.",
+      "seed_stability": [
+        {
+          "seed": 42,
+          "alignment_to_seed21": [
+            {
+              "reference": 0,
+              "current": 0,
+              "cosine": 0.9999356605088284,
+              "margin_over_next": 0.7170464034176982,
+              "matched": true
+            },
+            {
+              "reference": 1,
+              "current": 1,
+              "cosine": 0.9995958816915026,
+              "margin_over_next": 0.8125656296323115,
+              "matched": true
+            },
+            {
+              "reference": 2,
+              "current": 2,
+              "cosine": 0.9997775827170339,
+              "margin_over_next": 0.8824898958047147,
+              "matched": true
+            },
+            {
+              "reference": 3,
+              "current": 7,
+              "cosine": 0.9524064941994844,
+              "margin_over_next": 0.571244095944622,
+              "matched": true
+            },
+            {
+              "reference": 4,
+              "current": 4,
+              "cosine": 0.997481641538485,
+              "margin_over_next": 0.8029361843879634,
+              "matched": true
+            },
+            {
+              "reference": 5,
+              "current": 5,
+              "cosine": 0.9989719019082911,
+              "margin_over_next": 0.8113398710059287,
+              "matched": true
+            },
+            {
+              "reference": 6,
+              "current": 6,
+              "cosine": 0.831071404030902,
+              "margin_over_next": 0.6117029683247496,
+              "matched": true
+            },
+            {
+              "reference": 7,
+              "current": 3,
+              "cosine": 0.997452606898416,
+              "margin_over_next": 0.7223532765891612,
+              "matched": true
+            }
+          ]
+        },
+        {
+          "seed": 123,
+          "alignment_to_seed21": [
+            {
+              "reference": 0,
+              "current": 0,
+              "cosine": 0.9876200814456544,
+              "margin_over_next": 0.6800492278162491,
+              "matched": true
+            },
+            {
+              "reference": 1,
+              "current": 1,
+              "cosine": 0.9238383884893657,
+              "margin_over_next": 0.487339761420175,
+              "matched": true
+            },
+            {
+              "reference": 2,
+              "current": 2,
+              "cosine": 0.9987957858984488,
+              "margin_over_next": 0.886709205998921,
+              "matched": true
+            },
+            {
+              "reference": 3,
+              "current": 3,
+              "cosine": 0.9600505525335532,
+              "margin_over_next": 0.7141525024617363,
+              "matched": true
+            },
+            {
+              "reference": 4,
+              "current": 4,
+              "cosine": 0.9979850135771632,
+              "margin_over_next": 0.8058197013144184,
+              "matched": true
+            },
+            {
+              "reference": 5,
+              "current": 5,
+              "cosine": 0.9520691371537625,
+              "margin_over_next": 0.6066337343801202,
+              "matched": true
+            },
+            {
+              "reference": 6,
+              "current": 6,
+              "cosine": 0.29006499652632284,
+              "margin_over_next": 0.0,
+              "matched": false
+            },
+            {
+              "reference": 7,
+              "current": 7,
+              "cosine": 0.9665117331965034,
+              "margin_over_next": 0.6759577602263085,
+              "matched": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "method": "contextual_ctfidf",
+      "seed": 21,
+      "top_words": [
+        [
+          "sushi",
+          "ramen",
+          "good",
+          "food",
+          "place",
+          "great",
+          "noodles",
+          "like",
+          "delicious",
+          "spicy"
+        ],
+        [
+          "place",
+          "great",
+          "good",
+          "coffee",
+          "drinks",
+          "bar",
+          "love",
+          "like",
+          "nice",
+          "really"
+        ],
+        [
+          "food",
+          "great",
+          "good",
+          "place",
+          "service",
+          "friendly",
+          "amazing",
+          "staff",
+          "delicious",
+          "nice"
+        ],
+        [
+          "tucson",
+          "place",
+          "food",
+          "best",
+          "great",
+          "good",
+          "service",
+          "time",
+          "favorite",
+          "ve"
+        ],
+        [
+          "tacos",
+          "mexican",
+          "food",
+          "salsa",
+          "good",
+          "taco",
+          "place",
+          "great",
+          "chips",
+          "like"
+        ],
+        [
+          "pizza",
+          "crust",
+          "good",
+          "great",
+          "pizzas",
+          "place",
+          "like",
+          "time",
+          "salad",
+          "cheese"
+        ],
+        [
+          "good",
+          "food",
+          "burger",
+          "ordered",
+          "like",
+          "fries",
+          "just",
+          "cheese",
+          "chicken",
+          "sandwich"
+        ],
+        [
+          "food",
+          "order",
+          "service",
+          "minutes",
+          "time",
+          "just",
+          "said",
+          "came",
+          "asked",
+          "table"
+        ]
+      ],
+      "umass_development_document_cooccurrence": -1.6880100459933671,
+      "topic_diversity_top10": 0.5875,
+      "assignment_coverage": 1.0,
+      "outlier_rate": 0.0,
+      "interpretation": "Top-word labels require local human validation; contextual method is KMeans plus c-TF-IDF, not BERTopic/UMAP/HDBSCAN.",
+      "seed_stability": [
+        {
+          "seed": 42,
+          "alignment_to_seed21": [
+            {
+              "reference": 0,
+              "current": 3,
+              "cosine": 0.9864417384811475,
+              "margin_over_next": 0.20929988163382673,
+              "matched": true
+            },
+            {
+              "reference": 1,
+              "current": 1,
+              "cosine": 0.7969631536074452,
+              "margin_over_next": 0.0,
+              "matched": true
+            },
+            {
+              "reference": 2,
+              "current": 7,
+              "cosine": 0.9677020350522552,
+              "margin_over_next": 0.0764375086166682,
+              "matched": true
+            },
+            {
+              "reference": 3,
+              "current": 6,
+              "cosine": 0.9985121191989348,
+              "margin_over_next": 0.2236299908438787,
+              "matched": true
+            },
+            {
+              "reference": 4,
+              "current": 5,
+              "cosine": 0.9988832426764128,
+              "margin_over_next": 0.2649294439594765,
+              "matched": true
+            },
+            {
+              "reference": 5,
+              "current": 2,
+              "cosine": 0.9956838381926428,
+              "margin_over_next": 0.46165271944685804,
+              "matched": true
+            },
+            {
+              "reference": 6,
+              "current": 4,
+              "cosine": 0.9743697217208978,
+              "margin_over_next": 0.15523561140681963,
+              "matched": true
+            },
+            {
+              "reference": 7,
+              "current": 0,
+              "cosine": 0.9968392611297817,
+              "margin_over_next": 0.2565182361442141,
+              "matched": true
+            }
+          ]
+        },
+        {
+          "seed": 123,
+          "alignment_to_seed21": [
+            {
+              "reference": 0,
+              "current": 2,
+              "cosine": 0.9916566030111792,
+              "margin_over_next": 0.21454197174716683,
+              "matched": true
+            },
+            {
+              "reference": 1,
+              "current": 3,
+              "cosine": 0.9378648881583452,
+              "margin_over_next": 0.13849277375334068,
+              "matched": true
+            },
+            {
+              "reference": 2,
+              "current": 6,
+              "cosine": 0.9609582952844032,
+              "margin_over_next": 0.038760526424022834,
+              "matched": true
+            },
+            {
+              "reference": 3,
+              "current": 1,
+              "cosine": 0.9986527121651672,
+              "margin_over_next": 0.2111776758273931,
+              "matched": true
+            },
+            {
+              "reference": 4,
+              "current": 5,
+              "cosine": 0.9993001799841432,
+              "margin_over_next": 0.2902531930595591,
+              "matched": true
+            },
+            {
+              "reference": 5,
+              "current": 0,
+              "cosine": 0.5498704847704154,
+              "margin_over_next": -0.03992798402049169,
+              "matched": true
+            },
+            {
+              "reference": 6,
+              "current": 7,
+              "cosine": 0.9878173437376883,
+              "margin_over_next": 0.18309798556667856,
+              "matched": true
+            },
+            {
+              "reference": 7,
+              "current": 4,
+              "cosine": 0.9955569685862846,
+              "margin_over_next": 0.12932454413251637,
+              "matched": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "not_executed": [
+    "period-specific discovery with unmatched topic uncertainty",
+    "topic bootstrap stability"
+  ]
+}

@@ -1,0 +1,368 @@
+{
+  "status": "passed",
+  "cohort_fingerprint": "dc580c16490848aaabfb8d02fc4354700666a05e60eedf39b22d34fd80fde383",
+  "independent_metric_implementation": "plain Python counting and logarithms",
+  "checks": [
+    {
+      "model": "majority",
+      "split": "development",
+      "group": "temporal",
+      "n": 3928,
+      "absolute_metric_discrepancies": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 2.220446049250313e-16,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "majority",
+      "split": "test",
+      "group": "temporal",
+      "n": 3003,
+      "absolute_metric_discrepancies": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "majority",
+      "split": "test",
+      "group": "unseen",
+      "n": 814,
+      "absolute_metric_discrepancies": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "vader",
+      "split": "development",
+      "group": "temporal",
+      "n": 3928,
+      "absolute_metric_discrepancies": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0
+      }
+    },
+    {
+      "model": "vader",
+      "split": "test",
+      "group": "temporal",
+      "n": 3003,
+      "absolute_metric_discrepancies": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0
+      }
+    },
+    {
+      "model": "vader",
+      "split": "test",
+      "group": "unseen",
+      "n": 814,
+      "absolute_metric_discrepancies": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0
+      }
+    },
+    {
+      "model": "word_logistic",
+      "split": "development",
+      "group": "temporal",
+      "n": 3928,
+      "absolute_metric_discrepancies": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 2.7755575615628914e-17
+      }
+    },
+    {
+      "model": "word_logistic",
+      "split": "test",
+      "group": "temporal",
+      "n": 3003,
+      "absolute_metric_discrepancies": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "word_logistic",
+      "split": "test",
+      "group": "unseen",
+      "n": 814,
+      "absolute_metric_discrepancies": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 2.7755575615628914e-17
+      }
+    },
+    {
+      "model": "word_svm",
+      "split": "development",
+      "group": "temporal",
+      "n": 3928,
+      "absolute_metric_discrepancies": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "word_svm",
+      "split": "test",
+      "group": "temporal",
+      "n": 3003,
+      "absolute_metric_discrepancies": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 2.7755575615628914e-17
+      }
+    },
+    {
+      "model": "word_svm",
+      "split": "test",
+      "group": "unseen",
+      "n": 814,
+      "absolute_metric_discrepancies": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "word_nb",
+      "split": "development",
+      "group": "temporal",
+      "n": 3928,
+      "absolute_metric_discrepancies": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 2.7755575615628914e-17
+      }
+    },
+    {
+      "model": "word_nb",
+      "split": "test",
+      "group": "temporal",
+      "n": 3003,
+      "absolute_metric_discrepancies": {
+        "macro_f1": 1.1102230246251565e-16,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 5.551115123125783e-17
+      }
+    },
+    {
+      "model": "word_nb",
+      "split": "test",
+      "group": "unseen",
+      "n": 814,
+      "absolute_metric_discrepancies": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "char_logistic",
+      "split": "development",
+      "group": "temporal",
+      "n": 3928,
+      "absolute_metric_discrepancies": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "char_logistic",
+      "split": "test",
+      "group": "temporal",
+      "n": 3003,
+      "absolute_metric_discrepancies": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 5.551115123125783e-17,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "char_logistic",
+      "split": "test",
+      "group": "unseen",
+      "n": 814,
+      "absolute_metric_discrepancies": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "contextual_logistic",
+      "split": "development",
+      "group": "temporal",
+      "n": 3928,
+      "absolute_metric_discrepancies": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "contextual_logistic",
+      "split": "test",
+      "group": "temporal",
+      "n": 3003,
+      "absolute_metric_discrepancies": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 5.551115123125783e-17,
+        "brier": 5.551115123125783e-17
+      }
+    },
+    {
+      "model": "contextual_logistic",
+      "split": "test",
+      "group": "unseen",
+      "n": 814,
+      "absolute_metric_discrepancies": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "contextual_svm",
+      "split": "development",
+      "group": "temporal",
+      "n": 3928,
+      "absolute_metric_discrepancies": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 5.551115123125783e-17,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "contextual_svm",
+      "split": "test",
+      "group": "temporal",
+      "n": 3003,
+      "absolute_metric_discrepancies": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 2.7755575615628914e-17
+      }
+    },
+    {
+      "model": "contextual_svm",
+      "split": "test",
+      "group": "unseen",
+      "n": 814,
+      "absolute_metric_discrepancies": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 2.7755575615628914e-17
+      }
+    },
+    {
+      "model": "contextual_mlp",
+      "split": "development",
+      "group": "temporal",
+      "n": 3928,
+      "absolute_metric_discrepancies": {
+        "macro_f1": 1.1102230246251565e-16,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "contextual_mlp",
+      "split": "test",
+      "group": "temporal",
+      "n": 3003,
+      "absolute_metric_discrepancies": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "contextual_mlp",
+      "split": "test",
+      "group": "unseen",
+      "n": 814,
+      "absolute_metric_discrepancies": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 2.7755575615628914e-17
+      }
+    },
+    {
+      "model": "fusion_logistic",
+      "split": "development",
+      "group": "temporal",
+      "n": 3928,
+      "absolute_metric_discrepancies": {
+        "macro_f1": 1.1102230246251565e-16,
+        "accuracy": 0.0,
+        "nll": 5.551115123125783e-17,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "fusion_logistic",
+      "split": "test",
+      "group": "temporal",
+      "n": 3003,
+      "absolute_metric_discrepancies": {
+        "macro_f1": 1.1102230246251565e-16,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "fusion_logistic",
+      "split": "test",
+      "group": "unseen",
+      "n": 814,
+      "absolute_metric_discrepancies": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    }
+  ],
+  "not_yet_independently_verified": [
+    "bootstrap interval calculations",
+    "topic assignments",
+    "drift intervals",
+    "business outcome metrics",
+    "dashboard numerical parity"
+  ]
+}

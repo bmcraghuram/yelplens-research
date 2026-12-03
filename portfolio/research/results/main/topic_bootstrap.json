@@ -1,0 +1,648 @@
+{
+  "method": "NMF training-reference stability with restaurant cluster resampling and hash-capped3000 reviews/replicate",
+  "replicates": 10,
+  "budget_reason": "Repeated topic refitting is more expensive than metric resampling;10x3000 fixed prospectively for CPU-bounded exploratory stability. These are not1000-replicate inferential intervals.",
+  "results": [
+    {
+      "replicate": 0,
+      "reviews_used": 3000,
+      "restaurant_draws": 373,
+      "alignment": [
+        {
+          "reference": 0,
+          "current": 0,
+          "cosine": 0.9366791497053489,
+          "margin_over_next": 0.6843614449578312,
+          "matched": true
+        },
+        {
+          "reference": 1,
+          "current": 1,
+          "cosine": 0.9378171952187857,
+          "margin_over_next": 0.7180510342777533,
+          "matched": true
+        },
+        {
+          "reference": 2,
+          "current": 2,
+          "cosine": 0.9519732110844564,
+          "margin_over_next": 0.8465187309437558,
+          "matched": true
+        },
+        {
+          "reference": 3,
+          "current": 4,
+          "cosine": 0.8898799229504641,
+          "margin_over_next": 0.6511607726601545,
+          "matched": true
+        },
+        {
+          "reference": 4,
+          "current": 3,
+          "cosine": 0.8603978920616321,
+          "margin_over_next": 0.6404839573687322,
+          "matched": true
+        },
+        {
+          "reference": 5,
+          "current": 7,
+          "cosine": 0.4003248455026677,
+          "margin_over_next": 0.0074250108706338525,
+          "matched": true
+        },
+        {
+          "reference": 6,
+          "current": 6,
+          "cosine": 0.07458964590536898,
+          "margin_over_next": -0.22110172529833672,
+          "matched": false
+        },
+        {
+          "reference": 7,
+          "current": 5,
+          "cosine": 0.8089755454021269,
+          "margin_over_next": 0.5003346497609312,
+          "matched": true
+        }
+      ],
+      "mean_matched_cosine": 0.7325796759788563
+    },
+    {
+      "replicate": 1,
+      "reviews_used": 3000,
+      "restaurant_draws": 373,
+      "alignment": [
+        {
+          "reference": 0,
+          "current": 0,
+          "cosine": 0.9516985517429095,
+          "margin_over_next": 0.6624253451793496,
+          "matched": true
+        },
+        {
+          "reference": 1,
+          "current": 1,
+          "cosine": 0.8335336525282535,
+          "margin_over_next": 0.6768345979701768,
+          "matched": true
+        },
+        {
+          "reference": 2,
+          "current": 4,
+          "cosine": 0.9514379703509713,
+          "margin_over_next": 0.8474006984233209,
+          "matched": true
+        },
+        {
+          "reference": 3,
+          "current": 6,
+          "cosine": 0.729813192156556,
+          "margin_over_next": 0.23066398281288464,
+          "matched": true
+        },
+        {
+          "reference": 4,
+          "current": 5,
+          "cosine": 0.13687042595997434,
+          "margin_over_next": -0.019103610239768226,
+          "matched": false
+        },
+        {
+          "reference": 5,
+          "current": 3,
+          "cosine": 0.5146177934616751,
+          "margin_over_next": 0.13254766514358302,
+          "matched": true
+        },
+        {
+          "reference": 6,
+          "current": 2,
+          "cosine": 0.09226328913145806,
+          "margin_over_next": -0.22689007579098805,
+          "matched": false
+        },
+        {
+          "reference": 7,
+          "current": 7,
+          "cosine": 0.5850884521380859,
+          "margin_over_next": 0.0,
+          "matched": true
+        }
+      ],
+      "mean_matched_cosine": 0.5994154159337355
+    },
+    {
+      "replicate": 2,
+      "reviews_used": 3000,
+      "restaurant_draws": 373,
+      "alignment": [
+        {
+          "reference": 0,
+          "current": 0,
+          "cosine": 0.8945740054162751,
+          "margin_over_next": 0.6468104980930094,
+          "matched": true
+        },
+        {
+          "reference": 1,
+          "current": 2,
+          "cosine": 0.8170675452183682,
+          "margin_over_next": 0.6296845529015984,
+          "matched": true
+        },
+        {
+          "reference": 2,
+          "current": 7,
+          "cosine": 0.9278004920248571,
+          "margin_over_next": 0.8264011990143737,
+          "matched": true
+        },
+        {
+          "reference": 3,
+          "current": 6,
+          "cosine": 0.5692305649977684,
+          "margin_over_next": 0.0,
+          "matched": true
+        },
+        {
+          "reference": 4,
+          "current": 3,
+          "cosine": 0.811941810125708,
+          "margin_over_next": 0.2745610813250908,
+          "matched": true
+        },
+        {
+          "reference": 5,
+          "current": 1,
+          "cosine": 0.1284095927458882,
+          "margin_over_next": -0.23120564219085177,
+          "matched": false
+        },
+        {
+          "reference": 6,
+          "current": 4,
+          "cosine": 0.11624605381760746,
+          "margin_over_next": -0.11122322102391059,
+          "matched": false
+        },
+        {
+          "reference": 7,
+          "current": 5,
+          "cosine": 0.6534578616512207,
+          "margin_over_next": 0.18586193968803866,
+          "matched": true
+        }
+      ],
+      "mean_matched_cosine": 0.6148409907497117
+    },
+    {
+      "replicate": 3,
+      "reviews_used": 3000,
+      "restaurant_draws": 373,
+      "alignment": [
+        {
+          "reference": 0,
+          "current": 5,
+          "cosine": 0.9412111786625154,
+          "margin_over_next": 0.6437978889809166,
+          "matched": true
+        },
+        {
+          "reference": 1,
+          "current": 1,
+          "cosine": 0.8598189533978691,
+          "margin_over_next": 0.4837004410527173,
+          "matched": true
+        },
+        {
+          "reference": 2,
+          "current": 2,
+          "cosine": 0.9480334606538923,
+          "margin_over_next": 0.8296782434878319,
+          "matched": true
+        },
+        {
+          "reference": 3,
+          "current": 3,
+          "cosine": 0.22250020600674736,
+          "margin_over_next": -0.20106335032979467,
+          "matched": false
+        },
+        {
+          "reference": 4,
+          "current": 6,
+          "cosine": 0.6670879682394556,
+          "margin_over_next": 0.5095824742450014,
+          "matched": true
+        },
+        {
+          "reference": 5,
+          "current": 7,
+          "cosine": 0.7263308684140998,
+          "margin_over_next": 0.38278591121220334,
+          "matched": true
+        },
+        {
+          "reference": 6,
+          "current": 4,
+          "cosine": 0.8396824069462933,
+          "margin_over_next": 0.5468016753259004,
+          "matched": true
+        },
+        {
+          "reference": 7,
+          "current": 0,
+          "cosine": 0.8561319930800478,
+          "margin_over_next": 0.5539259441874891,
+          "matched": true
+        }
+      ],
+      "mean_matched_cosine": 0.757599629425115
+    },
+    {
+      "replicate": 4,
+      "reviews_used": 3000,
+      "restaurant_draws": 373,
+      "alignment": [
+        {
+          "reference": 0,
+          "current": 0,
+          "cosine": 0.9574428516385147,
+          "margin_over_next": 0.6939030845579716,
+          "matched": true
+        },
+        {
+          "reference": 1,
+          "current": 1,
+          "cosine": 0.9423473795673054,
+          "margin_over_next": 0.7311106267740769,
+          "matched": true
+        },
+        {
+          "reference": 2,
+          "current": 2,
+          "cosine": 0.9527712320236784,
+          "margin_over_next": 0.8539021364118249,
+          "matched": true
+        },
+        {
+          "reference": 3,
+          "current": 3,
+          "cosine": 0.8408359241752379,
+          "margin_over_next": 0.5436872140282578,
+          "matched": true
+        },
+        {
+          "reference": 4,
+          "current": 6,
+          "cosine": 0.8378227620236379,
+          "margin_over_next": 0.6581743108709343,
+          "matched": true
+        },
+        {
+          "reference": 5,
+          "current": 5,
+          "cosine": 0.9209700400094467,
+          "margin_over_next": 0.7245932989847265,
+          "matched": true
+        },
+        {
+          "reference": 6,
+          "current": 7,
+          "cosine": 0.2736451402337795,
+          "margin_over_next": 0.0,
+          "matched": false
+        },
+        {
+          "reference": 7,
+          "current": 4,
+          "cosine": 0.8478403260779125,
+          "margin_over_next": 0.5225798566079984,
+          "matched": true
+        }
+      ],
+      "mean_matched_cosine": 0.8217094569686891
+    },
+    {
+      "replicate": 5,
+      "reviews_used": 3000,
+      "restaurant_draws": 373,
+      "alignment": [
+        {
+          "reference": 0,
+          "current": 0,
+          "cosine": 0.8961867775493196,
+          "margin_over_next": 0.6626514039916712,
+          "matched": true
+        },
+        {
+          "reference": 1,
+          "current": 1,
+          "cosine": 0.9442826653704016,
+          "margin_over_next": 0.746871296322553,
+          "matched": true
+        },
+        {
+          "reference": 2,
+          "current": 2,
+          "cosine": 0.9565722688510098,
+          "margin_over_next": 0.8466017852822327,
+          "matched": true
+        },
+        {
+          "reference": 3,
+          "current": 6,
+          "cosine": 0.8517815373453699,
+          "margin_over_next": 0.506089772795848,
+          "matched": true
+        },
+        {
+          "reference": 4,
+          "current": 4,
+          "cosine": 0.7307334708294403,
+          "margin_over_next": 0.5744376403019593,
+          "matched": true
+        },
+        {
+          "reference": 5,
+          "current": 7,
+          "cosine": 0.9107018151863036,
+          "margin_over_next": 0.7052475484917468,
+          "matched": true
+        },
+        {
+          "reference": 6,
+          "current": 5,
+          "cosine": 0.8267451329717932,
+          "margin_over_next": 0.5090371436763237,
+          "matched": true
+        },
+        {
+          "reference": 7,
+          "current": 3,
+          "cosine": 0.10935123433702597,
+          "margin_over_next": -0.22891213330391824,
+          "matched": false
+        }
+      ],
+      "mean_matched_cosine": 0.778294362805083
+    },
+    {
+      "replicate": 6,
+      "reviews_used": 3000,
+      "restaurant_draws": 373,
+      "alignment": [
+        {
+          "reference": 0,
+          "current": 1,
+          "cosine": 0.9575817072378211,
+          "margin_over_next": 0.7080883757649519,
+          "matched": true
+        },
+        {
+          "reference": 1,
+          "current": 5,
+          "cosine": 0.9396621415665407,
+          "margin_over_next": 0.7464770995460305,
+          "matched": true
+        },
+        {
+          "reference": 2,
+          "current": 6,
+          "cosine": 0.9703138989131403,
+          "margin_over_next": 0.875433775945394,
+          "matched": true
+        },
+        {
+          "reference": 3,
+          "current": 4,
+          "cosine": 0.6778017387220246,
+          "margin_over_next": 0.022744981203373205,
+          "matched": true
+        },
+        {
+          "reference": 4,
+          "current": 0,
+          "cosine": 0.6320797025874763,
+          "margin_over_next": 0.5091192368047386,
+          "matched": true
+        },
+        {
+          "reference": 5,
+          "current": 7,
+          "cosine": 0.9341808473374597,
+          "margin_over_next": 0.7188356763354228,
+          "matched": true
+        },
+        {
+          "reference": 6,
+          "current": 2,
+          "cosine": 0.8388365114255084,
+          "margin_over_next": 0.5609641570386614,
+          "matched": true
+        },
+        {
+          "reference": 7,
+          "current": 3,
+          "cosine": 0.7582115543633637,
+          "margin_over_next": 0.4335804397542669,
+          "matched": true
+        }
+      ],
+      "mean_matched_cosine": 0.8385835127691669
+    },
+    {
+      "replicate": 7,
+      "reviews_used": 3000,
+      "restaurant_draws": 373,
+      "alignment": [
+        {
+          "reference": 0,
+          "current": 0,
+          "cosine": 0.8171177496768502,
+          "margin_over_next": 0.5597934449172204,
+          "matched": true
+        },
+        {
+          "reference": 1,
+          "current": 1,
+          "cosine": 0.9430081009490141,
+          "margin_over_next": 0.7589645449949107,
+          "matched": true
+        },
+        {
+          "reference": 2,
+          "current": 3,
+          "cosine": 0.9513462384448917,
+          "margin_over_next": 0.8362586911785765,
+          "matched": true
+        },
+        {
+          "reference": 3,
+          "current": 2,
+          "cosine": 0.587970636666413,
+          "margin_over_next": 0.009172013046732319,
+          "matched": true
+        },
+        {
+          "reference": 4,
+          "current": 4,
+          "cosine": 0.856111201864554,
+          "margin_over_next": 0.662180246089696,
+          "matched": true
+        },
+        {
+          "reference": 5,
+          "current": 5,
+          "cosine": 0.35654086329981255,
+          "margin_over_next": 0.0,
+          "matched": true
+        },
+        {
+          "reference": 6,
+          "current": 6,
+          "cosine": 0.5429266165109914,
+          "margin_over_next": 0.3193896736315781,
+          "matched": true
+        },
+        {
+          "reference": 7,
+          "current": 7,
+          "cosine": 0.2716192439079897,
+          "margin_over_next": 0.0,
+          "matched": false
+        }
+      ],
+      "mean_matched_cosine": 0.6658300814150646
+    },
+    {
+      "replicate": 8,
+      "reviews_used": 3000,
+      "restaurant_draws": 373,
+      "alignment": [
+        {
+          "reference": 0,
+          "current": 1,
+          "cosine": 0.9531093269390768,
+          "margin_over_next": 0.7013858519901164,
+          "matched": true
+        },
+        {
+          "reference": 1,
+          "current": 0,
+          "cosine": 0.9154603422589181,
+          "margin_over_next": 0.7552051704577178,
+          "matched": true
+        },
+        {
+          "reference": 2,
+          "current": 2,
+          "cosine": 0.9656837905957593,
+          "margin_over_next": 0.8689729948578384,
+          "matched": true
+        },
+        {
+          "reference": 3,
+          "current": 6,
+          "cosine": 0.18993083461221488,
+          "margin_over_next": -0.2316249486438544,
+          "matched": false
+        },
+        {
+          "reference": 4,
+          "current": 5,
+          "cosine": 0.821115715165414,
+          "margin_over_next": 0.5990156357775493,
+          "matched": true
+        },
+        {
+          "reference": 5,
+          "current": 3,
+          "cosine": 0.8332707636523792,
+          "margin_over_next": 0.6224617383356851,
+          "matched": true
+        },
+        {
+          "reference": 6,
+          "current": 4,
+          "cosine": 0.7521560169429039,
+          "margin_over_next": 0.611593663737497,
+          "matched": true
+        },
+        {
+          "reference": 7,
+          "current": 7,
+          "cosine": 0.6138151754854363,
+          "margin_over_next": 0.2159661898494099,
+          "matched": true
+        }
+      ],
+      "mean_matched_cosine": 0.7555677457065128
+    },
+    {
+      "replicate": 9,
+      "reviews_used": 3000,
+      "restaurant_draws": 373,
+      "alignment": [
+        {
+          "reference": 0,
+          "current": 4,
+          "cosine": 0.9531643565233091,
+          "margin_over_next": 0.7119658927243178,
+          "matched": true
+        },
+        {
+          "reference": 1,
+          "current": 2,
+          "cosine": 0.9107829363860923,
+          "margin_over_next": 0.726493938376144,
+          "matched": true
+        },
+        {
+          "reference": 2,
+          "current": 1,
+          "cosine": 0.9097116737273107,
+          "margin_over_next": 0.8112637805415023,
+          "matched": true
+        },
+        {
+          "reference": 3,
+          "current": 6,
+          "cosine": 0.777119738097201,
+          "margin_over_next": 0.3987591356596442,
+          "matched": true
+        },
+        {
+          "reference": 4,
+          "current": 3,
+          "cosine": 0.7585490663067339,
+          "margin_over_next": 0.5801523036346667,
+          "matched": true
+        },
+        {
+          "reference": 5,
+          "current": 7,
+          "cosine": 0.6822445613717351,
+          "margin_over_next": 0.3350949321716251,
+          "matched": true
+        },
+        {
+          "reference": 6,
+          "current": 5,
+          "cosine": 0.8602862561329344,
+          "margin_over_next": 0.6687183315401739,
+          "matched": true
+        },
+        {
+          "reference": 7,
+          "current": 0,
+          "cosine": 0.623662224933662,
+          "margin_over_next": 0.016042252239063193,
+          "matched": true
+        }
+      ],
+      "mean_matched_cosine": 0.8094401016848723
+    }
+  ],
+  "interpretation": "Top-word stability does not establish semantic correctness. No human expert validation or emerging/disappearing-topic ground truth exists."
+}

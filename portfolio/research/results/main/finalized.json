@@ -1,0 +1,14 @@
+{
+  "status": "executed_and_numerically_verified",
+  "fingerprint": "dc580c16490848aaabfb8d02fc4354700666a05e60eedf39b22d34fd80fde383",
+  "figures": [
+    "sentiment_comparison",
+    "calibration_selective",
+    "drift_timeline",
+    "update_policies",
+    "business_backtest",
+    "topic_evolution"
+  ],
+  "human_annotations": 0,
+  "local_git_head_match": "blocked by sandbox metadata access"
+}

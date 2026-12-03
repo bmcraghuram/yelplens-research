@@ -1,0 +1,1606 @@
+{
+  "learning_curves": [
+    {
+      "model": "word_logistic",
+      "n_training": 1000,
+      "subset_fingerprint": "a76c4dfe2eed72400cf3fd7a6c4c0791689503da4e5f0146e8b347fe7e542043",
+      "test_n": 322,
+      "macro_f1": 0.46657516753892486
+    },
+    {
+      "model": "contextual_logistic",
+      "n_training": 1000,
+      "subset_fingerprint": "a76c4dfe2eed72400cf3fd7a6c4c0791689503da4e5f0146e8b347fe7e542043",
+      "test_n": 322,
+      "macro_f1": 0.5586875690885339
+    },
+    {
+      "model": "word_logistic",
+      "n_training": 1169,
+      "subset_fingerprint": "becc6ca9c4648de197128488fb3bc4d642bec43b3d5d883ad1f14b7887e1bb47",
+      "test_n": 322,
+      "macro_f1": 0.48916739531720593
+    },
+    {
+      "model": "contextual_logistic",
+      "n_training": 1169,
+      "subset_fingerprint": "becc6ca9c4648de197128488fb3bc4d642bec43b3d5d883ad1f14b7887e1bb47",
+      "test_n": 322,
+      "macro_f1": 0.5586720614171594
+    }
+  ],
+  "seed_variation": [
+    {
+      "model": "contextual_svm",
+      "seed": 21,
+      "macro_f1": 0.554320987654321
+    },
+    {
+      "model": "contextual_mlp",
+      "seed": 21,
+      "macro_f1": 0.5702260084801805
+    },
+    {
+      "model": "contextual_svm",
+      "seed": 42,
+      "macro_f1": 0.554320987654321
+    },
+    {
+      "model": "contextual_mlp",
+      "seed": 42,
+      "macro_f1": 0.5811384908676231
+    },
+    {
+      "model": "contextual_svm",
+      "seed": 123,
+      "macro_f1": 0.554320987654321
+    },
+    {
+      "model": "contextual_mlp",
+      "seed": 123,
+      "macro_f1": 0.5645283751023312
+    }
+  ],
+  "subgroups": [
+    {
+      "subgroup": "reviewer_not_in_training",
+      "model": "word_logistic",
+      "n": 315,
+      "macro_f1": 0.5271146603233937,
+      "accuracy": 0.7968253968253968,
+      "balanced_accuracy": 0.5324074074074074,
+      "macro_precision": 0.5376676986584107,
+      "macro_recall": 0.5324074074074074,
+      "per_class_f1": [
+        0.7088607594936709,
+        0.0,
+        0.87248322147651
+      ],
+      "confusion_matrix": [
+        [
+          56,
+          0,
+          34
+        ],
+        [
+          7,
+          0,
+          18
+        ],
+        [
+          5,
+          0,
+          195
+        ]
+      ],
+      "nll": 0.47679526863471855,
+      "brier": 0.26794923763435763,
+      "ece": 0.05163016409700491,
+      "reliability_bins": [
+        {
+          "bin": 4,
+          "n": 19,
+          "accuracy": 0.3157894736842105,
+          "confidence": 0.4622931478853132
+        },
+        {
+          "bin": 5,
+          "n": 40,
+          "accuracy": 0.5,
+          "confidence": 0.5437543100619339
+        },
+        {
+          "bin": 6,
+          "n": 39,
+          "accuracy": 0.6153846153846154,
+          "confidence": 0.6525792865065378
+        },
+        {
+          "bin": 7,
+          "n": 46,
+          "accuracy": 0.7391304347826086,
+          "confidence": 0.7528536591139066
+        },
+        {
+          "bin": 8,
+          "n": 58,
+          "accuracy": 0.9310344827586207,
+          "confidence": 0.8583448948382755
+        },
+        {
+          "bin": 9,
+          "n": 113,
+          "accuracy": 1.0,
+          "confidence": 0.9519300629567828
+        }
+      ],
+      "auroc_ovr_macro": 0.9262787495141317
+    },
+    {
+      "subgroup": "reviewer_not_in_training",
+      "model": "contextual_logistic",
+      "n": 315,
+      "macro_f1": 0.5592999698262856,
+      "accuracy": 0.8253968253968254,
+      "balanced_accuracy": 0.58,
+      "macro_precision": 0.5400933526476742,
+      "macro_recall": 0.58,
+      "per_class_f1": [
+        0.7783783783783784,
+        0.0,
+        0.8995215311004785
+      ],
+      "confusion_matrix": [
+        [
+          72,
+          1,
+          17
+        ],
+        [
+          12,
+          0,
+          13
+        ],
+        [
+          11,
+          1,
+          188
+        ]
+      ],
+      "nll": 0.4741668623918356,
+      "brier": 0.25723632058346624,
+      "ece": 0.028554450906433874,
+      "reliability_bins": [
+        {
+          "bin": 3,
+          "n": 2,
+          "accuracy": 0.5,
+          "confidence": 0.36157208525205753
+        },
+        {
+          "bin": 4,
+          "n": 19,
+          "accuracy": 0.47368421052631576,
+          "confidence": 0.45122745683533383
+        },
+        {
+          "bin": 5,
+          "n": 25,
+          "accuracy": 0.56,
+          "confidence": 0.5525910220237013
+        },
+        {
+          "bin": 6,
+          "n": 28,
+          "accuracy": 0.6071428571428571,
+          "confidence": 0.6477394009964532
+        },
+        {
+          "bin": 7,
+          "n": 35,
+          "accuracy": 0.8,
+          "confidence": 0.7503321844206571
+        },
+        {
+          "bin": 8,
+          "n": 54,
+          "accuracy": 0.7962962962962963,
+          "confidence": 0.8491773446448527
+        },
+        {
+          "bin": 9,
+          "n": 152,
+          "accuracy": 0.9736842105263158,
+          "confidence": 0.9580576312335861
+        }
+      ],
+      "auroc_ovr_macro": 0.8611870546208378
+    },
+    {
+      "subgroup": "reviewer_not_in_training",
+      "model": "fusion_logistic",
+      "n": 315,
+      "macro_f1": 0.5787632794758686,
+      "accuracy": 0.8476190476190476,
+      "balanced_accuracy": 0.5977777777777779,
+      "macro_precision": 0.561331890615778,
+      "macro_recall": 0.5977777777777779,
+      "per_class_f1": [
+        0.8241758241758241,
+        0.0,
+        0.9121140142517815
+      ],
+      "confusion_matrix": [
+        [
+          75,
+          1,
+          14
+        ],
+        [
+          10,
+          0,
+          15
+        ],
+        [
+          7,
+          1,
+          192
+        ]
+      ],
+      "nll": 0.4176452953164888,
+      "brier": 0.22883974350903014,
+      "ece": 0.03325555631607088,
+      "reliability_bins": [
+        {
+          "bin": 3,
+          "n": 2,
+          "accuracy": 0.5,
+          "confidence": 0.3870152257676515
+        },
+        {
+          "bin": 4,
+          "n": 13,
+          "accuracy": 0.6153846153846154,
+          "confidence": 0.44047666714281036
+        },
+        {
+          "bin": 5,
+          "n": 31,
+          "accuracy": 0.5161290322580645,
+          "confidence": 0.5563324607200318
+        },
+        {
+          "bin": 6,
+          "n": 24,
+          "accuracy": 0.6666666666666666,
+          "confidence": 0.6536027274222723
+        },
+        {
+          "bin": 7,
+          "n": 32,
+          "accuracy": 0.78125,
+          "confidence": 0.7561902480107263
+        },
+        {
+          "bin": 8,
+          "n": 47,
+          "accuracy": 0.8085106382978723,
+          "confidence": 0.854973861866622
+        },
+        {
+          "bin": 9,
+          "n": 166,
+          "accuracy": 0.9819277108433735,
+          "confidence": 0.9612638375398812
+        }
+      ],
+      "auroc_ovr_macro": 0.8986070113091603
+    },
+    {
+      "subgroup": "persistent_restaurant",
+      "model": "word_logistic",
+      "n": 179,
+      "macro_f1": 0.5375976815194328,
+      "accuracy": 0.7821229050279329,
+      "balanced_accuracy": 0.559020902090209,
+      "macro_precision": 0.5240987654320988,
+      "macro_recall": 0.559020902090209,
+      "per_class_f1": [
+        0.7543859649122807,
+        0.0,
+        0.8584070796460177
+      ],
+      "confusion_matrix": [
+        [
+          43,
+          0,
+          17
+        ],
+        [
+          7,
+          0,
+          11
+        ],
+        [
+          4,
+          0,
+          97
+        ]
+      ],
+      "nll": 0.522813599500572,
+      "brier": 0.2918547082336734,
+      "ece": 0.05660370268409252,
+      "reliability_bins": [
+        {
+          "bin": 4,
+          "n": 14,
+          "accuracy": 0.42857142857142855,
+          "confidence": 0.46076128831045166
+        },
+        {
+          "bin": 5,
+          "n": 27,
+          "accuracy": 0.4444444444444444,
+          "confidence": 0.5466694026139892
+        },
+        {
+          "bin": 6,
+          "n": 25,
+          "accuracy": 0.64,
+          "confidence": 0.65156754240006
+        },
+        {
+          "bin": 7,
+          "n": 24,
+          "accuracy": 0.75,
+          "confidence": 0.7585640549930996
+        },
+        {
+          "bin": 8,
+          "n": 33,
+          "accuracy": 0.9696969696969697,
+          "confidence": 0.8529945669725582
+        },
+        {
+          "bin": 9,
+          "n": 56,
+          "accuracy": 1.0,
+          "confidence": 0.9540102552895169
+        }
+      ],
+      "auroc_ovr_macro": 0.9203951324561084
+    },
+    {
+      "subgroup": "persistent_restaurant",
+      "model": "contextual_logistic",
+      "n": 179,
+      "macro_f1": 0.5678317535545023,
+      "accuracy": 0.8156424581005587,
+      "balanced_accuracy": 0.5991199119911991,
+      "macro_precision": 0.5397504456327985,
+      "macro_recall": 0.5991199119911991,
+      "per_class_f1": [
+        0.8125,
+        0.0,
+        0.8909952606635071
+      ],
+      "confusion_matrix": [
+        [
+          52,
+          0,
+          8
+        ],
+        [
+          10,
+          0,
+          8
+        ],
+        [
+          6,
+          1,
+          94
+        ]
+      ],
+      "nll": 0.5283921945999973,
+      "brier": 0.2845010639853351,
+      "ece": 0.06440749140874928,
+      "reliability_bins": [
+        {
+          "bin": 3,
+          "n": 1,
+          "accuracy": 1.0,
+          "confidence": 0.38147909155612636
+        },
+        {
+          "bin": 4,
+          "n": 15,
+          "accuracy": 0.5333333333333333,
+          "confidence": 0.45290013679545577
+        },
+        {
+          "bin": 5,
+          "n": 11,
+          "accuracy": 0.7272727272727273,
+          "confidence": 0.5487683756467677
+        },
+        {
+          "bin": 6,
+          "n": 16,
+          "accuracy": 0.5,
+          "confidence": 0.6332703572474319
+        },
+        {
+          "bin": 7,
+          "n": 17,
+          "accuracy": 0.8235294117647058,
+          "confidence": 0.7421887896300261
+        },
+        {
+          "bin": 8,
+          "n": 36,
+          "accuracy": 0.75,
+          "confidence": 0.8441093453631716
+        },
+        {
+          "bin": 9,
+          "n": 83,
+          "accuracy": 0.963855421686747,
+          "confidence": 0.9537672106934231
+        }
+      ],
+      "auroc_ovr_macro": 0.8468754831976831
+    },
+    {
+      "subgroup": "persistent_restaurant",
+      "model": "fusion_logistic",
+      "n": 179,
+      "macro_f1": 0.5862660406885759,
+      "accuracy": 0.8379888268156425,
+      "balanced_accuracy": 0.6145764576457645,
+      "macro_precision": 0.560485347985348,
+      "macro_recall": 0.6145764576457645,
+      "per_class_f1": [
+        0.848,
+        0.0,
+        0.9107981220657277
+      ],
+      "confusion_matrix": [
+        [
+          53,
+          1,
+          6
+        ],
+        [
+          9,
+          0,
+          9
+        ],
+        [
+          3,
+          1,
+          97
+        ]
+      ],
+      "nll": 0.4704429354003814,
+      "brier": 0.2568021489191652,
+      "ece": 0.05322882945959399,
+      "reliability_bins": [
+        {
+          "bin": 3,
+          "n": 2,
+          "accuracy": 0.5,
+          "confidence": 0.3870152257676515
+        },
+        {
+          "bin": 4,
+          "n": 8,
+          "accuracy": 0.625,
+          "confidence": 0.4354938806176638
+        },
+        {
+          "bin": 5,
+          "n": 18,
+          "accuracy": 0.6666666666666666,
+          "confidence": 0.5583272467137422
+        },
+        {
+          "bin": 6,
+          "n": 13,
+          "accuracy": 0.6153846153846154,
+          "confidence": 0.6487581262654815
+        },
+        {
+          "bin": 7,
+          "n": 15,
+          "accuracy": 0.6666666666666666,
+          "confidence": 0.7443468515182264
+        },
+        {
+          "bin": 8,
+          "n": 32,
+          "accuracy": 0.78125,
+          "confidence": 0.8550640941068424
+        },
+        {
+          "bin": 9,
+          "n": 91,
+          "accuracy": 0.978021978021978,
+          "confidence": 0.9574206265390364
+        }
+      ],
+      "auroc_ovr_macro": 0.8837995431219204
+    },
+    {
+      "subgroup": "short_under30_words",
+      "model": "word_logistic",
+      "n": 59,
+      "macro_f1": 0.528344671201814,
+      "accuracy": 0.864406779661017,
+      "balanced_accuracy": 0.5079051383399209,
+      "macro_precision": 0.5741758241758242,
+      "macro_recall": 0.5079051383399209,
+      "per_class_f1": [
+        0.6666666666666666,
+        0.0,
+        0.9183673469387755
+      ],
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          5
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          45
+        ]
+      ],
+      "nll": 0.3445766573853005,
+      "brier": 0.19788364794071858,
+      "ece": 0.09220181004855346,
+      "reliability_bins": [
+        {
+          "bin": 4,
+          "n": 2,
+          "accuracy": 0.5,
+          "confidence": 0.47805584689679953
+        },
+        {
+          "bin": 5,
+          "n": 5,
+          "accuracy": 0.8,
+          "confidence": 0.5201304389465964
+        },
+        {
+          "bin": 6,
+          "n": 5,
+          "accuracy": 0.6,
+          "confidence": 0.6294340139449031
+        },
+        {
+          "bin": 7,
+          "n": 4,
+          "accuracy": 0.25,
+          "confidence": 0.7505978092815239
+        },
+        {
+          "bin": 8,
+          "n": 12,
+          "accuracy": 0.9166666666666666,
+          "confidence": 0.8720957331533254
+        },
+        {
+          "bin": 9,
+          "n": 31,
+          "accuracy": 1.0,
+          "confidence": 0.9576690912135313
+        }
+      ],
+      "auroc_ovr_macro": 0.9350800959782654
+    },
+    {
+      "subgroup": "short_under30_words",
+      "model": "contextual_logistic",
+      "n": 59,
+      "macro_f1": 0.6048632218844985,
+      "accuracy": 0.9152542372881356,
+      "balanced_accuracy": 0.5988142292490118,
+      "macro_precision": 0.6124999999999999,
+      "macro_recall": 0.5988142292490118,
+      "per_class_f1": [
+        0.8571428571428571,
+        0.0,
+        0.9574468085106383
+      ],
+      "confusion_matrix": [
+        [
+          9,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          45
+        ]
+      ],
+      "nll": 0.2674393221672684,
+      "brier": 0.13615578206507375,
+      "ece": 0.05518362178817311,
+      "reliability_bins": [
+        {
+          "bin": 4,
+          "n": 3,
+          "accuracy": 0.6666666666666666,
+          "confidence": 0.4534954554874993
+        },
+        {
+          "bin": 5,
+          "n": 4,
+          "accuracy": 0.5,
+          "confidence": 0.5425511204111076
+        },
+        {
+          "bin": 6,
+          "n": 2,
+          "accuracy": 1.0,
+          "confidence": 0.6639361926889491
+        },
+        {
+          "bin": 7,
+          "n": 6,
+          "accuracy": 0.8333333333333334,
+          "confidence": 0.7658893799775357
+        },
+        {
+          "bin": 8,
+          "n": 7,
+          "accuracy": 0.8571428571428571,
+          "confidence": 0.8429137045299998
+        },
+        {
+          "bin": 9,
+          "n": 37,
+          "accuracy": 1.0,
+          "confidence": 0.9656832387223407
+        }
+      ],
+      "auroc_ovr_macro": 0.9003424270872783
+    },
+    {
+      "subgroup": "short_under30_words",
+      "model": "fusion_logistic",
+      "n": 59,
+      "macro_f1": 0.6221792392005158,
+      "accuracy": 0.9322033898305084,
+      "balanced_accuracy": 0.6291172595520421,
+      "macro_precision": 0.6155303030303031,
+      "macro_recall": 0.6291172595520421,
+      "per_class_f1": [
+        0.9090909090909091,
+        0.0,
+        0.9574468085106383
+      ],
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          45
+        ]
+      ],
+      "nll": 0.2357468809239537,
+      "brier": 0.12036077087861277,
+      "ece": 0.06078220323689498,
+      "reliability_bins": [
+        {
+          "bin": 4,
+          "n": 2,
+          "accuracy": 1.0,
+          "confidence": 0.4120137247300918
+        },
+        {
+          "bin": 5,
+          "n": 4,
+          "accuracy": 0.5,
+          "confidence": 0.5381907917562193
+        },
+        {
+          "bin": 6,
+          "n": 1,
+          "accuracy": 1.0,
+          "confidence": 0.6353128959145279
+        },
+        {
+          "bin": 7,
+          "n": 6,
+          "accuracy": 0.8333333333333334,
+          "confidence": 0.7490921545965782
+        },
+        {
+          "bin": 8,
+          "n": 9,
+          "accuracy": 0.8888888888888888,
+          "confidence": 0.8583422429266151
+        },
+        {
+          "bin": 9,
+          "n": 37,
+          "accuracy": 1.0,
+          "confidence": 0.9699362085609285
+        }
+      ],
+      "auroc_ovr_macro": 0.9307818103584694
+    },
+    {
+      "subgroup": "long_over150_words",
+      "model": "word_logistic",
+      "n": 52,
+      "macro_f1": 0.5280970625798211,
+      "accuracy": 0.7307692307692307,
+      "balanced_accuracy": 0.5975308641975309,
+      "macro_precision": 0.4751664106502816,
+      "macro_recall": 0.5975308641975309,
+      "per_class_f1": [
+        0.7222222222222222,
+        0.0,
+        0.8620689655172413
+      ],
+      "confusion_matrix": [
+        [
+          13,
+          0,
+          2
+        ],
+        [
+          6,
+          0,
+          4
+        ],
+        [
+          2,
+          0,
+          25
+        ]
+      ],
+      "nll": 0.5999684063310002,
+      "brier": 0.32994442372880817,
+      "ece": 0.14889411334537322,
+      "reliability_bins": [
+        {
+          "bin": 4,
+          "n": 6,
+          "accuracy": 0.16666666666666666,
+          "confidence": 0.4559694616218697
+        },
+        {
+          "bin": 5,
+          "n": 9,
+          "accuracy": 0.3333333333333333,
+          "confidence": 0.5427455497607977
+        },
+        {
+          "bin": 6,
+          "n": 7,
+          "accuracy": 0.7142857142857143,
+          "confidence": 0.6540348757854514
+        },
+        {
+          "bin": 7,
+          "n": 10,
+          "accuracy": 1.0,
+          "confidence": 0.757049422765626
+        },
+        {
+          "bin": 8,
+          "n": 13,
+          "accuracy": 0.9230769230769231,
+          "confidence": 0.8612764352941599
+        },
+        {
+          "bin": 9,
+          "n": 7,
+          "accuracy": 1.0,
+          "confidence": 0.9332429723772131
+        }
+      ],
+      "auroc_ovr_macro": 0.9317117117117117
+    },
+    {
+      "subgroup": "long_over150_words",
+      "model": "contextual_logistic",
+      "n": 52,
+      "macro_f1": 0.51994851994852,
+      "accuracy": 0.7115384615384616,
+      "balanced_accuracy": 0.5851851851851851,
+      "macro_precision": 0.4728317659352142,
+      "macro_recall": 0.5851851851851851,
+      "per_class_f1": [
+        0.7027027027027027,
+        0.0,
+        0.8571428571428571
+      ],
+      "confusion_matrix": [
+        [
+          13,
+          0,
+          2
+        ],
+        [
+          7,
+          0,
+          3
+        ],
+        [
+          2,
+          1,
+          24
+        ]
+      ],
+      "nll": 0.6838600818434505,
+      "brier": 0.3854343261906674,
+      "ece": 0.08335165400612846,
+      "reliability_bins": [
+        {
+          "bin": 3,
+          "n": 2,
+          "accuracy": 0.5,
+          "confidence": 0.36157208525205753
+        },
+        {
+          "bin": 4,
+          "n": 5,
+          "accuracy": 0.4,
+          "confidence": 0.4530884579286594
+        },
+        {
+          "bin": 5,
+          "n": 3,
+          "accuracy": 0.0,
+          "confidence": 0.5542249934125844
+        },
+        {
+          "bin": 6,
+          "n": 5,
+          "accuracy": 0.6,
+          "confidence": 0.6435744581769034
+        },
+        {
+          "bin": 7,
+          "n": 3,
+          "accuracy": 0.6666666666666666,
+          "confidence": 0.7341134570562665
+        },
+        {
+          "bin": 8,
+          "n": 17,
+          "accuracy": 0.7647058823529411,
+          "confidence": 0.8542475040725558
+        },
+        {
+          "bin": 9,
+          "n": 17,
+          "accuracy": 0.9411764705882353,
+          "confidence": 0.9521701575091164
+        }
+      ],
+      "auroc_ovr_macro": 0.8355383955383955
+    },
+    {
+      "subgroup": "long_over150_words",
+      "model": "fusion_logistic",
+      "n": 52,
+      "macro_f1": 0.5498712998712999,
+      "accuracy": 0.75,
+      "balanced_accuracy": 0.619753086419753,
+      "macro_precision": 0.4994775339602926,
+      "macro_recall": 0.619753086419753,
+      "per_class_f1": [
+        0.7567567567567568,
+        0.0,
+        0.8928571428571429
+      ],
+      "confusion_matrix": [
+        [
+          14,
+          0,
+          1
+        ],
+        [
+          7,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          25
+        ]
+      ],
+      "nll": 0.5968557930043427,
+      "brier": 0.3498768802391006,
+      "ece": 0.13752010241602983,
+      "reliability_bins": [
+        {
+          "bin": 3,
+          "n": 1,
+          "accuracy": 1.0,
+          "confidence": 0.398882937481272
+        },
+        {
+          "bin": 4,
+          "n": 5,
+          "accuracy": 0.6,
+          "confidence": 0.46215249876888703
+        },
+        {
+          "bin": 5,
+          "n": 5,
+          "accuracy": 0.2,
+          "confidence": 0.5441625508198965
+        },
+        {
+          "bin": 7,
+          "n": 9,
+          "accuracy": 0.7777777777777778,
+          "confidence": 0.7463426716304925
+        },
+        {
+          "bin": 8,
+          "n": 14,
+          "accuracy": 0.6428571428571429,
+          "confidence": 0.8629710837264793
+        },
+        {
+          "bin": 9,
+          "n": 18,
+          "accuracy": 1.0,
+          "confidence": 0.9569240624798057
+        }
+      ],
+      "auroc_ovr_macro": 0.8793026359693026
+    },
+    {
+      "subgroup": "no_explicit_rating",
+      "model": "word_logistic",
+      "n": 313,
+      "macro_f1": 0.5275965987068295,
+      "accuracy": 0.7955271565495208,
+      "balanced_accuracy": 0.5359842075578116,
+      "macro_precision": 0.5320684437201723,
+      "macro_recall": 0.5359842075578116,
+      "per_class_f1": [
+        0.7080745341614907,
+        0.0,
+        0.8747152619589977
+      ],
+      "confusion_matrix": [
+        [
+          57,
+          0,
+          33
+        ],
+        [
+          9,
+          0,
+          17
+        ],
+        [
+          5,
+          0,
+          192
+        ]
+      ],
+      "nll": 0.4828289633747208,
+      "brier": 0.271346711758177,
+      "ece": 0.05303753162311192,
+      "reliability_bins": [
+        {
+          "bin": 4,
+          "n": 20,
+          "accuracy": 0.35,
+          "confidence": 0.4604344213687236
+        },
+        {
+          "bin": 5,
+          "n": 41,
+          "accuracy": 0.4878048780487805,
+          "confidence": 0.5443423367616628
+        },
+        {
+          "bin": 6,
+          "n": 39,
+          "accuracy": 0.6153846153846154,
+          "confidence": 0.6526821578750676
+        },
+        {
+          "bin": 7,
+          "n": 46,
+          "accuracy": 0.7391304347826086,
+          "confidence": 0.7528513883847351
+        },
+        {
+          "bin": 8,
+          "n": 53,
+          "accuracy": 0.9433962264150944,
+          "confidence": 0.8588725349729043
+        },
+        {
+          "bin": 9,
+          "n": 114,
+          "accuracy": 1.0,
+          "confidence": 0.95167982899851
+        }
+      ],
+      "auroc_ovr_macro": 0.9279114648756656
+    },
+    {
+      "subgroup": "no_explicit_rating",
+      "model": "contextual_logistic",
+      "n": 313,
+      "macro_f1": 0.5561321570662515,
+      "accuracy": 0.8210862619808307,
+      "balanced_accuracy": 0.5796954314720812,
+      "macro_precision": 0.5344128261633292,
+      "macro_recall": 0.5796954314720812,
+      "per_class_f1": [
+        0.7659574468085106,
+        0.0,
+        0.9024390243902439
+      ],
+      "confusion_matrix": [
+        [
+          72,
+          1,
+          17
+        ],
+        [
+          15,
+          0,
+          11
+        ],
+        [
+          11,
+          1,
+          185
+        ]
+      ],
+      "nll": 0.4715489279743079,
+      "brier": 0.2580614140083052,
+      "ece": 0.03636462128184632,
+      "reliability_bins": [
+        {
+          "bin": 3,
+          "n": 2,
+          "accuracy": 0.5,
+          "confidence": 0.36157208525205753
+        },
+        {
+          "bin": 4,
+          "n": 19,
+          "accuracy": 0.47368421052631576,
+          "confidence": 0.4523770067185051
+        },
+        {
+          "bin": 5,
+          "n": 24,
+          "accuracy": 0.5833333333333334,
+          "confidence": 0.5508492371817711
+        },
+        {
+          "bin": 6,
+          "n": 29,
+          "accuracy": 0.5517241379310345,
+          "confidence": 0.6484488460820255
+        },
+        {
+          "bin": 7,
+          "n": 35,
+          "accuracy": 0.7714285714285715,
+          "confidence": 0.7486861693984428
+        },
+        {
+          "bin": 8,
+          "n": 53,
+          "accuracy": 0.7924528301886793,
+          "confidence": 0.8490404290552347
+        },
+        {
+          "bin": 9,
+          "n": 151,
+          "accuracy": 0.9801324503311258,
+          "confidence": 0.9581412443418845
+        }
+      ],
+      "auroc_ovr_macro": 0.8720600451646465
+    },
+    {
+      "subgroup": "no_explicit_rating",
+      "model": "fusion_logistic",
+      "n": 313,
+      "macro_f1": 0.5753550160329821,
+      "accuracy": 0.8434504792332268,
+      "balanced_accuracy": 0.5975747320924986,
+      "macro_precision": 0.5548245614035088,
+      "macro_recall": 0.5975747320924986,
+      "per_class_f1": [
+        0.8108108108108109,
+        0.0,
+        0.9152542372881356
+      ],
+      "confusion_matrix": [
+        [
+          75,
+          1,
+          14
+        ],
+        [
+          13,
+          0,
+          13
+        ],
+        [
+          7,
+          1,
+          189
+        ]
+      ],
+      "nll": 0.4168781655341645,
+      "brier": 0.23022171635689523,
+      "ece": 0.03648947631599579,
+      "reliability_bins": [
+        {
+          "bin": 3,
+          "n": 2,
+          "accuracy": 0.5,
+          "confidence": 0.3870152257676515
+        },
+        {
+          "bin": 4,
+          "n": 13,
+          "accuracy": 0.6153846153846154,
+          "confidence": 0.4428972070180847
+        },
+        {
+          "bin": 5,
+          "n": 31,
+          "accuracy": 0.5161290322580645,
+          "confidence": 0.5559896974704791
+        },
+        {
+          "bin": 6,
+          "n": 23,
+          "accuracy": 0.6521739130434783,
+          "confidence": 0.6538737880238173
+        },
+        {
+          "bin": 7,
+          "n": 34,
+          "accuracy": 0.7352941176470589,
+          "confidence": 0.7552776620487817
+        },
+        {
+          "bin": 8,
+          "n": 44,
+          "accuracy": 0.7954545454545454,
+          "confidence": 0.8532247048366688
+        },
+        {
+          "bin": 9,
+          "n": 166,
+          "accuracy": 0.9879518072289156,
+          "confidence": 0.9611036448128166
+        }
+      ],
+      "auroc_ovr_macro": 0.9057585528115352
+    },
+    {
+      "subgroup": "city_Tucson",
+      "model": "word_logistic",
+      "n": 297,
+      "macro_f1": 0.5184059657743868,
+      "accuracy": 0.7811447811447811,
+      "balanced_accuracy": 0.5285070785070785,
+      "macro_precision": 0.5245663447782546,
+      "macro_recall": 0.5285070785070785,
+      "per_class_f1": [
+        0.6891891891891891,
+        0.0,
+        0.8660287081339713
+      ],
+      "confusion_matrix": [
+        [
+          51,
+          0,
+          33
+        ],
+        [
+          9,
+          0,
+          19
+        ],
+        [
+          4,
+          0,
+          181
+        ]
+      ],
+      "nll": 0.5133414393865348,
+      "brier": 0.28995611814737776,
+      "ece": 0.05639089556844003,
+      "reliability_bins": [
+        {
+          "bin": 4,
+          "n": 20,
+          "accuracy": 0.35,
+          "confidence": 0.45930269224945863
+        },
+        {
+          "bin": 5,
+          "n": 37,
+          "accuracy": 0.4594594594594595,
+          "confidence": 0.5446837264626098
+        },
+        {
+          "bin": 6,
+          "n": 40,
+          "accuracy": 0.6,
+          "confidence": 0.6534370164749479
+        },
+        {
+          "bin": 7,
+          "n": 45,
+          "accuracy": 0.7333333333333333,
+          "confidence": 0.7525557845363421
+        },
+        {
+          "bin": 8,
+          "n": 53,
+          "accuracy": 0.9245283018867925,
+          "confidence": 0.8578321970427721
+        },
+        {
+          "bin": 9,
+          "n": 102,
+          "accuracy": 1.0,
+          "confidence": 0.9522415711778964
+        }
+      ],
+      "auroc_ovr_macro": 0.9204239737107951
+    },
+    {
+      "subgroup": "city_Tucson",
+      "model": "contextual_logistic",
+      "n": 297,
+      "macro_f1": 0.5527569509528273,
+      "accuracy": 0.8114478114478114,
+      "balanced_accuracy": 0.5793865293865293,
+      "macro_precision": 0.5284679089026915,
+      "macro_recall": 0.5793865293865293,
+      "per_class_f1": [
+        0.7613636363636364,
+        0.0,
+        0.8969072164948454
+      ],
+      "confusion_matrix": [
+        [
+          67,
+          1,
+          16
+        ],
+        [
+          15,
+          0,
+          13
+        ],
+        [
+          10,
+          1,
+          174
+        ]
+      ],
+      "nll": 0.49889784985545194,
+      "brier": 0.2735054618845608,
+      "ece": 0.025676328176461434,
+      "reliability_bins": [
+        {
+          "bin": 3,
+          "n": 2,
+          "accuracy": 0.5,
+          "confidence": 0.36157208525205753
+        },
+        {
+          "bin": 4,
+          "n": 20,
+          "accuracy": 0.5,
+          "confidence": 0.45024999544848443
+        },
+        {
+          "bin": 5,
+          "n": 22,
+          "accuracy": 0.5454545454545454,
+          "confidence": 0.5537112081740306
+        },
+        {
+          "bin": 6,
+          "n": 30,
+          "accuracy": 0.5666666666666667,
+          "confidence": 0.6482281320798912
+        },
+        {
+          "bin": 7,
+          "n": 32,
+          "accuracy": 0.75,
+          "confidence": 0.7487201248681938
+        },
+        {
+          "bin": 8,
+          "n": 54,
+          "accuracy": 0.8148148148148148,
+          "confidence": 0.8502175289681568
+        },
+        {
+          "bin": 9,
+          "n": 137,
+          "accuracy": 0.9708029197080292,
+          "confidence": 0.9578626245462835
+        }
+      ],
+      "auroc_ovr_macro": 0.8642925213740439
+    },
+    {
+      "subgroup": "city_Tucson",
+      "model": "fusion_logistic",
+      "n": 297,
+      "macro_f1": 0.5701629489004905,
+      "accuracy": 0.8316498316498316,
+      "balanced_accuracy": 0.5945302445302446,
+      "macro_precision": 0.5479980969111403,
+      "macro_recall": 0.5945302445302446,
+      "per_class_f1": [
+        0.8023255813953488,
+        0.0,
+        0.9081632653061225
+      ],
+      "confusion_matrix": [
+        [
+          69,
+          1,
+          14
+        ],
+        [
+          13,
+          0,
+          15
+        ],
+        [
+          6,
+          1,
+          178
+        ]
+      ],
+      "nll": 0.44487135397615135,
+      "brier": 0.2468583430683833,
+      "ece": 0.03452990007256934,
+      "reliability_bins": [
+        {
+          "bin": 3,
+          "n": 2,
+          "accuracy": 0.5,
+          "confidence": 0.3870152257676515
+        },
+        {
+          "bin": 4,
+          "n": 13,
+          "accuracy": 0.6153846153846154,
+          "confidence": 0.4435398347511017
+        },
+        {
+          "bin": 5,
+          "n": 32,
+          "accuracy": 0.5,
+          "confidence": 0.5573569312602541
+        },
+        {
+          "bin": 6,
+          "n": 22,
+          "accuracy": 0.6363636363636364,
+          "confidence": 0.6531544242678939
+        },
+        {
+          "bin": 7,
+          "n": 32,
+          "accuracy": 0.75,
+          "confidence": 0.7532937728251656
+        },
+        {
+          "bin": 8,
+          "n": 45,
+          "accuracy": 0.8,
+          "confidence": 0.8556719319310957
+        },
+        {
+          "bin": 9,
+          "n": 151,
+          "accuracy": 0.9801324503311258,
+          "confidence": 0.9603975375938655
+        }
+      ],
+      "auroc_ovr_macro": 0.8984943367705553
+    },
+    {
+      "subgroup": "balanced_test_sensitivity_not_prevalence",
+      "model": "word_logistic",
+      "n": 84,
+      "macro_f1": 0.458817727048545,
+      "accuracy": 0.5714285714285714,
+      "balanced_accuracy": 0.5714285714285715,
+      "macro_precision": 0.39958202716823404,
+      "macro_recall": 0.5714285714285715,
+      "per_class_f1": [
+        0.7017543859649122,
+        0.0,
+        0.6746987951807228
+      ],
+      "confusion_matrix": [
+        [
+          20,
+          0,
+          8
+        ],
+        [
+          9,
+          0,
+          19
+        ],
+        [
+          0,
+          0,
+          28
+        ]
+      ],
+      "nll": 0.9823504137040867,
+      "brier": 0.5655878421016237,
+      "ece": 0.15634441713041788,
+      "reliability_bins": [
+        {
+          "bin": 4,
+          "n": 10,
+          "accuracy": 0.3,
+          "confidence": 0.4658599341311723
+        },
+        {
+          "bin": 5,
+          "n": 21,
+          "accuracy": 0.38095238095238093,
+          "confidence": 0.5489105085387707
+        },
+        {
+          "bin": 6,
+          "n": 10,
+          "accuracy": 0.4,
+          "confidence": 0.6689844355679301
+        },
+        {
+          "bin": 7,
+          "n": 17,
+          "accuracy": 0.5882352941176471,
+          "confidence": 0.7599852882638299
+        },
+        {
+          "bin": 8,
+          "n": 11,
+          "accuracy": 0.7272727272727273,
+          "confidence": 0.8624585693817489
+        },
+        {
+          "bin": 9,
+          "n": 15,
+          "accuracy": 1.0,
+          "confidence": 0.9432951667356302
+        }
+      ],
+      "auroc_ovr_macro": 0.9000850340136054
+    },
+    {
+      "subgroup": "balanced_test_sensitivity_not_prevalence",
+      "model": "contextual_logistic",
+      "n": 84,
+      "macro_f1": 0.4745299145299146,
+      "accuracy": 0.5952380952380952,
+      "balanced_accuracy": 0.5952380952380952,
+      "macro_precision": 0.3967797584818862,
+      "macro_recall": 0.5952380952380952,
+      "per_class_f1": [
+        0.676923076923077,
+        0.0,
+        0.7466666666666667
+      ],
+      "confusion_matrix": [
+        [
+          22,
+          0,
+          6
+        ],
+        [
+          15,
+          0,
+          13
+        ],
+        [
+          0,
+          0,
+          28
+        ]
+      ],
+      "nll": 0.96900393605744,
+      "brier": 0.5407727391463347,
+      "ece": 0.18629652735159696,
+      "reliability_bins": [
+        {
+          "bin": 4,
+          "n": 7,
+          "accuracy": 0.0,
+          "confidence": 0.4615496308559416
+        },
+        {
+          "bin": 5,
+          "n": 7,
+          "accuracy": 0.42857142857142855,
+          "confidence": 0.5522721495640307
+        },
+        {
+          "bin": 6,
+          "n": 10,
+          "accuracy": 0.3,
+          "confidence": 0.6486825544678813
+        },
+        {
+          "bin": 7,
+          "n": 15,
+          "accuracy": 0.6,
+          "confidence": 0.7452802521868527
+        },
+        {
+          "bin": 8,
+          "n": 18,
+          "accuracy": 0.6666666666666666,
+          "confidence": 0.8507638606724789
+        },
+        {
+          "bin": 9,
+          "n": 27,
+          "accuracy": 0.8518518518518519,
+          "confidence": 0.9471250746299302
+        }
+      ],
+      "auroc_ovr_macro": 0.8397108843537415
+    }
+  ],
+  "interpretation": "Seeds describe model variability, not independent test samples. Balanced test subset is a controlled sensitivity and not population prevalence. Fixed C=1 for learning/seed controls; hyperparameters are not chosen from these test scores. Persistent business analysis is conditioned on survival/observation.",
+  "not_executed": [
+    "alternative temporal-boundary refitting",
+    "full category-specific inference",
+    "training class-weight sensitivity"
+  ]
+}
