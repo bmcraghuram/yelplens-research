@@ -19,7 +19,7 @@ def main():
     # Conservative allowlist. Findings are local regardless of private visibility.
     accepted=[]
     for name in sorted(set(paths)):
-        if name.startswith(('src/','scripts/','tests/','app/','configs/','docs/')) or name in ['.gitignore','README.md','pyproject.toml','requirements.lock','references.bib','reference/original/README.md','technical_handoff/CONTRIBUTION_RECORD.md','technical_handoff/RELEASE_CHECKLIST.md','notebooks/audit_evidence.ipynb','notebooks/research_evidence.ipynb']:
+        if name.startswith(('src/','scripts/','tests/','app/','configs/','docs/')) or name in ['.gitignore','README.md','pyproject.toml','requirements.lock','references.bib','reference/original/README.md','technical_handoff/CONTRIBUTION_RECORD.md','technical_handoff/RELEASE_CHECKLIST.md','notebooks/audit_evidence.ipynb','notebooks/research_evidence.ipynb','notebooks/phase2_evidence.ipynb']:
             accepted.append(name)
     chunks=[];current=[];size=0
     for name in accepted:

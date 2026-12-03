@@ -1,0 +1,6 @@
+reason: Random-head development pilot confounded low-rank adaptation with head optimization; no confirmation outcomes inspected
+change: Warm-start partial, LoRA and matched frozen-Adam heads from identical nested Logistic Regression coefficients; include epoch0 in early stopping
+preserve: Random-head pilot trials and existing model files remain unchanged
+unchanged: confirmation membership, hypotheses, endpoints, train/dev/cal cutoffs, maximum length, budgets and confirmation selection rule
+maximum_epochs: 3
+confirmation_peeking: false

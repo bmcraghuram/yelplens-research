@@ -22,6 +22,8 @@ TEMPLATE=TEMPLATE.replace('</style>','.card{overflow-x:auto;min-width:0;max-widt
 
 def create_app():
     app=Flask(__name__)
+    from .phase2.annotation import register
+    register(app)
     @app.get('/health')
     def health():return {'status':'ok','binding':'loopback','research_complete':False}
     @app.get('/')
@@ -41,6 +43,9 @@ def create_app():
             except ValueError:abort(400)
         if request.args.get('model') and not re.fullmatch(r'[a-z][a-z0-9_]*',request.args['model']):abort(400)
         title=dict(PAGES)[page];root=ROOT/f'research/results/{stage}'; status='';body='';cities=[];filterable=page in ['trends','concerns','topics'];df=None
+        if page.startswith('p2_'):
+            from .phase2.views import view
+            return render_template_string(TEMPLATE,title=title,page=page,pages=PAGES,stage=stage,status='',body=view(page,request.args),cities=[],filterable=False)
         source=ROOT/f'data/processed/{stage}.parquet'
         if filterable and source.exists():
             import pandas as pd
@@ -92,3 +97,6 @@ def create_app():
 
 def serve():
     create_app().run(host='127.0.0.1',port=8501,debug=False)
+
+from .phase2.views import PAGES as PHASE2_PAGES
+PAGES.extend(PHASE2_PAGES)

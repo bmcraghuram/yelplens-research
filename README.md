@@ -45,3 +45,11 @@ Read the [protocol](docs/RESEARCH_PROTOCOL.md), [methodology](docs/RESEARCH_METH
 Tests: use a new workspace-local temporary directory, for example `python -m pytest -q --basetemp=runs/pytest_new_unique_name`. Pytest may delete a reused temporary directory. The research notebook source is provided without outputs; actual executed notebooks remain local. Source/embedding stages resume; inexpensive head/topic stages currently refit after a full command restart.
 
 The GitHub connector provides the verified private code release. This sandbox denied local `.git` index writes, so a matching local checkout HEAD is not claimed. Owner study/reproduction, genuine human annotation and applicable findings review remain separate manual responsibilities.
+
+## Phase 2 extension
+
+The [Phase 2 protocol](docs/PHASE2_PROTOCOL.md) adds controlled last-layer and low-rank adaptation, period-specific topic alignment, detector diagnostics and budget-aware update policies, historical-eligibility business backtests, independent verification and blinded local annotation. It preserves the existing application and Phase 1 evidence. New application views load actual local evidence or show an unavailable state.
+
+Run `python -m yelplens.phase2 all` to resume stages, `python -m yelplens.phase2 verify` to recompute critical checks, and `python -m yelplens.phase2 report` to rebuild owner-only reports. Original source/model prerequisites remain necessary. Model downloads and full BERTopic can be blocked in the offline environment; no substitute is presented as an executed additional encoder or full BERTopic. Human validation requires actual independent annotators.
+
+Empirical Phase 2 reports live under `docs/local/phase2`, with restricted evidence and figures under `research`. The owner completion report and private-release receipt live under `technical_handoff/local`. These paths are deliberately excluded from Git. This is a partial advanced extension when access or genuine human-validation requirements remain blocked, even if its executable code and tests pass.
