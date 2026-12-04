@@ -53,3 +53,17 @@ The [Phase 2 protocol](docs/PHASE2_PROTOCOL.md) adds controlled last-layer and l
 Run `python -m yelplens.phase2 all` to resume stages, `python -m yelplens.phase2 verify` to recompute critical checks, and `python -m yelplens.phase2 report` to rebuild owner-only reports. Original source/model prerequisites remain necessary. Model downloads and full BERTopic can be blocked in the offline environment; no substitute is presented as an executed additional encoder or full BERTopic. Human validation requires actual independent annotators.
 
 Original empirical Phase 2 reports live under `docs/local/phase2`, with original evidence and figures under `research`. Those working paths remain excluded from Git. Reviewed publication copies are provided in `portfolio/`, together with provenance and sanitization records. This is a partial advanced extension when model-access or genuine human-validation requirements remain blocked, even if its executable code and tests pass.
+
+## Phase 3 targeted extension
+
+The [Phase 3 methods](docs/PHASE3_METHODS.md) and [reconstruction guide](docs/PHASE3_RECONSTRUCTION.md) describe the separate CPU workflow for additional pinned contextual encoders, matched classifier heads, bounded final-block/LoRA adaptation, minority rating-proxy analysis, actual BERTopic, temporal topic alignment, selective prediction and targeted business sensitivities. The original implementation and evidence remain preserved. Earlier model-access limitations above describe the historical Phase 2 environment; successful setup and actual execution must be established from the separate local Phase 3 records.
+
+Launch the preserved app with its additional local evidence views using:
+
+```powershell
+.\.venv\Scripts\python.exe -m yelplens.phase3.dashboard --port 8502
+```
+
+The private Phase 3 release distributes permitted implementation, tests, prospective configuration and methodology/reconstruction instructions. New empirical evidence and executed outputs stay owner-local pending applicable sharing permission. Previously uploaded `portfolio/` entries are retained for a scope-specific rights review; their presence and earlier sanitization do not independently establish rights-holder permission. No evidence is deleted or history rewritten automatically. See the owner's local sharing audit for exact paths and proposed remediation.
+
+The [faculty methodology summary](docs/FACULTY_METHODOLOGY_SUMMARY_PHASE3.md) and [mathematical foundations guide](docs/PHASE3_MATHEMATICAL_FOUNDATIONS.md) support personal study. This extension is AI-assisted. Genuine human annotations, applicant contribution verification and applicable sharing clearance remain distinct owner responsibilities. Previously inspected cohorts are never relabeled untouched holdouts, and negative or inconclusive findings remain valid research evidence.

@@ -1,0 +1,23 @@
+status: prospective_before_new_confirmation_outcomes
+reason: specify operational details of the frozen Phase3 adaptation comparison
+maximum_length: 128
+prefix_storage_dtype: float16
+final_block_compute_dtype: float32
+pooling: follow each official model; E5 masked mean, BGE CLS
+primary_adaptation: partial final block versus matched frozen linear head
+secondary_adaptation: rank4 query/value LoRA
+training_sizes: [1000, 3000]
+seeds: [21, 42, 123]
+max_epochs: 3
+patience: 1
+partial_learning_rate: 0.00002
+lora_learning_rate: 0.0002
+batch_size: 8
+gradient_clip_norm: 1.0
+dropout: disabled to match the existing MiniLM controlled implementation
+initialization: identical C1 Logistic coefficients per family and nested sample
+epoch0: eligible for early stopping
+primary_reporting: paired seed means; seeds are not independent reviews
+MiniLM_reuse: preserve existing matched128 float16-prefix trials; do not relabel them as new fits
+frozen_encoder_benchmark: separate float32 upstream embeddings at128 tokens for all families
+new_cohort: below planned minimum; new-business evidence remains exploratory

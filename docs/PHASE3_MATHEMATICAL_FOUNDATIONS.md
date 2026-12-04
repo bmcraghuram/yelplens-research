@@ -1,0 +1,25 @@
+# Mathematical foundations and owner study checklist
+
+This is a methodology guide, not a claim of empirical success or independent applicant authorship.
+
+TF-IDF combines within-document token frequency with inverse corpus document frequency. Fit vocabulary and inverse frequencies on training data only. Logistic regression predicts a normalized exponential of linear class scores; linear SVMs optimize a margin objective and need a separately fitted probability calibration when probabilities are required. A small neural head adds a hidden nonlinear layer; a better head must be distinguished from a better encoder.
+
+Contextual sentence encoders transform token sequences into vectors. Attention uses `softmax(QKᵀ / sqrt(d))V` with padding masks. Mean pooling excludes padding; CLS pooling uses the designated token representation. Normalize embeddings where required by the model. Truncation changes available evidence and is an experimental setting. Frozen-prefix last-block training updates only a bounded part of the encoder. LoRA writes an update as `ΔW = BA` with low rank; count trainable parameters and verify that the intended matrices actually change.
+
+Cross-entropy is the negative log probability of the observed rating proxy. Class weighting changes training loss contributions. Focal loss multiplies cross-entropy by `(1-p_y)^gamma`. Balanced batches change training sampling; none changes population sentiment prevalence. Ordinal cumulative models estimate ordered rating events; crossing cumulative probabilities require a documented correction. Three-star ratings need not mean linguistically neutral sentiment.
+
+For each class, `F1 = 2TP / (2TP + FP + FN)`. Macro-F1 averages class scores equally. Balanced accuracy averages class recalls. Multiclass Brier score sums squared probability errors over classes; negative log likelihood measures assigned probability to observed labels. Expected calibration error depends on the chosen binning. Temperature scaling divides logits by a positive scalar fitted on calibration labels, separate from model selection and final evaluation.
+
+Selective prediction accepts a subset using a frozen confidence rule. Coverage is the accepted fraction; selective risk is error among accepted reviews. The risk-coverage curve is descriptive across cutoffs. A test-set cutoff chosen to achieve a risk target is not a valid prospective operating policy. Check accepted counts and risk for every sentiment class.
+
+LDA is a generative topic model with document-topic and topic-word distributions. NMF decomposes a nonnegative document-term matrix into nonnegative factors. BERTopic combines contextual vectors, UMAP, HDBSCAN and class-based TF-IDF. HDBSCAN can leave outliers rather than force every review into a cluster. Empty columns in a fixed shared vocabulary have no supported inverse term frequency and need explicit finite handling. Coherence, diversity, coverage and stability answer different questions; none proves human interpretability.
+
+Jensen-Shannon divergence compares probability distributions symmetrically. Embedding centroid distance summarizes a mean shift and can miss multimodal changes. Maximum mean discrepancy compares kernel mean embeddings; bounded subsampling controls quadratic cost. These are distributional measurements, not proof that the conditional sentiment function changed. Topic prevalence drift and within-topic representation drift also differ.
+
+Hungarian matching optimizes a one-to-one assignment over a similarity matrix. A rejection threshold permits unmatched topics; apparent splitting and merging require additional evidence. Shared vocabulary or embedding spaces make comparisons interpretable, but small samples and composition changes can still create false narratives.
+
+Restaurant-cluster bootstrap resamples restaurants with all their associated observations. Paired comparisons share each draw across models. Fixed seed results are averaged within a draw rather than stacked as independent reviews. Holm correction orders p values, multiplies by remaining family size, and enforces monotonic adjusted values. Conditional intervals do not include model-selection uncertainty. Few time blocks limit time-dependent uncertainty claims.
+
+Forecast features at origin t may use only information available then. The target must refer to explicit future calendar quarters, not the next observed row. Historical eligibility and future outcome availability are separate. Compare NLP features with strong historical-rating baselines and retain negative incremental value. A retrospective backtest does not establish deployed revenue or cost effects.
+
+Before interviews, the owner should derive macro-F1 from a confusion matrix; explain every split and leakage check; trace one cached embedding and model artifact; reproduce one paired interval; explain one rejected topic alignment; inspect an ambiguous review locally; reconstruct one forecast horizon; and state which work was historical team work, personally verified work and AI-assisted development.

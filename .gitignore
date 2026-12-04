@@ -2,6 +2,8 @@
 /Yelp JSON/
 /__MACOSX/
 /.venv/
+/.venv-phase3/
+/.pip-cache-phase3/
 /.cleanenv/
 /.wheelhouse/
 /data/
@@ -42,3 +44,5 @@ __pycache__/
 /scripts/update_status_docs.py
 /build/
 /dist/
+/.wheelhouse-phase3/
+/.cleanenv-phase3/

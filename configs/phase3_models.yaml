@@ -1,0 +1,27 @@
+minilm:
+  identifier: sentence-transformers/all-MiniLM-L6-v2
+  revision: 44eb4044493a3c34bc6d7faae1a71ec76665ebc6
+  license: apache-2.0
+  architecture: BERT
+  layers: 6
+  hidden_size: 384
+  pooling: attention_masked_mean
+  prefix: ''
+e5:
+  identifier: intfloat/e5-small-v2
+  revision: ffb93f3bd4047442299a41ebb6fa998a38507c52
+  license: mit
+  architecture: BERT
+  layers: 12
+  hidden_size: 384
+  pooling: attention_masked_mean
+  prefix: 'query: '
+bge:
+  identifier: BAAI/bge-small-en-v1.5
+  revision: 5c38ec7c405ec4b44b94cc5a9bb96e735b38267a
+  license: mit
+  architecture: BERT
+  layers: 12
+  hidden_size: 384
+  pooling: CLS
+  prefix: ''
