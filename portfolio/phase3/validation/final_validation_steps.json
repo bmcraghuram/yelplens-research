@@ -1,0 +1,35 @@
+{
+  "steps": [
+    {
+      "command": [
+        "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+        "-m",
+        "yelplens.phase3.final_verify"
+      ],
+      "returncode": 0
+    },
+    {
+      "command": [
+        "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+        "-m",
+        "yelplens.phase3.report"
+      ],
+      "returncode": 0
+    },
+    {
+      "command": [
+        "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+        "scripts/phase3_browser_validation.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "command": [
+        "<PROJECT_ROOT>\\.venv-phase3\\Scripts\\python.exe",
+        "scripts/phase3_notebook.py"
+      ],
+      "returncode": 0
+    }
+  ],
+  "status": "passed"
+}

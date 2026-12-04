@@ -1,0 +1,8 @@
+{
+  "utc": "2026-12-04T00:02:33.710720+00:00",
+  "protocol_sha256": "cbfb0801df53bad0ceab74c3ea1c8bcfd86cb73e597bec9e9b965e1097c4cca2",
+  "parent_release": "0e2fe53a5ae63ca4cc6b658c00bb6227ebaaca88",
+  "main_cohort_sha256": "f37a62112cd4e142478cc7334608b6a7d76b64277c5b5b435e4a294fa321df9f",
+  "phase2_confirmation_sha256": "fb715216553a12a6fca0528a91a76a38529ecd8470ef41e8c4eb003194220a88",
+  "phase3_evaluation_observed": false
+}

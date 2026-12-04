@@ -1,0 +1,23 @@
+{
+  "repository_url": "https://github.com/bmcraghuram/yelplens-research",
+  "branch": "main",
+  "parent_sha": "0e2fe53a5ae63ca4cc6b658c00bb6227ebaaca88",
+  "final_commit_sha": "70de9c3d013e35e9e3ba254e39a19dba3d2bbe97",
+  "tree_sha": "b7f8021de3272595ceaa80a68ab728f6719d0bdb",
+  "verified_private": true,
+  "remote_sha_verified": true,
+  "source_blobs_verified": 53,
+  "total_remote_files": 348,
+  "prior_files_retained": 297,
+  "prior_files_unchanged": 295,
+  "prior_source_updates": [
+    ".gitignore",
+    "README.md"
+  ],
+  "portfolio_files_unchanged": 191,
+  "force_push": false,
+  "git_history_rewritten": false,
+  "release_route": "Authorized GitHub connector; local HEAD remains unborn and local metadata unchanged",
+  "sharing": "No new empirical evidence, text, identifiers, weights, predictions, embeddings, figures or executed outputs uploaded",
+  "utc": "2026-12-04T02:38:16.252Z"
+}

@@ -74,7 +74,10 @@ def main():
             shutil.copytree(ROOT / 'tests', destination / 'tests', dirs_exist_ok=True)
             shutil.copytree(ROOT / 'configs', destination / 'configs', dirs_exist_ok=True)
             (destination / 'scripts').mkdir(exist_ok=True)
-            shutil.copyfile(ROOT / 'scripts/prepare_private_portfolio.py', destination / 'scripts/prepare_private_portfolio.py')
+            for name in ['prepare_private_portfolio.py', 'prepare_phase3_portfolio.py', 'export_phase3_publication.py']:
+                source = ROOT / 'scripts' / name
+                if source.exists():
+                    shutil.copyfile(source, destination / 'scripts' / name)
             run([python, '-m', 'pytest', 'tests', '-q', '--basetemp', destination / 'pytest_work', '--junitxml', ROOT / 'runs/phase3/clean_tests.xml'])
             code = "import yelplens,torch,numpy as np;from pathlib import Path;from yelplens.phase3.adaptation import Block;assert 'site-packages' in yelplens.__file__;x=torch.ones(1,2);assert float(x.sum())==2;print(yelplens.__file__)"
             run([python, '-c', code])

@@ -1,0 +1,19 @@
+{
+  "pilot_rows": 1450,
+  "pilot_training_rows": 1000,
+  "pilot_development_rows": 450,
+  "study_rows": 8932,
+  "study_segments": {
+    "previously_inspected_test": 3817,
+    "train": 3000,
+    "sealed_new_restaurants": 1065,
+    "calibration": 600,
+    "development": 450
+  },
+  "labels_in_feature_files": false,
+  "main_training_scope": "controlled3000 subset; full14819 encoding not executed without pilot justification",
+  "fingerprints": {
+    "pilot": "7fbbf86884ca22b0334694df32b191811a5146db1959c65acd3ba6325dfb4c66",
+    "study": "d7a8bdf66149c30cdf4bb2271d23a689b410565c009a17bca03717d99f5e78a5"
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "selected": {
+    "encoder": "e5",
+    "method": "mlp",
+    "mean_development_macro_f1": 0.808717622983591,
+    "models": [
+      "e5_mlp_3000_21",
+      "e5_mlp_3000_42",
+      "e5_mlp_3000_123"
+    ]
+  },
+  "candidates": [
+    {
+      "encoder": "minilm",
+      "method": "linear",
+      "mean_development_macro_f1": 0.6226895709654331,
+      "models": [
+        "minilm_linear_3000_21",
+        "minilm_linear_3000_42",
+        "minilm_linear_3000_123"
+      ]
+    },
+    {
+      "encoder": "minilm",
+      "method": "svm",
+      "mean_development_macro_f1": 0.6274794858563472,
+      "models": [
+        "minilm_svm_3000_21",
+        "minilm_svm_3000_42",
+        "minilm_svm_3000_123"
+      ]
+    },
+    {
+      "encoder": "minilm",
+      "method": "mlp",
+      "mean_development_macro_f1": 0.6615139081195763,
+      "models": [
+        "minilm_mlp_3000_21",
+        "minilm_mlp_3000_42",
+        "minilm_mlp_3000_123"
+      ]
+    },
+    {
+      "encoder": "minilm",
+      "method": "fusion",
+      "mean_development_macro_f1": 0.6575816543183017,
+      "models": [
+        "minilm_fusion_3000_21",
+        "minilm_fusion_3000_42",
+        "minilm_fusion_3000_123"
+      ]
+    },
+    {
+      "encoder": "e5",
+      "method": "linear",
+      "mean_development_macro_f1": 0.7546705017860683,
+      "models": [
+        "e5_linear_3000_21",
+        "e5_linear_3000_42",
+        "e5_linear_3000_123"
+      ]
+    },
+    {
+      "encoder": "e5",
+      "method": "svm",
+      "mean_development_macro_f1": 0.7638272635417124,
+      "models": [
+        "e5_svm_3000_21",
+        "e5_svm_3000_42",
+        "e5_svm_3000_123"
+      ]
+    },
+    {
+      "encoder": "e5",
+      "method": "mlp",
+      "mean_development_macro_f1": 0.808717622983591,
+      "models": [
+        "e5_mlp_3000_21",
+        "e5_mlp_3000_42",
+        "e5_mlp_3000_123"
+      ]
+    },
+    {
+      "encoder": "e5",
+      "method": "fusion",
+      "mean_development_macro_f1": 0.7708833990195135,
+      "models": [
+        "e5_fusion_3000_21",
+        "e5_fusion_3000_42",
+        "e5_fusion_3000_123"
+      ]
+    },
+    {
+      "encoder": "bge",
+      "method": "linear",
+      "mean_development_macro_f1": 0.748840794789348,
+      "models": [
+        "bge_linear_3000_21",
+        "bge_linear_3000_42",
+        "bge_linear_3000_123"
+      ]
+    },
+    {
+      "encoder": "bge",
+      "method": "svm",
+      "mean_development_macro_f1": 0.7546001250249095,
+      "models": [
+        "bge_svm_3000_21",
+        "bge_svm_3000_42",
+        "bge_svm_3000_123"
+      ]
+    },
+    {
+      "encoder": "bge",
+      "method": "mlp",
+      "mean_development_macro_f1": 0.7571851986017225,
+      "models": [
+        "bge_mlp_3000_21",
+        "bge_mlp_3000_42",
+        "bge_mlp_3000_123"
+      ]
+    },
+    {
+      "encoder": "bge",
+      "method": "fusion",
+      "mean_development_macro_f1": 0.7497436321363988,
+      "models": [
+        "bge_fusion_3000_21",
+        "bge_fusion_3000_42",
+        "bge_fusion_3000_123"
+      ]
+    }
+  ],
+  "selection": "2019 development only, before feature extraction/backtesting; no new confirmation outcomes",
+  "hyperparameters": "Reuse previously frozen Phase3 shrinkage20 and ridge settings; no new regression search"
+}

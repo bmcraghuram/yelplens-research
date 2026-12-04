@@ -1,0 +1,1373 @@
+{
+  "status": "passed",
+  "prior_files_unchanged": 287,
+  "prediction_metric_checks": [
+    {
+      "model": "ordinary_logistic_1000_21",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "ordinary_logistic_1000_21",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 5.551115123125783e-17,
+        "brier": 2.7755575615628914e-17
+      }
+    },
+    {
+      "model": "weighted_logistic_1000_21",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 1.1102230246251565e-16,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "weighted_logistic_1000_21",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 1.1102230246251565e-16,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "ordinary_mlp_1000_21",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 1.1102230246251565e-16,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "ordinary_mlp_1000_21",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "weighted_cross_entropy_1000_21",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "weighted_cross_entropy_1000_21",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "focal_loss_1000_21",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "focal_loss_1000_21",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "balanced_batches_1000_21",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 1.1102230246251565e-16,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "balanced_batches_1000_21",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "ordinal_logistic_1000_21",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "ordinal_logistic_1000_21",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 5.551115123125783e-17,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "lexical_contextual_fusion_1000_21",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "lexical_contextual_fusion_1000_21",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "ordinary_logistic_1000_42",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "ordinary_logistic_1000_42",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 5.551115123125783e-17,
+        "brier": 2.7755575615628914e-17
+      }
+    },
+    {
+      "model": "weighted_logistic_1000_42",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 1.1102230246251565e-16,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "weighted_logistic_1000_42",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 1.1102230246251565e-16,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "ordinary_mlp_1000_42",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 5.551115123125783e-17,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "ordinary_mlp_1000_42",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "weighted_cross_entropy_1000_42",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "weighted_cross_entropy_1000_42",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "focal_loss_1000_42",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 5.551115123125783e-17
+      }
+    },
+    {
+      "model": "focal_loss_1000_42",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "balanced_batches_1000_42",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 1.1102230246251565e-16,
+        "brier": 5.551115123125783e-17
+      }
+    },
+    {
+      "model": "balanced_batches_1000_42",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 1.1102230246251565e-16
+      }
+    },
+    {
+      "model": "ordinal_logistic_1000_42",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "ordinal_logistic_1000_42",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 5.551115123125783e-17,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "lexical_contextual_fusion_1000_42",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "lexical_contextual_fusion_1000_42",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "ordinary_logistic_1000_123",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "ordinary_logistic_1000_123",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 5.551115123125783e-17,
+        "brier": 2.7755575615628914e-17
+      }
+    },
+    {
+      "model": "weighted_logistic_1000_123",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 1.1102230246251565e-16,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "weighted_logistic_1000_123",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 1.1102230246251565e-16,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "ordinary_mlp_1000_123",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 2.7755575615628914e-17
+      }
+    },
+    {
+      "model": "ordinary_mlp_1000_123",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "weighted_cross_entropy_1000_123",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "weighted_cross_entropy_1000_123",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "focal_loss_1000_123",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 5.551115123125783e-17
+      }
+    },
+    {
+      "model": "focal_loss_1000_123",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "balanced_batches_1000_123",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 1.1102230246251565e-16,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "balanced_batches_1000_123",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "ordinal_logistic_1000_123",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "ordinal_logistic_1000_123",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 5.551115123125783e-17,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "lexical_contextual_fusion_1000_123",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "lexical_contextual_fusion_1000_123",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "ordinary_logistic_3000_21",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "ordinary_logistic_3000_21",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 5.551115123125783e-17,
+        "brier": 5.551115123125783e-17
+      }
+    },
+    {
+      "model": "weighted_logistic_3000_21",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "weighted_logistic_3000_21",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "ordinary_mlp_3000_21",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 5.551115123125783e-17,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "ordinary_mlp_3000_21",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "weighted_cross_entropy_3000_21",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 1.1102230246251565e-16,
+        "accuracy": 0.0,
+        "nll": 1.1102230246251565e-16,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "weighted_cross_entropy_3000_21",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 5.551115123125783e-17
+      }
+    },
+    {
+      "model": "focal_loss_3000_21",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 1.1102230246251565e-16,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "focal_loss_3000_21",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "balanced_batches_3000_21",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "balanced_batches_3000_21",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "ordinal_logistic_3000_21",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 1.1102230246251565e-16,
+        "accuracy": 0.0,
+        "nll": 6.106226635438361e-16,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "ordinal_logistic_3000_21",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 1.1102230246251565e-16,
+        "brier": 2.7755575615628914e-17
+      }
+    },
+    {
+      "model": "lexical_contextual_fusion_3000_21",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 5.551115123125783e-17
+      }
+    },
+    {
+      "model": "lexical_contextual_fusion_3000_21",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 1.1102230246251565e-16,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "ordinary_logistic_3000_42",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "ordinary_logistic_3000_42",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 5.551115123125783e-17,
+        "brier": 5.551115123125783e-17
+      }
+    },
+    {
+      "model": "weighted_logistic_3000_42",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "weighted_logistic_3000_42",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "ordinary_mlp_3000_42",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 5.551115123125783e-17
+      }
+    },
+    {
+      "model": "ordinary_mlp_3000_42",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 5.551115123125783e-17,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "weighted_cross_entropy_3000_42",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "weighted_cross_entropy_3000_42",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "focal_loss_3000_42",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "focal_loss_3000_42",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 5.551115123125783e-17,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "balanced_batches_3000_42",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 5.551115123125783e-17
+      }
+    },
+    {
+      "model": "balanced_batches_3000_42",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "ordinal_logistic_3000_42",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 1.1102230246251565e-16,
+        "accuracy": 0.0,
+        "nll": 6.106226635438361e-16,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "ordinal_logistic_3000_42",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 1.1102230246251565e-16,
+        "brier": 2.7755575615628914e-17
+      }
+    },
+    {
+      "model": "lexical_contextual_fusion_3000_42",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 5.551115123125783e-17
+      }
+    },
+    {
+      "model": "lexical_contextual_fusion_3000_42",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 1.1102230246251565e-16,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "ordinary_logistic_3000_123",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "ordinary_logistic_3000_123",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 5.551115123125783e-17,
+        "brier": 5.551115123125783e-17
+      }
+    },
+    {
+      "model": "weighted_logistic_3000_123",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "weighted_logistic_3000_123",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "ordinary_mlp_3000_123",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "ordinary_mlp_3000_123",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 2.7755575615628914e-17
+      }
+    },
+    {
+      "model": "weighted_cross_entropy_3000_123",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "weighted_cross_entropy_3000_123",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "focal_loss_3000_123",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 5.551115123125783e-17,
+        "brier": 2.7755575615628914e-17
+      }
+    },
+    {
+      "model": "focal_loss_3000_123",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 2.7755575615628914e-17
+      }
+    },
+    {
+      "model": "balanced_batches_3000_123",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 5.551115123125783e-17
+      }
+    },
+    {
+      "model": "balanced_batches_3000_123",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 1.1102230246251565e-16,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 2.7755575615628914e-17
+      }
+    },
+    {
+      "model": "ordinal_logistic_3000_123",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 1.1102230246251565e-16,
+        "accuracy": 0.0,
+        "nll": 6.106226635438361e-16,
+        "brier": 0.0
+      }
+    },
+    {
+      "model": "ordinal_logistic_3000_123",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 1.1102230246251565e-16,
+        "brier": 2.7755575615628914e-17
+      }
+    },
+    {
+      "model": "lexical_contextual_fusion_3000_123",
+      "group": "temporal_seen_restaurant",
+      "n": 3003,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 0.0,
+        "brier": 5.551115123125783e-17
+      }
+    },
+    {
+      "model": "lexical_contextual_fusion_3000_123",
+      "group": "unseen_restaurant",
+      "n": 814,
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "accuracy": 0.0,
+        "nll": 1.1102230246251565e-16,
+        "brier": 0.0
+      }
+    }
+  ],
+  "independent_seed_aware_intervals": [
+    {
+      "group": "temporal_seen_restaurant",
+      "baseline": "ordinary_logistic",
+      "macro_ci95": [
+        0.031124607448824823,
+        0.061676804948311625
+      ],
+      "class_ci95": [
+        [
+          -0.012106340728280415,
+          0.0045913451861024045
+        ],
+        [
+          0.09891957085031862,
+          0.18270744170527697
+        ],
+        [
+          -0.002220242037008239,
+          0.0068762924483938385
+        ]
+      ]
+    },
+    {
+      "group": "temporal_seen_restaurant",
+      "baseline": "ordinary_mlp",
+      "macro_ci95": [
+        -0.003191635513059376,
+        0.012368214102105441
+      ],
+      "class_ci95": [
+        [
+          -0.011049075238365931,
+          0.0015939297666498092
+        ],
+        [
+          0.0016223715943390635,
+          0.044245560104316725
+        ],
+        [
+          -0.006356614152573894,
+          -0.0019349191454656953
+        ]
+      ]
+    },
+    {
+      "group": "unseen_restaurant",
+      "baseline": "ordinary_logistic",
+      "macro_ci95": [
+        0.02974889861299973,
+        0.0912358466514634
+      ],
+      "class_ci95": [
+        [
+          -0.017339151489400316,
+          0.015904377866624488
+        ],
+        [
+          0.09532512642918102,
+          0.2654918306826324
+        ],
+        [
+          -0.005071282873505617,
+          0.007174734190157479
+        ]
+      ]
+    },
+    {
+      "group": "unseen_restaurant",
+      "baseline": "ordinary_mlp",
+      "macro_ci95": [
+        -0.01575349967233666,
+        0.03121164570309496
+      ],
+      "class_ci95": [
+        [
+          -0.013785986288346505,
+          0.01281850567817824
+        ],
+        [
+          -0.03906701451243255,
+          0.08853779548317792
+        ],
+        [
+          -0.005802711115127162,
+          0.003326721527231215
+        ]
+      ]
+    }
+  ],
+  "independent_business_intervals": [
+    {
+      "horizon": 1,
+      "support": 3,
+      "model": "sentiment_s5",
+      "ci95": [
+        -0.002364682130996818,
+        0.0014937600477005326
+      ]
+    },
+    {
+      "horizon": 1,
+      "support": 3,
+      "model": "sentiment_s20",
+      "ci95": [
+        -0.0020257439884926775,
+        0.0012486087143045916
+      ]
+    },
+    {
+      "horizon": 1,
+      "support": 3,
+      "model": "topic_negative",
+      "ci95": [
+        -0.0012949961299083127,
+        0.003935656415498537
+      ]
+    },
+    {
+      "horizon": 1,
+      "support": 3,
+      "model": "compact_nlp",
+      "ci95": [
+        -0.0020099817478783795,
+        0.004040203995870119
+      ]
+    },
+    {
+      "horizon": 1,
+      "support": 5,
+      "model": "sentiment_s5",
+      "ci95": [
+        -0.0014750315747545039,
+        0.003050670415220623
+      ]
+    },
+    {
+      "horizon": 1,
+      "support": 5,
+      "model": "sentiment_s20",
+      "ci95": [
+        -0.0011339092836999314,
+        0.0021100926866404746
+      ]
+    },
+    {
+      "horizon": 1,
+      "support": 5,
+      "model": "topic_negative",
+      "ci95": [
+        -0.0021450322247840293,
+        0.003743461909793723
+      ]
+    },
+    {
+      "horizon": 1,
+      "support": 5,
+      "model": "compact_nlp",
+      "ci95": [
+        -0.0028995577898751784,
+        0.004467941312182257
+      ]
+    },
+    {
+      "horizon": 1,
+      "support": 10,
+      "model": "sentiment_s5",
+      "ci95": [
+        -0.0036406083912232908,
+        0.003748246460611887
+      ]
+    },
+    {
+      "horizon": 1,
+      "support": 10,
+      "model": "sentiment_s20",
+      "ci95": [
+        -0.002966424208821777,
+        0.0017128967570461669
+      ]
+    },
+    {
+      "horizon": 1,
+      "support": 10,
+      "model": "topic_negative",
+      "ci95": [
+        -0.0019326264965987556,
+        0.0036656619494134924
+      ]
+    },
+    {
+      "horizon": 1,
+      "support": 10,
+      "model": "compact_nlp",
+      "ci95": [
+        -0.002905555502967693,
+        0.003985045468547166
+      ]
+    },
+    {
+      "horizon": 2,
+      "support": 3,
+      "model": "sentiment_s5",
+      "ci95": [
+        -0.0016784815794662832,
+        0.0005003319058879514
+      ]
+    },
+    {
+      "horizon": 2,
+      "support": 3,
+      "model": "sentiment_s20",
+      "ci95": [
+        -0.0016020266870145753,
+        0.0003335384117824086
+      ]
+    },
+    {
+      "horizon": 2,
+      "support": 3,
+      "model": "topic_negative",
+      "ci95": [
+        -0.0029101182826280696,
+        0.0015237935856401827
+      ]
+    },
+    {
+      "horizon": 2,
+      "support": 3,
+      "model": "compact_nlp",
+      "ci95": [
+        -0.003573941257397177,
+        0.0013152511592351161
+      ]
+    },
+    {
+      "horizon": 2,
+      "support": 5,
+      "model": "sentiment_s5",
+      "ci95": [
+        -0.0006609614160547033,
+        0.0020501614268723847
+      ]
+    },
+    {
+      "horizon": 2,
+      "support": 5,
+      "model": "sentiment_s20",
+      "ci95": [
+        -0.0007822348517130888,
+        0.0016186952721695311
+      ]
+    },
+    {
+      "horizon": 2,
+      "support": 5,
+      "model": "topic_negative",
+      "ci95": [
+        -0.007203683106594973,
+        -0.0013934537280083617
+      ]
+    },
+    {
+      "horizon": 2,
+      "support": 5,
+      "model": "compact_nlp",
+      "ci95": [
+        -0.007347556181726235,
+        -0.0010295482685538742
+      ]
+    },
+    {
+      "horizon": 2,
+      "support": 10,
+      "model": "sentiment_s5",
+      "ci95": [
+        -0.007721907672899763,
+        0.005182435836182314
+      ]
+    },
+    {
+      "horizon": 2,
+      "support": 10,
+      "model": "sentiment_s20",
+      "ci95": [
+        -0.0058377182913518415,
+        0.00334473173467447
+      ]
+    },
+    {
+      "horizon": 2,
+      "support": 10,
+      "model": "topic_negative",
+      "ci95": [
+        -0.006316172140709492,
+        0.003281968045273731
+      ]
+    },
+    {
+      "horizon": 2,
+      "support": 10,
+      "model": "compact_nlp",
+      "ci95": [
+        -0.009976925894411424,
+        0.0017142685331192219
+      ]
+    }
+  ],
+  "new_confirmation_features_verified": 1065,
+  "new_confirmation_labels_deserialized": false,
+  "limitations": "Near-duplicate screening is approximate and not an exhaustive semantic-duplicate guarantee. Labels remain sealed. Main-era evaluations are retrospective; no new confirmatory success declared."
+}

@@ -1,0 +1,91 @@
+{
+  "utc": "2026-12-04T00:02:44.873325+00:00",
+  "python": "3.14.8 (tags/v3.14.8:8e6e75d, Sep 30 2026, 18:19:33) [MSC v.1944 64 bit (AMD64)]",
+  "architecture": "AMD64",
+  "logical_cores": 8,
+  "available_ram_gib": 5.845703125,
+  "free_disk_gib": 192.39277267456055,
+  "threads": 2,
+  "process_memory_budget_gib": 3,
+  "imports": [
+    {
+      "module": "torch",
+      "import": "ok",
+      "version": "2.15.0+cpu"
+    },
+    {
+      "module": "transformers",
+      "import": "failed",
+      "error": "ModuleNotFoundError(\"No module named 'transformers'\")"
+    },
+    {
+      "module": "sentence_transformers",
+      "import": "failed",
+      "error": "ModuleNotFoundError(\"No module named 'sentence_transformers'\")"
+    },
+    {
+      "module": "bertopic",
+      "import": "failed",
+      "error": "ModuleNotFoundError(\"No module named 'bertopic'\")"
+    },
+    {
+      "module": "umap",
+      "import": "failed",
+      "error": "ModuleNotFoundError(\"No module named 'umap'\")"
+    },
+    {
+      "module": "hdbscan",
+      "import": "failed",
+      "error": "ModuleNotFoundError(\"No module named 'hdbscan'\")"
+    },
+    {
+      "module": "sklearn",
+      "import": "ok",
+      "version": "1.9.1"
+    },
+    {
+      "module": "scipy",
+      "import": "ok",
+      "version": "1.18.1"
+    },
+    {
+      "module": "pyarrow",
+      "import": "ok",
+      "version": "25.0.1"
+    },
+    {
+      "module": "pandas",
+      "import": "ok",
+      "version": "3.1.2"
+    }
+  ],
+  "network": [
+    {
+      "host": "huggingface.co",
+      "dns": "resolved",
+      "addresses": 12,
+      "tcp": "blocked",
+      "error": "PermissionError(13, 'An attempt was made to access a socket in a way forbidden by its access permissions', None, 10013, None)"
+    },
+    {
+      "host": "pypi.org",
+      "dns": "resolved",
+      "addresses": 8,
+      "tcp": "blocked",
+      "error": "PermissionError(13, 'An attempt was made to access a socket in a way forbidden by its access permissions', None, 10013, None)"
+    },
+    {
+      "host": "download.pytorch.org",
+      "dns": "resolved",
+      "addresses": 12,
+      "tcp": "blocked",
+      "error": "PermissionError(13, 'An attempt was made to access a socket in a way forbidden by its access permissions', None, 10013, None)"
+    }
+  ],
+  "proxy_variables_present": [],
+  "tls_verification": "not disabled; socket creation failure precedes TLS handshake",
+  "escalation": "Managed approval policy sandbox_approval=false rejected targeted E5 network test; no security control bypassed",
+  "python311_directory": "exists but python.exe absent; py launcher reports no installations",
+  "usable_python312": "not found in standard local Python installation directory",
+  "minimal_actual_computations": "torch/scipy/sklearn/pyarrow/pandas passed using software fixtures; missing optional modules not counted as passed"
+}

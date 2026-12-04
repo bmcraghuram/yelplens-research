@@ -1,0 +1,1441 @@
+{
+  "parent_release": "0e2fe53a5ae63ca4cc6b658c00bb6227ebaaca88",
+  "files": [
+    {
+      "path": "configs\\main.yaml",
+      "bytes": 101,
+      "sha256": "dd390b2ad770bdbafdab3b0d8ae6071edd74c8145a93ff2adb626910ee07eaca"
+    },
+    {
+      "path": "configs\\phase2.yaml",
+      "bytes": 2062,
+      "sha256": "df740d5fe98645384287708e174f6d34f7ed34e73f02a67c528f192a5dd8270e"
+    },
+    {
+      "path": "configs\\phase2_development_amendment.yaml",
+      "bytes": 541,
+      "sha256": "f4d8925beffcf51d08b333eda7019e76ec48b810f91406aa558fc530276e688f"
+    },
+    {
+      "path": "configs\\pilot.yaml",
+      "bytes": 101,
+      "sha256": "840f0f2a1c12eaac9459a06798a83c4cff5198ae697eb0b2fbb238523cca0bab"
+    },
+    {
+      "path": "configs\\research_protocol.yaml",
+      "bytes": 1020,
+      "sha256": "1804092575df1cc5ea998a97d15ac4db507a2697edb811113d68ddc63d726b25"
+    },
+    {
+      "path": "configs\\source_files.json",
+      "bytes": 826,
+      "sha256": "d33598e5214dbee7f9f675778b6cd81d192d87b0dc0c67abfcf6c3af8d15f4e6"
+    },
+    {
+      "path": "models\\main\\char_logistic.joblib",
+      "bytes": 731658,
+      "sha256": "4f794afc136e3c62d64a40d6bd336a44c2a43dd54467b565481c0b0433d5c7ac"
+    },
+    {
+      "path": "models\\main\\char_vectorizer.joblib",
+      "bytes": 909515,
+      "sha256": "4bf509dd7ad2cd84c91d2ef8a300af8d95e36ee966ddb9a1e1a9daed486a1e7c"
+    },
+    {
+      "path": "models\\main\\contextual_logistic.joblib",
+      "bytes": 376272,
+      "sha256": "c7ae8748b2d2171a24b071b56fda582ce0bb2d6e369b4d00cbaa68eae8afef86"
+    },
+    {
+      "path": "models\\main\\contextual_mlp.joblib",
+      "bytes": 777497,
+      "sha256": "3c031a5c1b752531aa6032ec1d19a705d82e04ef6e5bde05664e41ecdeadeeb8"
+    },
+    {
+      "path": "models\\main\\contextual_svm.joblib",
+      "bytes": 381321,
+      "sha256": "02f0807432e7ff9fe22d5bf3ad7cbb9c0b5419ef394082c9fd931d5ac4093e3d"
+    },
+    {
+      "path": "models\\main\\fusion_logistic.joblib",
+      "bytes": 616268,
+      "sha256": "f86ae932081830339e5feb55d8635d8d279eccb5990b8a24fe0e28fba0ba43fb"
+    },
+    {
+      "path": "models\\main\\topics_contextual_ctfidf.joblib",
+      "bytes": 675746,
+      "sha256": "9113d7787fd105f6c06bd1105e5345943e745ce0d42f334059fc71483c551ef3"
+    },
+    {
+      "path": "models\\main\\topics_lda.joblib",
+      "bytes": 1377442,
+      "sha256": "faa3cfe937335ad0ee61519e522b37f9ce2365726328e34765983c769fe33c9e"
+    },
+    {
+      "path": "models\\main\\topics_nmf.joblib",
+      "bytes": 987810,
+      "sha256": "e820789967b95beb607741281a2260b6c9a36d8d24f537cedc89fe8fa5b79eed"
+    },
+    {
+      "path": "models\\main\\word_logistic.joblib",
+      "bytes": 611658,
+      "sha256": "fc1a6de4733513c25998123ca25d45128208cc2eb08fce869de34a022db8a8ad"
+    },
+    {
+      "path": "models\\main\\word_nb.joblib",
+      "bytes": 1331590,
+      "sha256": "664b57a6d70cca531d5308d763222067168b7aa90fc7068b5ca3cc738d1a75b7"
+    },
+    {
+      "path": "models\\main\\word_svm.joblib",
+      "bytes": 852099,
+      "sha256": "a0eed307b68d60b3ee24afa2ad5ee6daac6398942b2b161567b6ea050e168cb9"
+    },
+    {
+      "path": "models\\main\\word_vectorizer.joblib",
+      "bytes": 696259,
+      "sha256": "eeb8dfb326ba1fd700217cd6c7a425eec1007db0d8e5b90abe6da11e978080d9"
+    },
+    {
+      "path": "models\\phase2\\business_contextual_sentiment.joblib",
+      "bytes": 2088,
+      "sha256": "99d31916945329483c4ed27242869631350e51124fc0b8a6c186aad79c7c808a"
+    },
+    {
+      "path": "models\\phase2\\business_history.joblib",
+      "bytes": 1969,
+      "sha256": "f532bf43004b5dc11aaea562d3aa4a5d2b2294811f94223767ca363856f35daa"
+    },
+    {
+      "path": "models\\phase2\\business_nlp_drift.joblib",
+      "bytes": 2689,
+      "sha256": "40fe410c0836915fa51a064567d6b31c31aabbd73b7d7515e1ee8e6a23cf27fe"
+    },
+    {
+      "path": "models\\phase2\\business_nlp_uncertainty.joblib",
+      "bytes": 2577,
+      "sha256": "2e9b49b2750021f3fec87faed4127be0feb2c93ec3b1021e35dd8a71ea2ad764"
+    },
+    {
+      "path": "models\\phase2\\business_topics.joblib",
+      "bytes": 2369,
+      "sha256": "c4b168ca90d1cc2cf2f57f570daeaa8f93e4c097062f6cd3e0de487568cb1670"
+    },
+    {
+      "path": "models\\phase2\\controlled\\frozen_torch_1000_123.pt",
+      "bytes": 6741,
+      "sha256": "582e951b41a8f81530bee2a92e6b181250e2ba4eb94362d208d7b13ae6753380"
+    },
+    {
+      "path": "models\\phase2\\controlled\\frozen_torch_1000_21.pt",
+      "bytes": 6733,
+      "sha256": "51ff998e24eab5828a788fa5c7fb962cd8261e2c352a5e6b32b1ef4567baff66"
+    },
+    {
+      "path": "models\\phase2\\controlled\\frozen_torch_1000_42.pt",
+      "bytes": 6733,
+      "sha256": "262e706e61801ae9b04a4224ddd6d4ef1bc933ae6ae16b2df80065dcd7de3186"
+    },
+    {
+      "path": "models\\phase2\\controlled\\frozen_torch_3000_123.pt",
+      "bytes": 6741,
+      "sha256": "dd7f8e15f438a032f34dd0110d39c282fd39e288225909d6891194a7b551fbe6"
+    },
+    {
+      "path": "models\\phase2\\controlled\\frozen_torch_3000_21.pt",
+      "bytes": 6733,
+      "sha256": "f253f8cd1aecf73c3b0c1148c1f2552d978a0829d6691e25e790ff6e733e6f06"
+    },
+    {
+      "path": "models\\phase2\\controlled\\frozen_torch_3000_42.pt",
+      "bytes": 6733,
+      "sha256": "8505031e59be86cc0e34baf808e157abf8103b034d962ace48599b5995760d52"
+    },
+    {
+      "path": "models\\phase2\\controlled\\linear_1000_123.joblib",
+      "bytes": 5507,
+      "sha256": "24a2366359d5fe3bd4f846485988e90b121d0a7324f160dd3e6a92452cab4e92"
+    },
+    {
+      "path": "models\\phase2\\controlled\\linear_1000_21.joblib",
+      "bytes": 5507,
+      "sha256": "add240ca3b2c39740cd4bd877769c8c21c968a811d1a964fa33cafafc371ab1f"
+    },
+    {
+      "path": "models\\phase2\\controlled\\linear_1000_42.joblib",
+      "bytes": 5507,
+      "sha256": "3e997397915c81478053d76aa404a65ccf715ab954814dbafe2c049799580703"
+    },
+    {
+      "path": "models\\phase2\\controlled\\linear_3000_123.joblib",
+      "bytes": 5507,
+      "sha256": "87f231221ffa6d4432bbb190e2ff8f6ca235493abf965265051cbad45463a52b"
+    },
+    {
+      "path": "models\\phase2\\controlled\\linear_3000_21.joblib",
+      "bytes": 5507,
+      "sha256": "7587fcf2dcd86bb8986730d2ddae311c57fc6a91b9ae7b38b1451d87cd580285"
+    },
+    {
+      "path": "models\\phase2\\controlled\\linear_3000_42.joblib",
+      "bytes": 5507,
+      "sha256": "a23e3448283c179283c7143009f3b97dd66bad47862f56309f5c15b0a6b4b695"
+    },
+    {
+      "path": "models\\phase2\\controlled\\lora_1000_123.pt",
+      "bytes": 32285,
+      "sha256": "086bf2b2e1c221126159a4929796295226e8c9428d801daabded926cb388e53a"
+    },
+    {
+      "path": "models\\phase2\\controlled\\lora_1000_21.pt",
+      "bytes": 32273,
+      "sha256": "96009ee8d9a2070644bcbec71af9ccd4b7ba846afef0ad36492c796ea553ccad"
+    },
+    {
+      "path": "models\\phase2\\controlled\\lora_1000_42.pt",
+      "bytes": 32273,
+      "sha256": "37e8148947e029c293dbd5857759b9a79181507e4b3cec93c1000b18944e60fb"
+    },
+    {
+      "path": "models\\phase2\\controlled\\lora_3000_123.pt",
+      "bytes": 32285,
+      "sha256": "7efeac8f312eb4846be1e8dd03831100fdd41935dff182bba0c8a288c1215f60"
+    },
+    {
+      "path": "models\\phase2\\controlled\\lora_3000_21.pt",
+      "bytes": 32273,
+      "sha256": "15ab227fdd24550a54ebf51b39e632371d0ddf539df2e86236c2d3987c8995db"
+    },
+    {
+      "path": "models\\phase2\\controlled\\lora_3000_42.pt",
+      "bytes": 32273,
+      "sha256": "ff7977351ec9e54dbe748de86e3e08a63a9c9bc41a7c8b7bf1ed473721bff9f4"
+    },
+    {
+      "path": "models\\phase2\\controlled\\mlp_1000_123.joblib",
+      "bytes": 406716,
+      "sha256": "a660571e6bdb4089935442254f81e29726599fa6ccc0a045537887e5d7f048d3"
+    },
+    {
+      "path": "models\\phase2\\controlled\\mlp_1000_21.joblib",
+      "bytes": 406716,
+      "sha256": "d86e7e3ec848f78a91530a8fd4e61e27fed011fb7fbbbf1d42e5baccb4516a53"
+    },
+    {
+      "path": "models\\phase2\\controlled\\mlp_1000_42.joblib",
+      "bytes": 406716,
+      "sha256": "85a33a4bb4177d2e0f8fa6214ec677879c15929c246ae3c91f2e74d412274ea3"
+    },
+    {
+      "path": "models\\phase2\\controlled\\mlp_3000_123.joblib",
+      "bytes": 406716,
+      "sha256": "5e5de348c122f33a2afcf23abf54bb83e6179e683e3490fc841fba4d549689de"
+    },
+    {
+      "path": "models\\phase2\\controlled\\mlp_3000_21.joblib",
+      "bytes": 406716,
+      "sha256": "8bdeee9d7035346c69cc39b82309db5aa3449e396c9fdd6c831df3919f48d2e6"
+    },
+    {
+      "path": "models\\phase2\\controlled\\mlp_3000_42.joblib",
+      "bytes": 406716,
+      "sha256": "548aeaebece245d49cc9bc67e4967adbcd8a9862f4996d3db0bcb5a2a2a7bbab"
+    },
+    {
+      "path": "models\\phase2\\controlled\\partial_1000_123.pt",
+      "bytes": 7109253,
+      "sha256": "34855fda51d1a851a91b8e331cd9cf74817a185cdd6336692d859d42be5b5821"
+    },
+    {
+      "path": "models\\phase2\\controlled\\partial_1000_21.pt",
+      "bytes": 7109229,
+      "sha256": "fc3a007a7009a0a6c5ab4b901534d164b4b640420c0cf598e9eb46ddaa409fda"
+    },
+    {
+      "path": "models\\phase2\\controlled\\partial_1000_42.pt",
+      "bytes": 7109229,
+      "sha256": "016d04f125eb8acb3b07b8138546ee530b6914a1fb828f56d4e976c3295650ef"
+    },
+    {
+      "path": "models\\phase2\\controlled\\partial_3000_123.pt",
+      "bytes": 7109253,
+      "sha256": "eb6c58960bdb70d1b0e74be8118d239f48573093c07a6453a10ca1cd945c9aef"
+    },
+    {
+      "path": "models\\phase2\\controlled\\partial_3000_21.pt",
+      "bytes": 7109229,
+      "sha256": "5a028d9c83aff3ffa090dfd3c24cfeff3b19c7ff2c53922dd4b9da96ba8d137c"
+    },
+    {
+      "path": "models\\phase2\\controlled\\partial_3000_42.pt",
+      "bytes": 7109229,
+      "sha256": "e5bf1e9288eafa8b27bb071852a1b0f6590a317bcc88fdf5760db018cda7dc94"
+    },
+    {
+      "path": "models\\phase2\\controlled\\svm_1000_123.joblib",
+      "bytes": 9979,
+      "sha256": "5a4561bfb277f4fd29d004aa4a61db51fa82a2db1b72018f5c4c457687e28a1d"
+    },
+    {
+      "path": "models\\phase2\\controlled\\svm_1000_21.joblib",
+      "bytes": 9979,
+      "sha256": "35aa5aef18b0883cbc98640f5959a88e1b7797fd204cf81f22ece65d6074bc8c"
+    },
+    {
+      "path": "models\\phase2\\controlled\\svm_1000_42.joblib",
+      "bytes": 9979,
+      "sha256": "743e4fa304fdcdc00920c95792ee65fde7a035831dc3aed4c5c8d57036acc22e"
+    },
+    {
+      "path": "models\\phase2\\controlled\\svm_3000_123.joblib",
+      "bytes": 9979,
+      "sha256": "6c90de6825c3554077f7141e3074d03a63ff5cba55bd1dee7e13a83a659b5700"
+    },
+    {
+      "path": "models\\phase2\\controlled\\svm_3000_21.joblib",
+      "bytes": 9979,
+      "sha256": "b2b34f356a7ead5f1ec91b3332a0e0176029e9865042b5ee890a3dd051e34342"
+    },
+    {
+      "path": "models\\phase2\\controlled\\svm_3000_42.joblib",
+      "bytes": 9979,
+      "sha256": "5b4ed4b7d77db67c0c11c8978b2a3f2840b2329c36eead8e6f840f73f83ab2ab"
+    },
+    {
+      "path": "models\\phase2\\linear_1000_123.joblib",
+      "bytes": 5507,
+      "sha256": "24a2366359d5fe3bd4f846485988e90b121d0a7324f160dd3e6a92452cab4e92"
+    },
+    {
+      "path": "models\\phase2\\linear_1000_21.joblib",
+      "bytes": 5507,
+      "sha256": "add240ca3b2c39740cd4bd877769c8c21c968a811d1a964fa33cafafc371ab1f"
+    },
+    {
+      "path": "models\\phase2\\linear_1000_42.joblib",
+      "bytes": 5507,
+      "sha256": "3e997397915c81478053d76aa404a65ccf715ab954814dbafe2c049799580703"
+    },
+    {
+      "path": "models\\phase2\\lora_1000_21.pt",
+      "bytes": 32273,
+      "sha256": "4dbcb06106b846cae5820ddcf2be8ee552291acff2abc3998697754230921b9e"
+    },
+    {
+      "path": "models\\phase2\\lora_1000_42.pt",
+      "bytes": 32273,
+      "sha256": "d4ff7979d9a5cbaa80e21a7bfcc1957f3afcad6b58453840459cf1688a6def7a"
+    },
+    {
+      "path": "models\\phase2\\mlp_1000_123.joblib",
+      "bytes": 406716,
+      "sha256": "a660571e6bdb4089935442254f81e29726599fa6ccc0a045537887e5d7f048d3"
+    },
+    {
+      "path": "models\\phase2\\mlp_1000_21.joblib",
+      "bytes": 406716,
+      "sha256": "d86e7e3ec848f78a91530a8fd4e61e27fed011fb7fbbbf1d42e5baccb4516a53"
+    },
+    {
+      "path": "models\\phase2\\mlp_1000_42.joblib",
+      "bytes": 406716,
+      "sha256": "85a33a4bb4177d2e0f8fa6214ec677879c15929c246ae3c91f2e74d412274ea3"
+    },
+    {
+      "path": "models\\phase2\\partial_1000_123.pt",
+      "bytes": 7109253,
+      "sha256": "67765c23e0b58907c82cbc5f6f18ffa3be65f9b79997ebad119f0a3a6af72770"
+    },
+    {
+      "path": "models\\phase2\\partial_1000_21.pt",
+      "bytes": 7109229,
+      "sha256": "9bbe43e06d64d6c6bcfc152dd18818a3330239df1db3baf02c5f2c2ff146dfaa"
+    },
+    {
+      "path": "models\\phase2\\partial_1000_42.pt",
+      "bytes": 7109229,
+      "sha256": "403cc44939ebe7181ad259d6b8438a6c45cde9bbed489915c2ce9a5feb2130ed"
+    },
+    {
+      "path": "models\\phase2\\svm_1000_123.joblib",
+      "bytes": 9979,
+      "sha256": "5a4561bfb277f4fd29d004aa4a61db51fa82a2db1b72018f5c4c457687e28a1d"
+    },
+    {
+      "path": "models\\phase2\\svm_1000_21.joblib",
+      "bytes": 9979,
+      "sha256": "35aa5aef18b0883cbc98640f5959a88e1b7797fd204cf81f22ece65d6074bc8c"
+    },
+    {
+      "path": "models\\phase2\\svm_1000_42.joblib",
+      "bytes": 9979,
+      "sha256": "743e4fa304fdcdc00920c95792ee65fde7a035831dc3aed4c5c8d57036acc22e"
+    },
+    {
+      "path": "models\\pilot\\char_logistic.joblib",
+      "bytes": 313105,
+      "sha256": "42760c5c16fe1f0dc4ef8e64acfca1df74157e0f553173bbd3dab83160b5d0a7"
+    },
+    {
+      "path": "models\\pilot\\char_vectorizer.joblib",
+      "bytes": 713875,
+      "sha256": "e5721898d39ffd8a84b870fd5f363cc2ba2bf7054228e816ea639f335063700d"
+    },
+    {
+      "path": "models\\pilot\\contextual_logistic.joblib",
+      "bytes": 34951,
+      "sha256": "f33f34b3605dd83cbc36d148afe8451a36382a84a970a88a9874d628073be789"
+    },
+    {
+      "path": "models\\pilot\\contextual_mlp.joblib",
+      "bytes": 436176,
+      "sha256": "13ce40269f9168d2a97da738385cd1d416db16aa5093a5e2c9163f255f0d9079"
+    },
+    {
+      "path": "models\\pilot\\contextual_svm.joblib",
+      "bytes": 40000,
+      "sha256": "44241bcb405f6ad3752f7c101914e37e67ddc42cd4b113455ecb07aeae369e3f"
+    },
+    {
+      "path": "models\\pilot\\fusion_logistic.joblib",
+      "bytes": 223939,
+      "sha256": "2fe11a6a21a2fa00c8bb8e64a798ca1863b89ea48a44d47fe308f349d96b2abc"
+    },
+    {
+      "path": "models\\pilot\\topics_contextual_ctfidf.joblib",
+      "bytes": 265762,
+      "sha256": "194e04b40f0a7ac29b91fe826a5f7d6f1884408108b1399b31584bf50189bd30"
+    },
+    {
+      "path": "models\\pilot\\topics_lda.joblib",
+      "bytes": 569698,
+      "sha256": "feef6ed56dccfe6c77093feb5895da0879a9de1d7f876eca65f440a7cbaa96eb"
+    },
+    {
+      "path": "models\\pilot\\topics_nmf.joblib",
+      "bytes": 406242,
+      "sha256": "410fc07eebcea8b1aaf1d29eed4e9a0f675b71e029ebe5604d6a9aadb4265003"
+    },
+    {
+      "path": "models\\pilot\\word_logistic.joblib",
+      "bytes": 219329,
+      "sha256": "1e2d7ced48656ba7c87bb1ac401941cd6d829ae518d530a9161161b3fc6de510"
+    },
+    {
+      "path": "models\\pilot\\word_nb.joblib",
+      "bytes": 786205,
+      "sha256": "9c9313eaf915fe273efbc377404244cc2a7bb5ad5fe7667edce26ba0e41e6c52"
+    },
+    {
+      "path": "models\\pilot\\word_svm.joblib",
+      "bytes": 408762,
+      "sha256": "84ea48acccbfbcadc964e7271f8ac5d706ed5f158bb1b93038d66987b260c181"
+    },
+    {
+      "path": "models\\pilot\\word_vectorizer.joblib",
+      "bytes": 549319,
+      "sha256": "18c13c3d2d3419c53b312554ea4ed4458fbc1019c7f139fa4957d880a9646f52"
+    },
+    {
+      "path": "reference\\original\\original_sanitized.ipynb",
+      "bytes": 70274,
+      "sha256": "28d2aed907a6ef8eb0973749682801fd53c2305d46d3d36f2fd9692e42401717"
+    },
+    {
+      "path": "reference\\original\\original_untouched.ipynb",
+      "bytes": 980808,
+      "sha256": "031d44cecd714911335f1dc2e54ddfb72eee70577d79c9871d62d6c85e0015e4"
+    },
+    {
+      "path": "reference\\original\\README.md",
+      "bytes": 437,
+      "sha256": "063971ccdd5f4c0c07a72f3a81794d710689212b751da3b10a47171c50a18a38"
+    },
+    {
+      "path": "research\\figures\\main\\business_backtest.pdf",
+      "bytes": 14154,
+      "sha256": "1746838992cf52dda937460bd0e25b39e26a3d4e9cda203859361e102d0d4d4e"
+    },
+    {
+      "path": "research\\figures\\main\\business_backtest.png",
+      "bytes": 50243,
+      "sha256": "1dc5cb5efb5e6f469cbc2e15586d4b113bf5d120e58d0e3a1c2e2a6fa0a1972a"
+    },
+    {
+      "path": "research\\figures\\main\\business_backtest.svg",
+      "bytes": 35202,
+      "sha256": "4d3b5e1d3cc72d76c39a2d7383a78ee55e062920807474ab66712733b20fb77f"
+    },
+    {
+      "path": "research\\figures\\main\\calibration_selective.pdf",
+      "bytes": 33437,
+      "sha256": "41281111a14e2272e5cb5d124b314b6464007c46ab81e8bfaa6d5b70fa64448c"
+    },
+    {
+      "path": "research\\figures\\main\\calibration_selective.png",
+      "bytes": 162662,
+      "sha256": "eaf67857681c67041e86ebc3a27e9a6d7d201dcb9308000f3f075bf7c30433d6"
+    },
+    {
+      "path": "research\\figures\\main\\calibration_selective.svg",
+      "bytes": 94030,
+      "sha256": "5a5aa7d2ca7bf8f0bd3a847243ae9571f92452db5659f9797cd86b7dbb96a93f"
+    },
+    {
+      "path": "research\\figures\\main\\drift_timeline.pdf",
+      "bytes": 19023,
+      "sha256": "44c56079a1d85c8df646f6b17fb9d5a316ea88bae21c433c4d3f36905c65eca4"
+    },
+    {
+      "path": "research\\figures\\main\\drift_timeline.png",
+      "bytes": 253432,
+      "sha256": "dce58b98b72d82cc83614c992b5513de5503dfe23625c05fedb3432b59dbb70a"
+    },
+    {
+      "path": "research\\figures\\main\\drift_timeline.svg",
+      "bytes": 62894,
+      "sha256": "750fa01edd23e9b202b3629d8c876e0c67b4091bea7e913a62b8ad4de7acc3e2"
+    },
+    {
+      "path": "research\\figures\\main\\longitudinal.pdf",
+      "bytes": 20234,
+      "sha256": "aab1ebf2b30274e1ecc280f95fec15285b796b75ba9b345a095150ddebe0e291"
+    },
+    {
+      "path": "research\\figures\\main\\longitudinal.png",
+      "bytes": 261108,
+      "sha256": "0de36ce0d33a94501358c3135c07529d3468895d5a7191b54fd3ac528435bc7a"
+    },
+    {
+      "path": "research\\figures\\main\\longitudinal.svg",
+      "bytes": 63447,
+      "sha256": "3972a9f4ace2dd05114f9642acfab1c3691932bb1a07e1ecd7dc1174e44da815"
+    },
+    {
+      "path": "research\\figures\\main\\sentiment_comparison.pdf",
+      "bytes": 18754,
+      "sha256": "698e56139abf22727a1c85011b661b78a6a2a112a4c31b3c680d97aa50d899eb"
+    },
+    {
+      "path": "research\\figures\\main\\sentiment_comparison.png",
+      "bytes": 108016,
+      "sha256": "44344458f0c6c3cb5168928bb155a7da92c867b2f346cdd1c424300982eac3b2"
+    },
+    {
+      "path": "research\\figures\\main\\sentiment_comparison.svg",
+      "bytes": 70837,
+      "sha256": "33109333f6b931df03273bd28e5f2fa5817acb53c8d452dd47c6cd4f0c06f3e0"
+    },
+    {
+      "path": "research\\figures\\main\\topic_evolution.pdf",
+      "bytes": 24936,
+      "sha256": "2f397e0eb1b7d69ebffe1df3a7f8634f8ecd395c9ac55f0d00d28f9453969615"
+    },
+    {
+      "path": "research\\figures\\main\\topic_evolution.png",
+      "bytes": 249090,
+      "sha256": "3643de98f66713347c5c0d6afdae7bbd5f0731751a64633ff1193248cdf867bb"
+    },
+    {
+      "path": "research\\figures\\main\\topic_evolution.svg",
+      "bytes": 99881,
+      "sha256": "950a7bb37350eb0d0a3dad29ce4ea9256503fe8b5db54c9c121c7f7e10a1b060"
+    },
+    {
+      "path": "research\\figures\\main\\update_policies.pdf",
+      "bytes": 17041,
+      "sha256": "bc0f5a145cf727d9fbfdca3e5d4a449220feaad31419b8ed2e5c5d04c2f5d849"
+    },
+    {
+      "path": "research\\figures\\main\\update_policies.png",
+      "bytes": 116373,
+      "sha256": "a63accf8e181fcf0e6b5827248c7cd24e8158950ccdf19ab08c0da9a351d4410"
+    },
+    {
+      "path": "research\\figures\\main\\update_policies.svg",
+      "bytes": 46160,
+      "sha256": "6e365fe268766c212dc34e4526cced685ccb10d2dd7ea1f03c36df6b60d85d93"
+    },
+    {
+      "path": "research\\figures\\phase2\\accuracy_efficiency.pdf",
+      "bytes": 20478,
+      "sha256": "5eca4d09011abd233fff41fc5fe8f1a36c1d64f4b5a8557ea400ee847f5fdece"
+    },
+    {
+      "path": "research\\figures\\phase2\\accuracy_efficiency.png",
+      "bytes": 63960,
+      "sha256": "4e74b79c88184f56e2062e8d2dc29d04c18210ce465e0691ea8cdbfb6c791394"
+    },
+    {
+      "path": "research\\figures\\phase2\\accuracy_efficiency.svg",
+      "bytes": 51644,
+      "sha256": "c3025e2c456ce517fc5943647e475f40968525e84a16e62839cc77b02f25a589"
+    },
+    {
+      "path": "research\\figures\\phase2\\business_backtest.pdf",
+      "bytes": 14253,
+      "sha256": "054f1ed7b49485579568552587413be204c4810156703b0ad0238b3c45255d99"
+    },
+    {
+      "path": "research\\figures\\phase2\\business_backtest.png",
+      "bytes": 49587,
+      "sha256": "a27d02bd8a8ce9ff45652bf95d070b80e95e3e02cdfaa26577343c5d15f58390"
+    },
+    {
+      "path": "research\\figures\\phase2\\business_backtest.svg",
+      "bytes": 39262,
+      "sha256": "47f9751aa9c7bea563ddb45541aa2bb0427cb899c357a97026c237db2e6ffa66"
+    },
+    {
+      "path": "research\\figures\\phase2\\confirmation_models.pdf",
+      "bytes": 15040,
+      "sha256": "24c929d1474b812366e577476028d55ea161626d452516f56e343a0847b0c7cb"
+    },
+    {
+      "path": "research\\figures\\phase2\\confirmation_models.png",
+      "bytes": 39665,
+      "sha256": "e7fc5756b4b16699f3c93e85b08ee1d720353d6c7f4b49053b82dd11ab3be479"
+    },
+    {
+      "path": "research\\figures\\phase2\\confirmation_models.svg",
+      "bytes": 32783,
+      "sha256": "2cbff4fb4e2bfd7b42073d74e4ab88b22752cc43cdb6ac32dc69223082c5a051"
+    },
+    {
+      "path": "research\\figures\\phase2\\drift_timeline.pdf",
+      "bytes": 17813,
+      "sha256": "ce5feac02cdb4c3afd79fc96296ec90d53f99e9ea28b936b5b1a4bbdc103e720"
+    },
+    {
+      "path": "research\\figures\\phase2\\drift_timeline.png",
+      "bytes": 227882,
+      "sha256": "faa19e1bcb0624ec828e1d119aa2b640d1165233bb064632e65cab2e0ea82120"
+    },
+    {
+      "path": "research\\figures\\phase2\\drift_timeline.svg",
+      "bytes": 143807,
+      "sha256": "f103e566682c234bb8e4143be5b0af39b5a58a43867f21359ad30b3864d550ed"
+    },
+    {
+      "path": "research\\figures\\phase2\\topic_prevalence.pdf",
+      "bytes": 23342,
+      "sha256": "f1da4011d102b925b0274be9bd4ef9d143e4f49da0ab71cdc2c8acbedfa702fd"
+    },
+    {
+      "path": "research\\figures\\phase2\\topic_prevalence.png",
+      "bytes": 50724,
+      "sha256": "0c6c76c67e1f18730044eeb2db40a86e28ac7c9e6aac8c4732af3de747308a14"
+    },
+    {
+      "path": "research\\figures\\phase2\\topic_prevalence.svg",
+      "bytes": 42961,
+      "sha256": "68f28bbe45a1adde8a081587f1d13448a6b9358ed2f05c7f8b3685a592f9f869"
+    },
+    {
+      "path": "research\\figures\\phase2\\update_policies.pdf",
+      "bytes": 19869,
+      "sha256": "ecdb6455f8c4f32d8392b5eb08c24d5623cca0eb88bd04ef478920b256e5e7df"
+    },
+    {
+      "path": "research\\figures\\phase2\\update_policies.png",
+      "bytes": 106324,
+      "sha256": "9441f86926ea76b59063dcbe362a9f30a2b58500c6ac9419ff07643733a217f4"
+    },
+    {
+      "path": "research\\figures\\phase2\\update_policies.svg",
+      "bytes": 60723,
+      "sha256": "4d8cb0b6e1bfbb916fdb43bd5477c76dd35d1c234f48a6dbe5789e060cce6659"
+    },
+    {
+      "path": "research\\figures\\pilot\\longitudinal.pdf",
+      "bytes": 19295,
+      "sha256": "5f23c462a0a40c5093d3bafab483abb745a548b35c9d76e7ec947de50646dd9d"
+    },
+    {
+      "path": "research\\figures\\pilot\\longitudinal.png",
+      "bytes": 241624,
+      "sha256": "277a18278f4e655ce48b737d99088c57eb203477310d7a7c09a23394b56aae59"
+    },
+    {
+      "path": "research\\figures\\pilot\\longitudinal.svg",
+      "bytes": 57901,
+      "sha256": "641be4819ffa37df223840be067f3a2d9fce3abe92f027988ca144594590cc5b"
+    },
+    {
+      "path": "research\\figures\\qa\\executed_tests.pdf",
+      "bytes": 14001,
+      "sha256": "847ca7ffb8405e256853faa7e6e682b15dace64d8bce6026d8b740a98150b1d9"
+    },
+    {
+      "path": "research\\figures\\qa\\executed_tests.png",
+      "bytes": 28471,
+      "sha256": "52536d69b9651d9249eb7d76543a4815167ddab3d19563b54a0761828634882a"
+    },
+    {
+      "path": "research\\figures\\qa\\executed_tests.svg",
+      "bytes": 27282,
+      "sha256": "8f25dd3e11ba279e786b2150c17a13f1844be8a4fcc1ee592eba63b729aedd37"
+    },
+    {
+      "path": "research\\reports\\MANUSCRIPT_DRAFT.html",
+      "bytes": 1281195,
+      "sha256": "947dfd65ac8bc2cfb9e0d44ac755c1efe7fece4ce32c37761f91009455c27064"
+    },
+    {
+      "path": "research\\reports\\MANUSCRIPT_DRAFT.md",
+      "bytes": 19309,
+      "sha256": "a01c85587fa5566c973da1522b3505ab15d7bf77769536502ddcf46c780e6dc4"
+    },
+    {
+      "path": "research\\reports\\MANUSCRIPT_DRAFT.pdf",
+      "bytes": 897642,
+      "sha256": "4c07813efbdef4b8b63af416998abffad7962d5ca0517baefd9131dca80bc60e"
+    },
+    {
+      "path": "research\\reports\\phase2\\MANUSCRIPT_DRAFT.html",
+      "bytes": 759987,
+      "sha256": "7af6326bccf1ed5ea99e1b52f783eb118c1936c7571c3dd344219eb441a1a284"
+    },
+    {
+      "path": "research\\reports\\phase2\\MANUSCRIPT_DRAFT.md",
+      "bytes": 32047,
+      "sha256": "5c9a13724d9f8a2ab6dae7d4eb27953118a3bdfd5edf302a8b18e4f89d759285"
+    },
+    {
+      "path": "research\\reports\\phase2\\MANUSCRIPT_DRAFT.pdf",
+      "bytes": 623535,
+      "sha256": "774d36f08b7ff95d1d77800420937262dc2df5ea9a6530be50bcb81fd2178c9a"
+    },
+    {
+      "path": "research\\reports\\phase2\\TOPIC_APPENDIX.md",
+      "bytes": 7221,
+      "sha256": "d525d4321f4ca981210c81751c4259291c0f2bdea27772bff9b242b3961bac2c"
+    },
+    {
+      "path": "research\\results\\main\\adaptation.json",
+      "bytes": 56093,
+      "sha256": "70b4824565a43f5552f1bfe68bb2ea7d004ed2ea1eadc9e077c821ed7c37e65d"
+    },
+    {
+      "path": "research\\results\\main\\adaptation_predictions.parquet",
+      "bytes": 306076,
+      "sha256": "d4b7ecc98acc0b7b8abd554b7e42069a42e3bd88cd1f1eec8f8be093cd866768"
+    },
+    {
+      "path": "research\\results\\main\\adaptation_verification.json",
+      "bytes": 4785,
+      "sha256": "dbb42935ee0cfc9f4f3e9e7b8e51815d400ff98f4042e171ecb337b975fb9553"
+    },
+    {
+      "path": "research\\results\\main\\annotation_status.json",
+      "bytes": 558,
+      "sha256": "75ef5ed769c0cc6ed5fee6dde89fec920c87d3a7f1876ea14890490c0515fad8"
+    },
+    {
+      "path": "research\\results\\main\\business_predictions.parquet",
+      "bytes": 45237,
+      "sha256": "ec60c9b9cbee55a75adbcd7afebec1165612ac22a8a5eb711534ff2b76577a77"
+    },
+    {
+      "path": "research\\results\\main\\checkins.json",
+      "bytes": 21152,
+      "sha256": "a799885209c5ccbb82f9c0bd8759f8c4d6330cc63a1056933fd75f4279e62968"
+    },
+    {
+      "path": "research\\results\\main\\cohort.json",
+      "bytes": 6610,
+      "sha256": "ce662bb84b18f708441f878a33ea54e417f87830474822325981b7e526e7cd26"
+    },
+    {
+      "path": "research\\results\\main\\completed.json",
+      "bytes": 194,
+      "sha256": "027c50267eb3c2e663c3e645d2473df5a4ebf3888c3ec20fdc4124b93ac03333"
+    },
+    {
+      "path": "research\\results\\main\\drift.json",
+      "bytes": 15900,
+      "sha256": "cad15e0afd34834982f11a0df3a7d5f456a3deec7cb4f56f45900142c6bc7ad8"
+    },
+    {
+      "path": "research\\results\\main\\drift_sensitivity.json",
+      "bytes": 8098,
+      "sha256": "c4babc109a5eada3c08c1305d1cbae9562f28ec199d4d32cfe187bbe69ab2b40"
+    },
+    {
+      "path": "research\\results\\main\\eda.json",
+      "bytes": 46383,
+      "sha256": "78e16e40a1a1c4ce26a49fc5da13f6ad198b0e99ffa2fb66ba96d5d95af354fb"
+    },
+    {
+      "path": "research\\results\\main\\embeddings.json",
+      "bytes": 716,
+      "sha256": "83a0dfc17da87c83cfe148dc289094e441e86213703949db9a4c5fcc5e57faf3"
+    },
+    {
+      "path": "research\\results\\main\\extended_verification.json",
+      "bytes": 1580,
+      "sha256": "cf5496149adf40453f1f1f2d74321bb2e14220599871f132a5b4117071a86511"
+    },
+    {
+      "path": "research\\results\\main\\failure_analysis.json",
+      "bytes": 9910,
+      "sha256": "0ab41ca96aa1854139181a01c5015af65c4e335c442338f01d01a3ac4e71cd8a"
+    },
+    {
+      "path": "research\\results\\main\\finalized.json",
+      "bytes": 408,
+      "sha256": "d844305190529abd9fb8537e041318288bce83b76d2e0442b9e623039f24b650"
+    },
+    {
+      "path": "research\\results\\main\\impact.json",
+      "bytes": 2647,
+      "sha256": "30e8c8051a1098e7997457d4cf4e2e853d5fa2118ca56c66372d0f988e72aae2"
+    },
+    {
+      "path": "research\\results\\main\\model_selection.json",
+      "bytes": 3100,
+      "sha256": "05d11204a7a4f301302b331d479420f7b0e83ff0f4ca5ca201508c00f0c4286c"
+    },
+    {
+      "path": "research\\results\\main\\monthly.csv",
+      "bytes": 16040,
+      "sha256": "d6a24e7ce8b271d7a34b2722f5c4b897da4da49c4909834fbe234297ec0becd3"
+    },
+    {
+      "path": "research\\results\\main\\predictions_char_logistic.parquet",
+      "bytes": 5560484,
+      "sha256": "1e9ddfdb58265ef10ec5e7c02f8d51d9a41426fbc84f1c341f8604634b92011e"
+    },
+    {
+      "path": "research\\results\\main\\predictions_contextual_logistic.parquet",
+      "bytes": 5561857,
+      "sha256": "ca91edbf2a8b0168cb7e66ec812ac4b4aa94d3e2759b2b2d5ed07d8516cae3e5"
+    },
+    {
+      "path": "research\\results\\main\\predictions_contextual_mlp.parquet",
+      "bytes": 5556999,
+      "sha256": "0914fd6a4e064cf5a2cf3bd703ec392d53874551b88e7d9eb9c9a73a423e437c"
+    },
+    {
+      "path": "research\\results\\main\\predictions_contextual_svm.parquet",
+      "bytes": 5393101,
+      "sha256": "2ad2427df907aa21f2aaa45fc3971aafce3811425114dff13c79b548c2e35bae"
+    },
+    {
+      "path": "research\\results\\main\\predictions_fusion_logistic.parquet",
+      "bytes": 5560079,
+      "sha256": "10b9e05029a4508798877a9592d8b8ae66faefd7cbe322382685661182d8aab9"
+    },
+    {
+      "path": "research\\results\\main\\predictions_majority.parquet",
+      "bytes": 4497022,
+      "sha256": "0b32c28213e3a40c80166ce7c91a406308474ed011fe352022c897a6c39d4ce4"
+    },
+    {
+      "path": "research\\results\\main\\predictions_vader.parquet",
+      "bytes": 4501522,
+      "sha256": "81c6099380ab3b15f30ca1ff8c2db820ea908595e41516f827ffeb612e7d19b8"
+    },
+    {
+      "path": "research\\results\\main\\predictions_word_logistic.parquet",
+      "bytes": 5560060,
+      "sha256": "544e5072e367770366a2cda409626c6269a8f41e6f47440555cd4c9b972abbf0"
+    },
+    {
+      "path": "research\\results\\main\\predictions_word_nb.parquet",
+      "bytes": 6283464,
+      "sha256": "4ddce2f504ac210206972c3fb9567fed861cda0b08df965469b03d64aac6a50e"
+    },
+    {
+      "path": "research\\results\\main\\predictions_word_svm.parquet",
+      "bytes": 5393156,
+      "sha256": "257850d6769cc53f9a039e98338adb2948d6feebdbb846c03d75ccadcc952ea1"
+    },
+    {
+      "path": "research\\results\\main\\representativeness.json",
+      "bytes": 7414,
+      "sha256": "45789318e5392366dd1b09479d710c3a35910471f7756b5756e14c024297c278"
+    },
+    {
+      "path": "research\\results\\main\\sensitivity.json",
+      "bytes": 46853,
+      "sha256": "d081a826f05fe7edcc2781285db235c0951ef46d0fdf363bd3a0f81c7e006fb0"
+    },
+    {
+      "path": "research\\results\\main\\sentiment.json",
+      "bytes": 295285,
+      "sha256": "ba8c7d1f3b8391a48e83e55515a47969ed044ed51e819e0ea361fd9d95660d8b"
+    },
+    {
+      "path": "research\\results\\main\\statistical_intervals.json",
+      "bytes": 6386,
+      "sha256": "4c1dbd4affeeec47ad4612e1e3d6664af1ac1778c8781375e1986a7ba2879f30"
+    },
+    {
+      "path": "research\\results\\main\\topic_assignments_contextual_ctfidf.parquet",
+      "bytes": 1186565,
+      "sha256": "95a36fba0ddfa00c5d6629d0fcafdb38868e1ee8111511fcd5e5f423f3b171d6"
+    },
+    {
+      "path": "research\\results\\main\\topic_assignments_lda.parquet",
+      "bytes": 3522433,
+      "sha256": "5cc50f82860fe2bda6f3ef4782fc20534a90273a5d753eb41db81a26dde61ece"
+    },
+    {
+      "path": "research\\results\\main\\topic_assignments_nmf.parquet",
+      "bytes": 2794455,
+      "sha256": "625a2af72b9e802dee4044dcaa089fd7b7664dafddcde59ee8080bb5805024b8"
+    },
+    {
+      "path": "research\\results\\main\\topic_bootstrap.json",
+      "bytes": 17804,
+      "sha256": "33321116564d3645d565305f7ddb41472b46b8cd625784885ded7dffdd10ee08"
+    },
+    {
+      "path": "research\\results\\main\\topics.json",
+      "bytes": 18176,
+      "sha256": "5563bf0caaf7bafadb5201538a9bd5f320614c7904037556aae20e363c8925b6"
+    },
+    {
+      "path": "research\\results\\main\\uncertainty.json",
+      "bytes": 64512,
+      "sha256": "74b8620c65d1ba7cdb5cae10b1cb72c72ba8e51fae2378fc08b81bf3cd523841"
+    },
+    {
+      "path": "research\\results\\main\\verification.json",
+      "bytes": 8542,
+      "sha256": "4ec3b6cfb6628f84b4f7fe47b1fb4691f5cd3f857d03df1a11b53bf34171b46e"
+    },
+    {
+      "path": "research\\results\\phase2\\adaptation_confirmation.json",
+      "bytes": 10469,
+      "sha256": "4a59246b351de858f672eaaa26330490127819fb7247b1d0ccbaccf65bad09cd"
+    },
+    {
+      "path": "research\\results\\phase2\\adaptation_controlled_trials.json",
+      "bytes": 33957,
+      "sha256": "660a6eb6692361b0c7281313fbf4a0ba6a2bc68abbe963248fd2ecd88166b1a8"
+    },
+    {
+      "path": "research\\results\\phase2\\adaptation_selection.json",
+      "bytes": 38402,
+      "sha256": "ca2c940dd1e58b209e1029db6da3bd30ef742d904f61bb5337f75dd06cbc1c90"
+    },
+    {
+      "path": "research\\results\\phase2\\adaptation_trials.json",
+      "bytes": 13458,
+      "sha256": "09ec3384bfe8e90cd2a8e6d91d0bc61c48cb21c9a1b9a94b66e12807fb25cda5"
+    },
+    {
+      "path": "research\\results\\phase2\\annotation_status.json",
+      "bytes": 421,
+      "sha256": "89ec24c1bc045fe6a4d11a4714d390d71c5955d756b0819f3489a33e59ff7c53"
+    },
+    {
+      "path": "research\\results\\phase2\\bertopic_install_attempt.log",
+      "bytes": 534,
+      "sha256": "5a2c74aa296e90d15aae3c37f2dbd1408b6d6669bd32314e339549520bed4e0e"
+    },
+    {
+      "path": "research\\results\\phase2\\business.json",
+      "bytes": 121917,
+      "sha256": "22361d7c2713da93fea3f2e18d24821b79dd9b15cdd578d1f2bc92f9fcd2f5db"
+    },
+    {
+      "path": "research\\results\\phase2\\business_panel.parquet",
+      "bytes": 431899,
+      "sha256": "58e222f0692c8ede603c387ceefad161ff38c5645159c2dbcdadc965328beca2"
+    },
+    {
+      "path": "research\\results\\phase2\\business_pre_alert_audit.json",
+      "bytes": 85383,
+      "sha256": "d6d422d4617afc9dd868d6a16f6ac8e2505064ceb1c8fcd483617a5c10deb982"
+    },
+    {
+      "path": "research\\results\\phase2\\business_predictions.parquet",
+      "bytes": 82971,
+      "sha256": "48c557145c71e784926757fcc64f60e53eff7d917ab0e592e5db609c60617e97"
+    },
+    {
+      "path": "research\\results\\phase2\\business_selection.json",
+      "bytes": 4287,
+      "sha256": "8914b42708641c2d5b582a2b5f562df53a7bf0b0dbc53425a0bdad762c5ac1a0"
+    },
+    {
+      "path": "research\\results\\phase2\\confirmation_manifest.json",
+      "bytes": 449,
+      "sha256": "05d79396f862082b7fa6c61ffb79cdec59acb5a681e3aea0e84e43349e003295"
+    },
+    {
+      "path": "research\\results\\phase2\\confirmation_predictions_frozen_torch_1000_123.parquet",
+      "bytes": 242017,
+      "sha256": "e045701b544dc23c6accf6612df254b36728a646ada14e218e32fc3efdd0350e"
+    },
+    {
+      "path": "research\\results\\phase2\\confirmation_predictions_linear_1000_123.parquet",
+      "bytes": 241999,
+      "sha256": "c1c892a40fcf0fa19f93c392807832c42c1102abb3604a7fb5b8101b9dd6f441"
+    },
+    {
+      "path": "research\\results\\phase2\\confirmation_predictions_mlp_1000_123.parquet",
+      "bytes": 241980,
+      "sha256": "ee36c0edcaf066a40abc76323194928bf59c04fb794c869c666fa539be7f89dc"
+    },
+    {
+      "path": "research\\results\\phase2\\confirmation_predictions_partial_1000_123.parquet",
+      "bytes": 241984,
+      "sha256": "307fa3ba2aef5fdac5691cc6f11f898c11ecc50c3d6c413794501d474f380460"
+    },
+    {
+      "path": "research\\results\\phase2\\confirmation_predictions_svm_1000_123.parquet",
+      "bytes": 290071,
+      "sha256": "32b24a1b0e79145269a06b8cef8a92040d35864d4276d9ed898d9d8449775d66"
+    },
+    {
+      "path": "research\\results\\phase2\\confirmation_sensitivity.json",
+      "bytes": 6921,
+      "sha256": "c2cf1fe1adcae25d28af9b136526263b0c7cae67323479f5defccbf159e2dfc4"
+    },
+    {
+      "path": "research\\results\\phase2\\dependencies.json",
+      "bytes": 2249,
+      "sha256": "0e49dbad852686fedd1e28936eea89951a7041934f3baa0b9e890f99e8115c71"
+    },
+    {
+      "path": "research\\results\\phase2\\detector_freeze.json",
+      "bytes": 3842,
+      "sha256": "2aa240dc626e2682c87da23ed54892975065ed737835950d9ab3f115a80a8abb"
+    },
+    {
+      "path": "research\\results\\phase2\\detector_timeline.parquet",
+      "bytes": 23957,
+      "sha256": "fc494422595bcdc656d64fd5ef4c69c1cd51924370b3a554e43765d10f2ef620"
+    },
+    {
+      "path": "research\\results\\phase2\\development_random_head_pilot.json",
+      "bytes": 13458,
+      "sha256": "09ec3384bfe8e90cd2a8e6d91d0bc61c48cb21c9a1b9a94b66e12807fb25cda5"
+    },
+    {
+      "path": "research\\results\\phase2\\independent_verification.json",
+      "bytes": 6294,
+      "sha256": "28837dd62ea98123b2c0aa51c6d790f8edbf1f512e3dea37caa74ef044938589"
+    },
+    {
+      "path": "research\\results\\phase2\\matched_budget.json",
+      "bytes": 12621,
+      "sha256": "a0d4ac2d46c9492b2cf026bd848065d38f64ceefa2824fbdc1e0a2bca70051f1"
+    },
+    {
+      "path": "research\\results\\phase2\\matched_periodic_predictions.parquet",
+      "bytes": 172190,
+      "sha256": "1c738beb53ad60820a8a87de49011bd6e9fef15a220210ce981827b32c07ba79"
+    },
+    {
+      "path": "research\\results\\phase2\\monitoring.json",
+      "bytes": 134900,
+      "sha256": "4f09bcb364a61107637ae7794d948f1626d397fc5a2a0e20ae4e73e93f0a380e"
+    },
+    {
+      "path": "research\\results\\phase2\\period_topics_2018.parquet",
+      "bytes": 208667,
+      "sha256": "ed7b261854e94c845003133362f6992855d5e4affdb496f939d4f4833c1c4772"
+    },
+    {
+      "path": "research\\results\\phase2\\period_topics_2019.parquet",
+      "bytes": 190047,
+      "sha256": "4eb58afc369cd9e61187cc4e100b9bc5ed49e5760d67adba977408d7cb2dc66b"
+    },
+    {
+      "path": "research\\results\\phase2\\period_topics_2020.parquet",
+      "bytes": 135603,
+      "sha256": "b2ccd24b082a2349cbf145474e651b7ce7186eed4cf55c2aed50d91fbd2d6f3f"
+    },
+    {
+      "path": "research\\results\\phase2\\period_topics_2021.parquet",
+      "bytes": 153183,
+      "sha256": "9310f206ba135251a195431b0ed4ac317b438dfd0d011c66a944b096282429fb"
+    },
+    {
+      "path": "research\\results\\phase2\\phase1_audit.json",
+      "bytes": 39366,
+      "sha256": "ec0ebbcc0ceac2d402a8df3a30f575b9766d67dad41a9fcacbf83874f992af5d"
+    },
+    {
+      "path": "research\\results\\phase2\\phase1_preservation.json",
+      "bytes": 17569,
+      "sha256": "13973ed30d424ac53449218f5f2d7264d6dd292162b52d4ba74153ce37f38263"
+    },
+    {
+      "path": "research\\results\\phase2\\policy_predictions.parquet",
+      "bytes": 529665,
+      "sha256": "cb25c96f18a28e3d67369d588fc068344b03a65e84a1004120ab7135d2e4805f"
+    },
+    {
+      "path": "research\\results\\phase2\\pre_confirmation_freeze.json",
+      "bytes": 278,
+      "sha256": "5b301444f7ff0f8593a20249605df13233f71f08f547b111195eb069b82f3d2b"
+    },
+    {
+      "path": "research\\results\\phase2\\protocol_freeze.json",
+      "bytes": 448,
+      "sha256": "6e31762f76d63aba1ed641788f91f5facd110e891f7c3e146ea2875ce990d98d"
+    },
+    {
+      "path": "research\\results\\phase2\\report_generation.json",
+      "bytes": 306,
+      "sha256": "5c5f34dcbd1d7aa2b756b769ecc259d9dd07dc330961fea401871637f376c254"
+    },
+    {
+      "path": "research\\results\\phase2\\temporal_topics.json",
+      "bytes": 65688,
+      "sha256": "e9813be62baec2651794943b06ca273580cff9116a30ee3e4bb6cca568ea0583"
+    },
+    {
+      "path": "research\\results\\pilot\\adaptation.json",
+      "bytes": 38796,
+      "sha256": "ce02145a2394c15cc052f292d1196cc2986f546b93e2f4bd8e6a0771db753751"
+    },
+    {
+      "path": "research\\results\\pilot\\annotation_status.json",
+      "bytes": 558,
+      "sha256": "f9da78d6368298ecfbe5dbfc250608407e5c94e17c01d7823ee7fdafa9b7e11a"
+    },
+    {
+      "path": "research\\results\\pilot\\checkins.json",
+      "bytes": 18207,
+      "sha256": "31a1971b0393b1d40744bac162145d1d3534c5ea1655cd305f47f86814d4f3e1"
+    },
+    {
+      "path": "research\\results\\pilot\\cohort.json",
+      "bytes": 1949,
+      "sha256": "0cf0e6b6b49e7d9afdb26cce709a50fe95f4676e087fd7d6b46fadbb91cd289c"
+    },
+    {
+      "path": "research\\results\\pilot\\completed.json",
+      "bytes": 194,
+      "sha256": "6176e91801cb6d049136b481cc5f23ac9d62f8ae67db0266c5516e28848034a0"
+    },
+    {
+      "path": "research\\results\\pilot\\drift.json",
+      "bytes": 13607,
+      "sha256": "3bb101b83b9a76f3984c5f179b51419dd2122d94da20b7007bef2ae8a5f56d7e"
+    },
+    {
+      "path": "research\\results\\pilot\\eda.json",
+      "bytes": 38656,
+      "sha256": "8a521007f447a896cc9c6258d8255223391c2b2d37b053e025e154df4f6db55c"
+    },
+    {
+      "path": "research\\results\\pilot\\embeddings.json",
+      "bytes": 620,
+      "sha256": "f127aef506cc2a29f5935422aa72a3a4d58bb10f3a6e690579067f4ce9e3c413"
+    },
+    {
+      "path": "research\\results\\pilot\\failure_analysis.json",
+      "bytes": 9872,
+      "sha256": "b94463ea4ccd234bc6fa023888ccf9fe6afcd886b82451d798dc5d33098aa3f7"
+    },
+    {
+      "path": "research\\results\\pilot\\impact.json",
+      "bytes": 573,
+      "sha256": "6d367176593902611a293e202bcb4d3cb673404ec0a71c8b2e0716add82e9e09"
+    },
+    {
+      "path": "research\\results\\pilot\\model_selection.json",
+      "bytes": 3102,
+      "sha256": "54bf1ab2f3c83d1a6e5cfeabfebb8ec08a5f527305c846352dd260ac590abcb2"
+    },
+    {
+      "path": "research\\results\\pilot\\monthly.csv",
+      "bytes": 12530,
+      "sha256": "8d8f666964220fb35496ebb0d5fc1f9b7f3110ab913341c8a7fed7972d378a6a"
+    },
+    {
+      "path": "research\\results\\pilot\\predictions_char_logistic.parquet",
+      "bytes": 613607,
+      "sha256": "7b6c5c4598d721fb4249dc1436ff2862871327f74fec252b9008d19b94d9d44d"
+    },
+    {
+      "path": "research\\results\\pilot\\predictions_contextual_logistic.parquet",
+      "bytes": 613606,
+      "sha256": "62646dd535769f2feb6e70fcf56a131b59eccbf1e057d4126aa47e5aaea176d9"
+    },
+    {
+      "path": "research\\results\\pilot\\predictions_contextual_mlp.parquet",
+      "bytes": 613597,
+      "sha256": "aca299d3566817c799c8f8f947c39304dc79466a311486eacc0d5fc2e8f012f8"
+    },
+    {
+      "path": "research\\results\\pilot\\predictions_contextual_svm.parquet",
+      "bytes": 598612,
+      "sha256": "248a45f59981e32d2a70bcf3db64bc3547aa54669ab44fb12752149daed89a5e"
+    },
+    {
+      "path": "research\\results\\pilot\\predictions_fusion_logistic.parquet",
+      "bytes": 613604,
+      "sha256": "cb3dc1dd5ecdd1337714cd451305977f45a3e1ea712e515de08d510a6affc603"
+    },
+    {
+      "path": "research\\results\\pilot\\predictions_majority.parquet",
+      "bytes": 512298,
+      "sha256": "bb88e9b4fff540cde622530555987feb4e605a518ce62e6cc49daacd0fe2d94c"
+    },
+    {
+      "path": "research\\results\\pilot\\predictions_vader.parquet",
+      "bytes": 511408,
+      "sha256": "fcaef0cb9339b78a069ca8959bd7cc0f1c3fb2fa591da44030ed08b11aafb0d0"
+    },
+    {
+      "path": "research\\results\\pilot\\predictions_word_logistic.parquet",
+      "bytes": 613590,
+      "sha256": "a0aa74c3165daa98a7d548033a7cc7d567086f408160676a495dcbf485fd54c8"
+    },
+    {
+      "path": "research\\results\\pilot\\predictions_word_nb.parquet",
+      "bytes": 685428,
+      "sha256": "4cc54b044764c27537270b4b60213031a2dd0210e5d072ddc66186b1f7ff0200"
+    },
+    {
+      "path": "research\\results\\pilot\\predictions_word_svm.parquet",
+      "bytes": 598609,
+      "sha256": "6e88d1eae37e2f4c97ef3045691df55081c06b7892789658c7fb49a12a391f68"
+    },
+    {
+      "path": "research\\results\\pilot\\representativeness.json",
+      "bytes": 7059,
+      "sha256": "d4d6c38e10698c456d6e5a5dce95f790bd351eb828432aee8619329c616e9385"
+    },
+    {
+      "path": "research\\results\\pilot\\sensitivity.json",
+      "bytes": 37765,
+      "sha256": "1d0523318d339fa6f5948d2ddf18009c14c5530a0fc7d96ff1d27333ac710a2f"
+    },
+    {
+      "path": "research\\results\\pilot\\sentiment.json",
+      "bytes": 253782,
+      "sha256": "17094294a32e9b8b7625a28f995e3ec99dd0c3916a2385c8d63c13059d184a25"
+    },
+    {
+      "path": "research\\results\\pilot\\statistical_intervals.json",
+      "bytes": 6375,
+      "sha256": "22b0a0977b8008393d6b1a7d6fc7635f68255715262813446e5417a7ea155ed1"
+    },
+    {
+      "path": "research\\results\\pilot\\topic_assignments_contextual_ctfidf.parquet",
+      "bytes": 135293,
+      "sha256": "d5f245478531a3a49007df4e8589b4ce99d636627e82f22a6d28ed830fd032bf"
+    },
+    {
+      "path": "research\\results\\pilot\\topic_assignments_lda.parquet",
+      "bytes": 360208,
+      "sha256": "5e3993766fa3013718de36e2b55f9a86c69b3aa018bad1ee1a8235e61e5864fc"
+    },
+    {
+      "path": "research\\results\\pilot\\topic_assignments_nmf.parquet",
+      "bytes": 292720,
+      "sha256": "7c63e9e6dbe0e8d5f7934a0aa7a3305aada554ea8a8e0c6532ba18b9498544d6"
+    },
+    {
+      "path": "research\\results\\pilot\\topics.json",
+      "bytes": 18182,
+      "sha256": "04972668bbf09d1a4730a946e5823317268fe06cafe00eac54ef0ae394084bef"
+    },
+    {
+      "path": "research\\results\\pilot\\uncertainty.json",
+      "bytes": 28821,
+      "sha256": "45b192a940c12c42c541b85a96f7d1ccff3b2cec16d6a0826cc752e3c989784c"
+    },
+    {
+      "path": "research\\results\\pilot\\verification.json",
+      "bytes": 8543,
+      "sha256": "d0cb5b79e0c00cdcab1b116e22e232647e7913d74106e7b97a65e07f9ee56edc"
+    },
+    {
+      "path": "src\\yelplens\\__init__.py",
+      "bytes": 107,
+      "sha256": "0e4602bc45d5c53b9484cfc178d6b57ac02573375c1cb3cbe676a6e5ca262a2b"
+    },
+    {
+      "path": "src\\yelplens\\adaptation.py",
+      "bytes": 6156,
+      "sha256": "b60a6e5ea9ec41933cb05c3f71240792156e28cffc1d196be55ff4758ae775b9"
+    },
+    {
+      "path": "src\\yelplens\\analysis.py",
+      "bytes": 8253,
+      "sha256": "f2c0017cbf9a074b59b2135fe22978ce620c543b368bef43c365af165d59ff8b"
+    },
+    {
+      "path": "src\\yelplens\\cli.py",
+      "bytes": 3986,
+      "sha256": "24cf254d981b727f228148a81923e9eed5647f53163d1ee2eb7e1ff0b9005393"
+    },
+    {
+      "path": "src\\yelplens\\common.py",
+      "bytes": 3014,
+      "sha256": "cd0ff1de54ba1242586b30359d46c5a88a2c04ac206125bede031772d3833ac3"
+    },
+    {
+      "path": "src\\yelplens\\dashboard.py",
+      "bytes": 11646,
+      "sha256": "65e0c175fa8dd173ea067b567faf425b9e11a4ab6b080e787e114786ec44c4c8"
+    },
+    {
+      "path": "src\\yelplens\\dashboard_views.py",
+      "bytes": 11255,
+      "sha256": "e863573b2dc5b91933e10ba883d528ce08f2d94f01ed62ed7abae05649e19d17"
+    },
+    {
+      "path": "src\\yelplens\\data.py",
+      "bytes": 11342,
+      "sha256": "3e13643d0b6b132ea97ea50789092741a1fcdb0e47431f3bc9f2e50525930f83"
+    },
+    {
+      "path": "src\\yelplens\\drift.py",
+      "bytes": 4179,
+      "sha256": "d8179697b330c138d8359623e39021fdcd48d2ef1824324c7843adf948ab2ece"
+    },
+    {
+      "path": "src\\yelplens\\drift_sensitivity.py",
+      "bytes": 3869,
+      "sha256": "18640b36ea244e92307d2bd74f7d904efe8e7ab2b2875834bd333e37902f62ac"
+    },
+    {
+      "path": "src\\yelplens\\embeddings.py",
+      "bytes": 8802,
+      "sha256": "3375f6a3ff94312bf9744c6e41283206c6373c388b903651ea0e53e22b39943b"
+    },
+    {
+      "path": "src\\yelplens\\evaluation.py",
+      "bytes": 5568,
+      "sha256": "c0362cb441a9bcb24bff96dda52f6d5524f39177c582fde732fe329dd539ea47"
+    },
+    {
+      "path": "src\\yelplens\\failure_analysis.py",
+      "bytes": 1692,
+      "sha256": "ff966ec9e570be355527843146439d5145a742811220b24eb4fab28fe6dae184"
+    },
+    {
+      "path": "src\\yelplens\\figures.py",
+      "bytes": 5253,
+      "sha256": "e38969b17f0153af247ae6d865379cd6bacd37b92e969977fe0cc4182da95e87"
+    },
+    {
+      "path": "src\\yelplens\\impact.py",
+      "bytes": 6130,
+      "sha256": "ed7f7f6f54f0c80482cffdddcad3e60690fca9d74a9b37a43fd9174877166f32"
+    },
+    {
+      "path": "src\\yelplens\\phase2\\__init__.py",
+      "bytes": 88,
+      "sha256": "95962ed492f344565ae6a4a43e905ad4fdf11a50a9e70e735cca03c1d1118728"
+    },
+    {
+      "path": "src\\yelplens\\phase2\\__main__.py",
+      "bytes": 2160,
+      "sha256": "7adce909e84964095fe90827d950153f21d04bd9ea4bf2d943ac1a7bc83bc668"
+    },
+    {
+      "path": "src\\yelplens\\phase2\\annotation.py",
+      "bytes": 5832,
+      "sha256": "ee8601d36159aa0bb41a565c694c3e2ab378effa6d9dbe1b6fffc2fe312533f0"
+    },
+    {
+      "path": "src\\yelplens\\phase2\\audit.py",
+      "bytes": 3870,
+      "sha256": "f1ab497d85c6a45566587ea4e173b85642c99760026421fea1fcdf5e0f042953"
+    },
+    {
+      "path": "src\\yelplens\\phase2\\business.py",
+      "bytes": 12414,
+      "sha256": "ff1963a8b4a054b56af6e12ebadee960a78e801d142348b36be1b97548496fec"
+    },
+    {
+      "path": "src\\yelplens\\phase2\\core.py",
+      "bytes": 4871,
+      "sha256": "8220a149cbbe94fdd73e3fd846cdd46a9bec176b22ecf03793527e1721b611d3"
+    },
+    {
+      "path": "src\\yelplens\\phase2\\encoder_adaptation.py",
+      "bytes": 14289,
+      "sha256": "b12ede7645794245aac6db7b4e78ba06123c77d02b2fb06cb42e22349d80f121"
+    },
+    {
+      "path": "src\\yelplens\\phase2\\matched_budget.py",
+      "bytes": 3938,
+      "sha256": "543a45c2e386596b1078d428a159d98a0f4fc3e9b14f0919a2e8b17e0ae8d8f0"
+    },
+    {
+      "path": "src\\yelplens\\phase2\\monitoring.py",
+      "bytes": 11781,
+      "sha256": "45a45ce4dc8410d03d7d852e33e017f18befcf13c69671b7cfcf7fab243b0c32"
+    },
+    {
+      "path": "src\\yelplens\\phase2\\reporting.py",
+      "bytes": 26234,
+      "sha256": "4311585dbd2b309d5f4229b24b5d2dfc9accf90b35c8dc8412b1a3452dde32b0"
+    },
+    {
+      "path": "src\\yelplens\\phase2\\sensitivity.py",
+      "bytes": 3693,
+      "sha256": "c3fe9d526d9424a2caed0fb36513459b034729ac9bf453740702f95df498f8ac"
+    },
+    {
+      "path": "src\\yelplens\\phase2\\topics.py",
+      "bytes": 7623,
+      "sha256": "cc66e3cd7391916b4b520e6950e1401d9bccabfd05238fc24ababecc6fe49dad"
+    },
+    {
+      "path": "src\\yelplens\\phase2\\verify.py",
+      "bytes": 8984,
+      "sha256": "61db098f2d3aa14f4cadb609d86e4b9351d93947e10480a4f0b763c6f1ff4a6f"
+    },
+    {
+      "path": "src\\yelplens\\phase2\\views.py",
+      "bytes": 9956,
+      "sha256": "93b5ddbe6f809deecc771dc84896fa3d9e319ec102002e111da180c00cc4717b"
+    },
+    {
+      "path": "src\\yelplens\\reporting.py",
+      "bytes": 21840,
+      "sha256": "dee48edb75aea818301ddca79f157b4eb1008efb26b5e042ea77884b4cb26a20"
+    },
+    {
+      "path": "src\\yelplens\\sensitivity.py",
+      "bytes": 4168,
+      "sha256": "feceadcdcdd0b4648b9c78712c12572a4c5cd426c144f19818fe95e6e35ac08c"
+    },
+    {
+      "path": "src\\yelplens\\sentiment.py",
+      "bytes": 8071,
+      "sha256": "0a7a1bb249dde71455a5f14ccde31724e6d1dc6079617ff1cb99f686a7dbd702"
+    },
+    {
+      "path": "src\\yelplens\\statistics.py",
+      "bytes": 3942,
+      "sha256": "f983abb766b622911c9969d698bd43c51cd3cc35ffb36d9d3a6588d7b708eb62"
+    },
+    {
+      "path": "src\\yelplens\\topic_sensitivity.py",
+      "bytes": 1925,
+      "sha256": "43be6645879400070bc1adb7825a190d1068761de325a069a070af66a0e1d123"
+    },
+    {
+      "path": "src\\yelplens\\topics.py",
+      "bytes": 4789,
+      "sha256": "a3e551811f3b2fa0b992218f83294c4c2b762c2133797bc23ab9f7c4d412d1c4"
+    },
+    {
+      "path": "src\\yelplens\\uncertainty.py",
+      "bytes": 5649,
+      "sha256": "c5e37475fd67e20bd337f9fe0ac795d978228393eff5c9bd5c8e5651babbe65e"
+    },
+    {
+      "path": "src\\yelplens\\verification.py",
+      "bytes": 7083,
+      "sha256": "614b1f86ab6c5e55984364cc6c9b00b483d984a37ee0538d6dc317a94df917a2"
+    }
+  ],
+  "scope": "Original results, figures, reports, models, original notebooks, source modules and prior protocols; mutable runtime logs excluded"
+}

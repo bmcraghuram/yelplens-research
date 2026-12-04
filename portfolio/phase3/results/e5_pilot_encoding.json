@@ -1,0 +1,22 @@
+{
+  "status": "complete",
+  "model": "intfloat/e5-small-v2",
+  "revision": "ffb93f3bd4047442299a41ebb6fa998a38507c52",
+  "max_length": 128,
+  "prefix": "query: ",
+  "normalization": "L2",
+  "pooling": "attention-masked mean",
+  "dtype": "float32",
+  "source_sha256": "7fbbf86884ca22b0334694df32b191811a5146db1959c65acd3ba6325dfb4c66",
+  "parameters": 33360000,
+  "rows": 1450,
+  "computed_rows": 1450,
+  "reused_rows": 0,
+  "encoder_inference_seconds_this_run": 70.08961970012751,
+  "initialization_seconds": 0.4669833999942057,
+  "total_seconds": 71.81430369999725,
+  "artifact_sha256": "a775b8589d2b2b65131217dfc4f9cd4cd2f6ca780891aead77db54916b59e32f",
+  "embedding_cache_identity": "f35befd65794a505a48f72227e3aec64a8ca8a34bc5d51dc2e9d029e87feeb75",
+  "threads": 2,
+  "scope": "model inference and frozen feature extraction only; no new confirmation labels read"
+}

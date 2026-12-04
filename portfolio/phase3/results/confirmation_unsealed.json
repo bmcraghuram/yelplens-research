@@ -1,0 +1,6 @@
+{
+  "utc": "2026-12-04T02:20:16.942190+00:00",
+  "selection_freeze_sha256": "90c01bb16cd4c23668a39e967a3c8e5ea81348c870fad0c726436613dbce8d55",
+  "labels_sha256": "29a52e796baa251af74c4331f1b02283582cdd9af3f72a5f075025c221d67f38",
+  "status": "first new-cohort metric evaluation starts after immutable choices; cohort is below planned size"
+}

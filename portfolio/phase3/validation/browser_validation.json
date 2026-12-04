@@ -1,0 +1,1174 @@
+{
+  "status": "passed",
+  "route_checks": [
+    {
+      "page": "overview",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "provenance",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "trends",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "sentiment",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "topics",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "drift",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "calibration",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "adaptation",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "concerns",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "impact",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "failures",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "limitations",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "p2_benchmark",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "p2_topics",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "p2_detectors",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "p2_updates",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "p2_risk",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "p2_business",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "p2_hypotheses",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "p2_evidence",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "p3_encoders",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "p3_adaptation",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "p3_neutral",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "p3_topics",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "p3_temporal",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "p3_efficiency",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "p3_reliability",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "p3_business",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "p3_hypotheses",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "p3_evidence",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "page": "overview",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "provenance",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "trends",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "sentiment",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "topics",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "drift",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "calibration",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "adaptation",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "concerns",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "impact",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "failures",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "limitations",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "p2_benchmark",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "p2_topics",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "p2_detectors",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "p2_updates",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "p2_risk",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "p2_business",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "p2_hypotheses",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "p2_evidence",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "p3_encoders",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "p3_adaptation",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "p3_neutral",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "p3_topics",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "p3_temporal",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "p3_efficiency",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "p3_reliability",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "p3_business",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "p3_hypotheses",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "page": "p3_evidence",
+      "width": 390,
+      "status": 200
+    }
+  ],
+  "numerical_parity": [
+    {
+      "page": "p3_encoders",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_fusion_1000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_fusion_1000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_fusion_1000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_fusion_3000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_fusion_3000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_fusion_3000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_linear_1000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_linear_1000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_linear_1000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_linear_3000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_linear_3000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_linear_3000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_mlp_1000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_mlp_1000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_mlp_1000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_mlp_3000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_mlp_3000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_mlp_3000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_svm_1000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_svm_1000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_svm_1000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_svm_3000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_svm_3000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_svm_3000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "inspected_temporal",
+      "model": "minilm_fusion_1000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "inspected_temporal",
+      "model": "minilm_fusion_1000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "inspected_temporal",
+      "model": "minilm_fusion_1000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "inspected_temporal",
+      "model": "minilm_fusion_3000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "inspected_temporal",
+      "model": "minilm_fusion_3000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "inspected_temporal",
+      "model": "minilm_fusion_3000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "inspected_temporal",
+      "model": "minilm_linear_1000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "inspected_temporal",
+      "model": "minilm_linear_1000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "inspected_temporal",
+      "model": "minilm_linear_1000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "inspected_temporal",
+      "model": "minilm_linear_3000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "inspected_temporal",
+      "model": "minilm_linear_3000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "inspected_temporal",
+      "model": "minilm_linear_3000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "inspected_temporal",
+      "model": "minilm_mlp_1000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "inspected_temporal",
+      "model": "minilm_mlp_1000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "inspected_temporal",
+      "model": "minilm_mlp_1000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "inspected_temporal",
+      "model": "minilm_mlp_3000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "inspected_temporal",
+      "model": "minilm_mlp_3000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "inspected_temporal",
+      "model": "minilm_mlp_3000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "inspected_temporal",
+      "model": "minilm_svm_1000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "inspected_temporal",
+      "model": "minilm_svm_1000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "inspected_temporal",
+      "model": "minilm_svm_1000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "inspected_temporal",
+      "model": "minilm_svm_3000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "inspected_temporal",
+      "model": "minilm_svm_3000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_encoders",
+      "group": "inspected_temporal",
+      "model": "minilm_svm_3000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_frozen_1000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_frozen_1000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_frozen_1000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_frozen_3000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_frozen_3000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_frozen_3000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_head_only_1000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_head_only_1000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_head_only_1000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_head_only_3000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_head_only_3000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_head_only_3000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_lora_1000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_lora_1000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_lora_1000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_lora_3000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_lora_3000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_lora_3000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_partial_1000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_partial_1000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_partial_1000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_partial_3000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_partial_3000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "new_restaurants_exploratory",
+      "model": "minilm_partial_3000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "inspected_temporal",
+      "model": "minilm_frozen_1000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "inspected_temporal",
+      "model": "minilm_frozen_1000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "inspected_temporal",
+      "model": "minilm_frozen_1000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "inspected_temporal",
+      "model": "minilm_frozen_3000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "inspected_temporal",
+      "model": "minilm_frozen_3000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "inspected_temporal",
+      "model": "minilm_frozen_3000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "inspected_temporal",
+      "model": "minilm_head_only_1000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "inspected_temporal",
+      "model": "minilm_head_only_1000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "inspected_temporal",
+      "model": "minilm_head_only_1000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "inspected_temporal",
+      "model": "minilm_head_only_3000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "inspected_temporal",
+      "model": "minilm_head_only_3000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "inspected_temporal",
+      "model": "minilm_head_only_3000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "inspected_temporal",
+      "model": "minilm_lora_1000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "inspected_temporal",
+      "model": "minilm_lora_1000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "inspected_temporal",
+      "model": "minilm_lora_1000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "inspected_temporal",
+      "model": "minilm_lora_3000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "inspected_temporal",
+      "model": "minilm_lora_3000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "inspected_temporal",
+      "model": "minilm_lora_3000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "inspected_temporal",
+      "model": "minilm_partial_1000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "inspected_temporal",
+      "model": "minilm_partial_1000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "inspected_temporal",
+      "model": "minilm_partial_1000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "inspected_temporal",
+      "model": "minilm_partial_3000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "inspected_temporal",
+      "model": "minilm_partial_3000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_adaptation",
+      "group": "inspected_temporal",
+      "model": "minilm_partial_3000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "balanced_batches_1000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "balanced_batches_1000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "balanced_batches_1000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "balanced_batches_3000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "balanced_batches_3000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "balanced_batches_3000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "focal_loss_1000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "focal_loss_1000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "focal_loss_1000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "focal_loss_3000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "focal_loss_3000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "focal_loss_3000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "lexical_contextual_fusion_1000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "lexical_contextual_fusion_1000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "lexical_contextual_fusion_1000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "lexical_contextual_fusion_3000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "lexical_contextual_fusion_3000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "lexical_contextual_fusion_3000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "ordinal_logistic_1000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "ordinal_logistic_1000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "ordinal_logistic_1000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "ordinal_logistic_3000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "ordinal_logistic_3000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "ordinal_logistic_3000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "ordinary_logistic_1000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "ordinary_logistic_1000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "ordinary_logistic_1000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "ordinary_logistic_3000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "ordinary_logistic_3000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "ordinary_logistic_3000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "ordinary_mlp_1000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "ordinary_mlp_1000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "ordinary_mlp_1000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "ordinary_mlp_3000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "ordinary_mlp_3000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "ordinary_mlp_3000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "weighted_cross_entropy_1000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "weighted_cross_entropy_1000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "weighted_cross_entropy_1000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "weighted_cross_entropy_3000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "weighted_cross_entropy_3000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "weighted_cross_entropy_3000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "weighted_logistic_1000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "weighted_logistic_1000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "weighted_logistic_1000_42",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "weighted_logistic_3000_123",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "weighted_logistic_3000_21",
+      "status": "passed"
+    },
+    {
+      "page": "p3_neutral",
+      "group": "new_restaurants_exploratory",
+      "model": "weighted_logistic_3000_42",
+      "status": "passed"
+    }
+  ],
+  "javascript_errors": [],
+  "views_are_local_only": true,
+  "annotation_submissions": "none; actual human work is still required"
+}

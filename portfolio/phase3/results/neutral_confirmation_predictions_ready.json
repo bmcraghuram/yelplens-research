@@ -1,0 +1,8 @@
+{
+  "status": "ready",
+  "neutral_prediction_sha256": "bcbd5b0bec166e118ee3cacf4ae65d0d2597a7a51d05c558ac4cb689e65abd44",
+  "classical_prediction_sha256": "56f8448d29b2d737a7bd623496d1888c48ecc75016c22335d61e4509ce5b0d4c",
+  "new_labels_accessed": false,
+  "classical_models": "original trained heads/vectorizers/calibration reused; no refitting",
+  "vader_probabilities": "unavailable; conventional compound-threshold predictions only"
+}

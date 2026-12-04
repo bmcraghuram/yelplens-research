@@ -1,0 +1,165 @@
+{
+  "scope": "four exploratory subgroup/head comparisons; not new-cohort confirmatory tests",
+  "rows": [
+    {
+      "group": "temporal_seen_restaurant",
+      "selected_method": "focal_loss",
+      "baseline": "ordinary_logistic",
+      "restaurants": 284,
+      "fixed_seeds": 3,
+      "replicates": 1000,
+      "mean_macro_f1_difference": 0.04577088559679169,
+      "macro_difference_ci95": [
+        0.031124607448824823,
+        0.061676804948311625
+      ],
+      "mean_class_f1_difference": [
+        -0.004319423556979267,
+        0.13937448753929374,
+        0.0022575928080605934
+      ],
+      "class_difference_ci95": [
+        [
+          -0.012106340728280415,
+          0.0045913451861024045
+        ],
+        [
+          0.09891957085031862,
+          0.18270744170527697
+        ],
+        [
+          -0.002220242037008239,
+          0.0068762924483938385
+        ]
+      ],
+      "seed_macro_differences": [
+        0.039435099542271534,
+        0.04932765458679511,
+        0.04854990266130832
+      ],
+      "centered_bootstrap_p": 0.000999000999000999,
+      "interpretation": "Each restaurant draw is shared across seeds and both models; seed results are averaged within the draw, never stacked as independent reviews.",
+      "holm_p": 0.003996003996003996
+    },
+    {
+      "group": "temporal_seen_restaurant",
+      "selected_method": "focal_loss",
+      "baseline": "ordinary_mlp",
+      "restaurants": 284,
+      "fixed_seeds": 3,
+      "replicates": 1000,
+      "mean_macro_f1_difference": 0.004551199015957762,
+      "macro_difference_ci95": [
+        -0.003191635513059376,
+        0.012368214102105441
+      ],
+      "mean_class_f1_difference": [
+        -0.004612827270028208,
+        0.022491558441699522,
+        -0.004225134123798028
+      ],
+      "class_difference_ci95": [
+        [
+          -0.011049075238365931,
+          0.0015939297666498092
+        ],
+        [
+          0.0016223715943390635,
+          0.044245560104316725
+        ],
+        [
+          -0.006356614152573894,
+          -0.0019349191454656953
+        ]
+      ],
+      "seed_macro_differences": [
+        0.0038739920951808005,
+        0.0029468758582426036,
+        0.006832729094449874
+      ],
+      "centered_bootstrap_p": 0.27672327672327673,
+      "interpretation": "Each restaurant draw is shared across seeds and both models; seed results are averaged within the draw, never stacked as independent reviews.",
+      "holm_p": 0.5534465534465535
+    },
+    {
+      "group": "unseen_restaurant",
+      "selected_method": "focal_loss",
+      "baseline": "ordinary_logistic",
+      "restaurants": 73,
+      "fixed_seeds": 3,
+      "replicates": 1000,
+      "mean_macro_f1_difference": 0.0661642704331005,
+      "macro_difference_ci95": [
+        0.02974889861299973,
+        0.0912358466514634
+      ],
+      "mean_class_f1_difference": [
+        0.0003760724871729367,
+        0.19733929327788693,
+        0.0007774455342416017
+      ],
+      "class_difference_ci95": [
+        [
+          -0.017339151489400316,
+          0.015904377866624488
+        ],
+        [
+          0.09532512642918102,
+          0.2654918306826324
+        ],
+        [
+          -0.005071282873505617,
+          0.007174734190157479
+        ]
+      ],
+      "seed_macro_differences": [
+        0.05975544017007128,
+        0.07054278128967317,
+        0.06819458983955706
+      ],
+      "centered_bootstrap_p": 0.000999000999000999,
+      "interpretation": "Each restaurant draw is shared across seeds and both models; seed results are averaged within the draw, never stacked as independent reviews.",
+      "holm_p": 0.003996003996003996
+    },
+    {
+      "group": "unseen_restaurant",
+      "selected_method": "focal_loss",
+      "baseline": "ordinary_mlp",
+      "restaurants": 73,
+      "fixed_seeds": 3,
+      "replicates": 1000,
+      "mean_macro_f1_difference": 0.010477092240069189,
+      "macro_difference_ci95": [
+        -0.01575349967233666,
+        0.03121164570309496
+      ],
+      "mean_class_f1_difference": [
+        0.000269424139247465,
+        0.032155557515874046,
+        -0.0009937049349139453
+      ],
+      "class_difference_ci95": [
+        [
+          -0.013785986288346505,
+          0.01281850567817824
+        ],
+        [
+          -0.03906701451243255,
+          0.08853779548317792
+        ],
+        [
+          -0.005802711115127162,
+          0.003326721527231215
+        ]
+      ],
+      "seed_macro_differences": [
+        0.015308418711147187,
+        0.005208838789699577,
+        0.01091401921936097
+      ],
+      "centered_bootstrap_p": 0.37962037962037964,
+      "interpretation": "Each restaurant draw is shared across seeds and both models; seed results are averaged within the draw, never stacked as independent reviews.",
+      "holm_p": 0.5534465534465535
+    }
+  ]
+}

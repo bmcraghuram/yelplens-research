@@ -1,0 +1,1378 @@
+{
+  "status": "sharing permission unresolved; new empirical outputs local-only",
+  "agreements": [
+    {
+      "path": "Yelp JSON\\yelp_dataset\\Dataset_User_Agreement.pdf",
+      "sha256": "7919f32fe7e58dad6e58395a0b843c0e1b1179f3995889f34f9e8b59b749068e",
+      "contains_2021_terms": true,
+      "contains_2023_terms": false,
+      "academic_summary_exception": true,
+      "public_findings_review_clause": false,
+      "third_party_restriction": false
+    },
+    {
+      "path": "Yelp JSON\\Yelp Dataset Documentation & ToS copy.pdf",
+      "sha256": "af00f2c7e37c138ff1f52be14993de398436ca5829188d30cc8303b70784f324",
+      "contains_2021_terms": false,
+      "contains_2023_terms": true,
+      "academic_summary_exception": true,
+      "public_findings_review_clause": true,
+      "third_party_restriction": true
+    }
+  ],
+  "applicability": "Both2021 and2023 texts are present locally; exact download click-through/acquisition chain and rights-holder correspondence are not independently established. Do not assume the older public PDF supersedes the bundled2023 text.",
+  "interpretation": [
+    "Section4 restricts sharing source Data and includes an exception for disclosures necessary for academic purposes. The exception is not a blanket open-source dataset license.",
+    "Section3 requires review before public presentation/publication of findings. A private repository is not public presentation, but private hosting alone does not establish all derivative-sharing rights.",
+    "The owner statement i am permitted records owner authorization; it does not independently prove written rights-holder permission or establish the exact scope of an academic exception.",
+    "This is an implementation audit of observed terms, not a definitive legal determination that a violation occurred."
+  ],
+  "potentially_restricted_paths": [
+    {
+      "remote_path": "portfolio/data_manifest.json",
+      "sha256": "a7d7795e64d7b937098bf87a4b0f48f66ebf04ab92e350b9ba268b5f08d7e33b",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/ABLATION_STUDIES.md",
+      "sha256": "2be48f6e58660cbf499899e3310d23762a3f9b6aad844771f50e547a9c5ba5f0",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/BUSINESS_IMPACT_REPORT.md",
+      "sha256": "fd55bb5ea8894c69b7db361adad3799d329a103ae9f9ab761f9a641e5c17aca2",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/CONSOLIDATED_RESEARCH_REPORT.md",
+      "sha256": "50123e099cdd12c6d9d3fea921782cb57893069feb41ccb2e46632fd8c0a657f",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/CONTRIBUTION_RECORD.md",
+      "sha256": "b60a584e4df3d1ea1ac663210b5f00f6519e31a7a40e26f6a5dcb9807924f5ae",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/DATA_CARD.md",
+      "sha256": "17ac197c2cb8c8f876aec0a8e6580eebd0ff2eda24a0551704291c596af60499",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/DATA_LICENSE.md",
+      "sha256": "ab4a3e223bc764803ca9058261bc0b958fa05a45f3e56487ac6c2e8fca12c809",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/DATA_PROVENANCE.md",
+      "sha256": "c18bc00df1aebbad5c6360f3803c1a532c62447ed1142c08f4159be019cde809",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/ENVIRONMENT_REPORT.md",
+      "sha256": "4f45e252c1768f0ecaa9f775e7283f3daf513e9d90c736376e19d18aad45f95c",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/EXECUTION_PLAN.md",
+      "sha256": "6468f24801b67a7e127690dd621187139a109c2889103b9b510b41ca88fac93e",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/EXPERIMENTAL_RESULTS.md",
+      "sha256": "aac9bca635a537105373f215c3a8f544bf22503dd34e843ec0002aee62b0feee",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/FACULTY_RESEARCH_SUMMARY.md",
+      "sha256": "4f722907a74ea7b6a1de222fb3cff8ce41c324c29b02934404d7f51129fd0ad0",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/FAILURE_ANALYSIS.md",
+      "sha256": "fdf7c9293b89142aac9f3db74a33b741a37d30f3c74070ebe69535d82de11c20",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/HYPOTHESES.md",
+      "sha256": "f79a2715bbb037d88360f841b42559f1cc29ef82e2e1cf9f8e7b9c00b8566981",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/INTERVIEW_QUESTIONS_AND_ANSWERS.md",
+      "sha256": "88cb304a5497f4f530607ed4a89e71b425c126e15dc907c741a6dc3213960635",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/LITERATURE_REVIEW.md",
+      "sha256": "5bd65a4ef669f52091c008b48316c6c30414bce5b37f0f4963acdf683dc50904",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/MATHEMATICAL_FOUNDATIONS.md",
+      "sha256": "5a46e5e311af5231d67ba39f4d480bb9fd330f2d533fa4415b12761679b6e819",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/MODEL_CARDS.md",
+      "sha256": "d79d37e3d8380ce3d471dc057ab9d1d352ee14a33ae9a1d94f80d5813d17661a",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/ORIGINAL_PROJECT_AUDIT.md",
+      "sha256": "30486790a88f1a0bf0805ef1c809e9dabb4c414ad0c4eb943009e987d9ef048a",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/phase2/ADAPTIVE_LEARNING_REPORT.md",
+      "sha256": "5ee6203efcd776ef1f41000f6b6f02f4d4017a32c889d52c71fdbba5c1395334",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/phase2/BUSINESS_PREDICTIVE_IMPACT_REPORT.md",
+      "sha256": "b4e79611d14c19b67644db61282612d495465bd0226d1c4c2ca6b3c920878baa",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/phase2/CONFIRMATION_SENSITIVITY_REPORT.md",
+      "sha256": "f34517835711271237c6e410b83ca00a06332bb51675a04d8c49b37b4d7c9a01",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/phase2/CONTEXTUAL_ENCODER_BENCHMARK.md",
+      "sha256": "96ec23a3d4350035c01a0244e00e23bdaf318e49e9e6578f5540c66a954e5b41",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/phase2/CONTRIBUTION_AND_AI_ASSISTANCE_RECORD.md",
+      "sha256": "b67f511f9b98d7f3b0e14ba0ac3fafe8ebfbdfbd6f5a0ad527b4889dc855c5d2",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/phase2/DRIFT_DETECTION_REPORT.md",
+      "sha256": "7832bd1f9550d0c38c763bca6c0f3982a06993bd2a29d32c2886f42098fe4c6d",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/phase2/FAILURE_ANALYSIS_REPORT.md",
+      "sha256": "3fee9c9360e14885efb624084f8e38115443dfe348c14c3f1e6941bbddc83f23",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/phase2/FINAL_CONSOLIDATED_RESEARCH_REPORT.md",
+      "sha256": "60018700d7f0dd7eaa12a59c996e3156632ff078280ca717ee9fc559b69ed3ac",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/phase2/INDEPENDENT_VERIFICATION_REPORT.md",
+      "sha256": "1660550aa48cc951c1f5220d08fb0c306d328632015045b6a31da7dc066b0711",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/phase2/PHASE1_EMPIRICAL_AUDIT.md",
+      "sha256": "efe94cf49f31261357bd7622578dfa75bc0540706d8e316c7752d656dcef548e",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/phase2/PHASE2_PROSPECTIVE_PROTOCOL.md",
+      "sha256": "4685edd49089ec3aec8b723a0b5b61159a179139f18a376b4eff64db19901931",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/phase2/QA_CORRECTIONS.md",
+      "sha256": "2471536ca5aa5316f5ecb667df5e82b1e4bd547843db1b845136968a6b7488da",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/phase2/RESEARCH_LIMITATIONS.md",
+      "sha256": "df3ebe923c42b7611fd0f38cc801ef9a3c688538e471c66cf1e8653f9b761f6c",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/phase2/STATISTICAL_ANALYSIS_REPORT.md",
+      "sha256": "3b16b44dcfdcab32a66f72b281c4b6ca8b90daa92e1d22422e04fb31eb59520b",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/phase2/TEMPORAL_TOPIC_DISCOVERY_REPORT.md",
+      "sha256": "396d1c9a6385126ebf8501c2170b524217154f62ec81cd00fe204bc40d636020",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/phase2/TRANSFORMER_ADAPTATION_REPORT.md",
+      "sha256": "cdfd321c84a46b92908a599c90ca6b7270313f18f02e2d18ab2738bd96f05928",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/PHASE2_MODEL_ACCESS.md",
+      "sha256": "7d44df440fe684e153e94d0355ec2853dc87effc876041be9974a2e0661e8522",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/PHASE2_PROTOCOL.md",
+      "sha256": "0edd8b5bee963c58f6791b578124bcd5bedf0d8a39f03d68ab4ae55135972ce0",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/PHD_RESUME_ENTRY.md",
+      "sha256": "1e2e9d5c198bb5edf9722f9c4d141581fc94e9d697e237c67284bc7b0e040d84",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/PROJECT_EXPLANATION_GUIDE.md",
+      "sha256": "832bef48b22f40a05276a94e27b50ad8d711babe325e38305aeb509278f8f062",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/REPRODUCIBILITY.md",
+      "sha256": "e8dd676a3a915b3f35e8f9e06f98a18eb9af1ef3a9233df485fd5573419fc887",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/RESEARCH_LIMITATIONS.md",
+      "sha256": "8a8831d3284bca71aa64e6577cc641f499c8d7bfe21501596e704a8f5838dc5d",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/RESEARCH_METHODOLOGY.md",
+      "sha256": "8f72c7a569a1b804622c0cb75cdc9ac2c46c9454dd842f3a0b4c20943cf96afd",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/RESEARCH_PROTOCOL.md",
+      "sha256": "5186fb1b5c100821c2c4045cddd8bca7c859315def468cff77b3e5079f340ea1",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/RESEARCH_QUESTIONS.md",
+      "sha256": "5e4c5a75ebc66590718c4c0aa4b93968fd23ddf49856fbb597daa422a0505a67",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/SOP_RESEARCH_PARAGRAPH.md",
+      "sha256": "5338f421408aefe61433742e2e4771efcb7a4420288658c7b404e1deb20a495a",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/docs/STATISTICAL_ANALYSIS.md",
+      "sha256": "d43bc7e1a357f7eb030c3108bfb29b57efc934395c8599d1d825db30ff1f4855",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/notebooks/audit_evidence.ipynb",
+      "sha256": "6f09f7c8774e4b2b1234854e9835bdb7dae916fc0e36ac66b7c8d726f53d83df",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "notebook may contain outputs or historical derived narrative; identifiers/quoted content and rights require review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/notebooks/audit_evidence_executed_LOCAL.ipynb",
+      "sha256": "9b028a98617622375fb86a3b429a856bf001fd0493bd3bd05e8c45f2a9fcee45",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "notebook may contain outputs or historical derived narrative; identifiers/quoted content and rights require review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/notebooks/phase2_evidence.ipynb",
+      "sha256": "eb7af0110c011b63800b26d31d45069f40330f4ef66635d4e3477d8b81fa5742",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "notebook may contain outputs or historical derived narrative; identifiers/quoted content and rights require review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/notebooks/phase2_evidence_executed_LOCAL.ipynb",
+      "sha256": "f2014f08688f65ceaa78fada59593332ed02702c704f76a0dc08d236a8bc6598",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "notebook may contain outputs or historical derived narrative; identifiers/quoted content and rights require review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/notebooks/research_evidence.ipynb",
+      "sha256": "39e387f12c80f459192ce49a92dafa9c30a12255bec9e45a3a46552bdac16e14",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "notebook may contain outputs or historical derived narrative; identifiers/quoted content and rights require review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/notebooks/research_evidence_executed_LOCAL.ipynb",
+      "sha256": "593b6f6f8a388946ec3f2375fbde4a661d29a3e2e0cf119bef0084c9ae0b53cf",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "notebook may contain outputs or historical derived narrative; identifiers/quoted content and rights require review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/PUBLICATION_PROVENANCE.json",
+      "sha256": "8fda71363cf49e238eecac099a04a33232af8f4d9dd85452d5f93766f08d3b2d",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "owner permission statement is not evidence of rights-holder authorization",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/README.md",
+      "sha256": "a34d4d29401c16fb4bf3748d9e7f7f77aa3d09c69e93d3e129d696b980ce3c4f",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/reference/original/original_sanitized.ipynb",
+      "sha256": "41a7fe2fbef533f1b712ced792c8af097c8bd8ed2c32517478d72c3787fd2f2d",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/main/business_backtest.pdf",
+      "sha256": "1746838992cf52dda937460bd0e25b39e26a3d4e9cda203859361e102d0d4d4e",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/main/business_backtest.png",
+      "sha256": "1dc5cb5efb5e6f469cbc2e15586d4b113bf5d120e58d0e3a1c2e2a6fa0a1972a",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/main/business_backtest.svg",
+      "sha256": "4d3b5e1d3cc72d76c39a2d7383a78ee55e062920807474ab66712733b20fb77f",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/main/calibration_selective.pdf",
+      "sha256": "41281111a14e2272e5cb5d124b314b6464007c46ab81e8bfaa6d5b70fa64448c",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/main/calibration_selective.png",
+      "sha256": "eaf67857681c67041e86ebc3a27e9a6d7d201dcb9308000f3f075bf7c30433d6",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/main/calibration_selective.svg",
+      "sha256": "5a5aa7d2ca7bf8f0bd3a847243ae9571f92452db5659f9797cd86b7dbb96a93f",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/main/drift_timeline.pdf",
+      "sha256": "44c56079a1d85c8df646f6b17fb9d5a316ea88bae21c433c4d3f36905c65eca4",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/main/drift_timeline.png",
+      "sha256": "dce58b98b72d82cc83614c992b5513de5503dfe23625c05fedb3432b59dbb70a",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/main/drift_timeline.svg",
+      "sha256": "750fa01edd23e9b202b3629d8c876e0c67b4091bea7e913a62b8ad4de7acc3e2",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/main/longitudinal.pdf",
+      "sha256": "aab1ebf2b30274e1ecc280f95fec15285b796b75ba9b345a095150ddebe0e291",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/main/longitudinal.png",
+      "sha256": "0de36ce0d33a94501358c3135c07529d3468895d5a7191b54fd3ac528435bc7a",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/main/longitudinal.svg",
+      "sha256": "3972a9f4ace2dd05114f9642acfab1c3691932bb1a07e1ecd7dc1174e44da815",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/main/sentiment_comparison.pdf",
+      "sha256": "698e56139abf22727a1c85011b661b78a6a2a112a4c31b3c680d97aa50d899eb",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/main/sentiment_comparison.png",
+      "sha256": "44344458f0c6c3cb5168928bb155a7da92c867b2f346cdd1c424300982eac3b2",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/main/sentiment_comparison.svg",
+      "sha256": "33109333f6b931df03273bd28e5f2fa5817acb53c8d452dd47c6cd4f0c06f3e0",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/main/topic_evolution.pdf",
+      "sha256": "2f397e0eb1b7d69ebffe1df3a7f8634f8ecd395c9ac55f0d00d28f9453969615",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/main/topic_evolution.png",
+      "sha256": "3643de98f66713347c5c0d6afdae7bbd5f0731751a64633ff1193248cdf867bb",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/main/topic_evolution.svg",
+      "sha256": "950a7bb37350eb0d0a3dad29ce4ea9256503fe8b5db54c9c121c7f7e10a1b060",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/main/update_policies.pdf",
+      "sha256": "bc0f5a145cf727d9fbfdca3e5d4a449220feaad31419b8ed2e5c5d04c2f5d849",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/main/update_policies.png",
+      "sha256": "a63accf8e181fcf0e6b5827248c7cd24e8158950ccdf19ab08c0da9a351d4410",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/main/update_policies.svg",
+      "sha256": "6e365fe268766c212dc34e4526cced685ccb10d2dd7ea1f03c36df6b60d85d93",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/phase2/accuracy_efficiency.pdf",
+      "sha256": "5eca4d09011abd233fff41fc5fe8f1a36c1d64f4b5a8557ea400ee847f5fdece",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/phase2/accuracy_efficiency.png",
+      "sha256": "4e74b79c88184f56e2062e8d2dc29d04c18210ce465e0691ea8cdbfb6c791394",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/phase2/accuracy_efficiency.svg",
+      "sha256": "c3025e2c456ce517fc5943647e475f40968525e84a16e62839cc77b02f25a589",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/phase2/business_backtest.pdf",
+      "sha256": "054f1ed7b49485579568552587413be204c4810156703b0ad0238b3c45255d99",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/phase2/business_backtest.png",
+      "sha256": "a27d02bd8a8ce9ff45652bf95d070b80e95e3e02cdfaa26577343c5d15f58390",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/phase2/business_backtest.svg",
+      "sha256": "47f9751aa9c7bea563ddb45541aa2bb0427cb899c357a97026c237db2e6ffa66",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/phase2/confirmation_models.pdf",
+      "sha256": "24c929d1474b812366e577476028d55ea161626d452516f56e343a0847b0c7cb",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/phase2/confirmation_models.png",
+      "sha256": "e7fc5756b4b16699f3c93e85b08ee1d720353d6c7f4b49053b82dd11ab3be479",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/phase2/confirmation_models.svg",
+      "sha256": "2cbff4fb4e2bfd7b42073d74e4ab88b22752cc43cdb6ac32dc69223082c5a051",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/phase2/drift_timeline.pdf",
+      "sha256": "ce5feac02cdb4c3afd79fc96296ec90d53f99e9ea28b936b5b1a4bbdc103e720",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/phase2/drift_timeline.png",
+      "sha256": "faa19e1bcb0624ec828e1d119aa2b640d1165233bb064632e65cab2e0ea82120",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/phase2/drift_timeline.svg",
+      "sha256": "f103e566682c234bb8e4143be5b0af39b5a58a43867f21359ad30b3864d550ed",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/phase2/topic_prevalence.pdf",
+      "sha256": "f1da4011d102b925b0274be9bd4ef9d143e4f49da0ab71cdc2c8acbedfa702fd",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/phase2/topic_prevalence.png",
+      "sha256": "0c6c76c67e1f18730044eeb2db40a86e28ac7c9e6aac8c4732af3de747308a14",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/phase2/topic_prevalence.svg",
+      "sha256": "68f28bbe45a1adde8a081587f1d13448a6b9358ed2f05c7f8b3685a592f9f869",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/phase2/update_policies.pdf",
+      "sha256": "ecdb6455f8c4f32d8392b5eb08c24d5623cca0eb88bd04ef478920b256e5e7df",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/phase2/update_policies.png",
+      "sha256": "9441f86926ea76b59063dcbe362a9f30a2b58500c6ac9419ff07643733a217f4",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/phase2/update_policies.svg",
+      "sha256": "4d8cb0b6e1bfbb916fdb43bd5477c76dd35d1c234f48a6dbe5789e060cce6659",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/pilot/longitudinal.pdf",
+      "sha256": "5f23c462a0a40c5093d3bafab483abb745a548b35c9d76e7ec947de50646dd9d",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/pilot/longitudinal.png",
+      "sha256": "277a18278f4e655ce48b737d99088c57eb203477310d7a7c09a23394b56aae59",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/pilot/longitudinal.svg",
+      "sha256": "641be4819ffa37df223840be067f3a2d9fce3abe92f027988ca144594590cc5b",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/qa/executed_tests.pdf",
+      "sha256": "847ca7ffb8405e256853faa7e6e682b15dace64d8bce6026d8b740a98150b1d9",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/qa/executed_tests.png",
+      "sha256": "52536d69b9651d9249eb7d76543a4815167ddab3d19563b54a0761828634882a",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/figures/qa/executed_tests.svg",
+      "sha256": "8f25dd3e11ba279e786b2150c17a13f1844be8a4fcc1ee592eba63b729aedd37",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/reports/MANUSCRIPT_DRAFT.md",
+      "sha256": "a01c85587fa5566c973da1522b3505ab15d7bf77769536502ddcf46c780e6dc4",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/reports/MANUSCRIPT_DRAFT.pdf",
+      "sha256": "4c07813efbdef4b8b63af416998abffad7962d5ca0517baefd9131dca80bc60e",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/reports/phase2/MANUSCRIPT_DRAFT.md",
+      "sha256": "5c9a13724d9f8a2ab6dae7d4eb27953118a3bdfd5edf302a8b18e4f89d759285",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/reports/phase2/MANUSCRIPT_DRAFT.pdf",
+      "sha256": "774d36f08b7ff95d1d77800420937262dc2df5ea9a6530be50bcb81fd2178c9a",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/reports/phase2/TOPIC_APPENDIX.md",
+      "sha256": "d525d4321f4ca981210c81751c4259291c0f2bdea27772bff9b242b3961bac2c",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "data-derived figure or manuscript; academic exception and any public-release review apply",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/attrition.json",
+      "sha256": "a6566de23b563ea3e316af481474cec56f3a04f8288b21ec8f9b3c233eb9dfaf",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/main/adaptation.json",
+      "sha256": "70b4824565a43f5552f1bfe68bb2ea7d004ed2ea1eadc9e077c821ed7c37e65d",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/main/adaptation_verification.json",
+      "sha256": "dbb42935ee0cfc9f4f3e9e7b8e51815d400ff98f4042e171ecb337b975fb9553",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/main/annotation_status.json",
+      "sha256": "75ef5ed769c0cc6ed5fee6dde89fec920c87d3a7f1876ea14890490c0515fad8",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/main/checkins.json",
+      "sha256": "a799885209c5ccbb82f9c0bd8759f8c4d6330cc63a1056933fd75f4279e62968",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/main/cohort.json",
+      "sha256": "ce662bb84b18f708441f878a33ea54e417f87830474822325981b7e526e7cd26",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/main/completed.json",
+      "sha256": "027c50267eb3c2e663c3e645d2473df5a4ebf3888c3ec20fdc4124b93ac03333",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/main/drift.json",
+      "sha256": "cad15e0afd34834982f11a0df3a7d5f456a3deec7cb4f56f45900142c6bc7ad8",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/main/drift_sensitivity.json",
+      "sha256": "c4babc109a5eada3c08c1305d1cbae9562f28ec199d4d32cfe187bbe69ab2b40",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/main/eda.json",
+      "sha256": "db29332c52a1d894a94fd86775e29f4a8131da46090ea6b4c047c74344fbec1c",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/main/embeddings.json",
+      "sha256": "83a0dfc17da87c83cfe148dc289094e441e86213703949db9a4c5fcc5e57faf3",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/main/extended_verification.json",
+      "sha256": "cf5496149adf40453f1f1f2d74321bb2e14220599871f132a5b4117071a86511",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/main/failure_analysis.json",
+      "sha256": "0ab41ca96aa1854139181a01c5015af65c4e335c442338f01d01a3ac4e71cd8a",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/main/finalized.json",
+      "sha256": "d844305190529abd9fb8537e041318288bce83b76d2e0442b9e623039f24b650",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/main/impact.json",
+      "sha256": "30e8c8051a1098e7997457d4cf4e2e853d5fa2118ca56c66372d0f988e72aae2",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/main/model_selection.json",
+      "sha256": "05d11204a7a4f301302b331d479420f7b0e83ff0f4ca5ca201508c00f0c4286c",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/main/representativeness.json",
+      "sha256": "45789318e5392366dd1b09479d710c3a35910471f7756b5756e14c024297c278",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/main/sensitivity.json",
+      "sha256": "d081a826f05fe7edcc2781285db235c0951ef46d0fdf363bd3a0f81c7e006fb0",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/main/sentiment.json",
+      "sha256": "ba8c7d1f3b8391a48e83e55515a47969ed044ed51e819e0ea361fd9d95660d8b",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/main/statistical_intervals.json",
+      "sha256": "4c1dbd4affeeec47ad4612e1e3d6664af1ac1778c8781375e1986a7ba2879f30",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/main/topic_bootstrap.json",
+      "sha256": "33321116564d3645d565305f7ddb41472b46b8cd625784885ded7dffdd10ee08",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/main/topics.json",
+      "sha256": "5563bf0caaf7bafadb5201538a9bd5f320614c7904037556aae20e363c8925b6",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/main/uncertainty.json",
+      "sha256": "74b8620c65d1ba7cdb5cae10b1cb72c72ba8e51fae2378fc08b81bf3cd523841",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/main/verification.json",
+      "sha256": "4ec3b6cfb6628f84b4f7fe47b1fb4691f5cd3f857d03df1a11b53bf34171b46e",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/phase2/adaptation_confirmation.json",
+      "sha256": "4a59246b351de858f672eaaa26330490127819fb7247b1d0ccbaccf65bad09cd",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/phase2/adaptation_controlled_trials.json",
+      "sha256": "660a6eb6692361b0c7281313fbf4a0ba6a2bc68abbe963248fd2ecd88166b1a8",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/phase2/adaptation_selection.json",
+      "sha256": "ca2c940dd1e58b209e1029db6da3bd30ef742d904f61bb5337f75dd06cbc1c90",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/phase2/adaptation_trials.json",
+      "sha256": "09ec3384bfe8e90cd2a8e6d91d0bc61c48cb21c9a1b9a94b66e12807fb25cda5",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/phase2/annotation_status.json",
+      "sha256": "89ec24c1bc045fe6a4d11a4714d390d71c5955d756b0819f3489a33e59ff7c53",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/phase2/business.json",
+      "sha256": "22361d7c2713da93fea3f2e18d24821b79dd9b15cdd578d1f2bc92f9fcd2f5db",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/phase2/business_pre_alert_audit.json",
+      "sha256": "d6d422d4617afc9dd868d6a16f6ac8e2505064ceb1c8fcd483617a5c10deb982",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/phase2/business_selection.json",
+      "sha256": "8914b42708641c2d5b582a2b5f562df53a7bf0b0dbc53425a0bdad762c5ac1a0",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/phase2/confirmation_manifest.json",
+      "sha256": "05d79396f862082b7fa6c61ffb79cdec59acb5a681e3aea0e84e43349e003295",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/phase2/confirmation_sensitivity.json",
+      "sha256": "c2cf1fe1adcae25d28af9b136526263b0c7cae67323479f5defccbf159e2dfc4",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/phase2/dependencies.json",
+      "sha256": "0e49dbad852686fedd1e28936eea89951a7041934f3baa0b9e890f99e8115c71",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/phase2/detector_freeze.json",
+      "sha256": "2aa240dc626e2682c87da23ed54892975065ed737835950d9ab3f115a80a8abb",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/phase2/development_random_head_pilot.json",
+      "sha256": "09ec3384bfe8e90cd2a8e6d91d0bc61c48cb21c9a1b9a94b66e12807fb25cda5",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/phase2/independent_verification.json",
+      "sha256": "28837dd62ea98123b2c0aa51c6d790f8edbf1f512e3dea37caa74ef044938589",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/phase2/matched_budget.json",
+      "sha256": "a0d4ac2d46c9492b2cf026bd848065d38f64ceefa2824fbdc1e0a2bca70051f1",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/phase2/monitoring.json",
+      "sha256": "4f09bcb364a61107637ae7794d948f1626d397fc5a2a0e20ae4e73e93f0a380e",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/phase2/phase1_audit.json",
+      "sha256": "2443c3a14f5d293afdca99e06b1286388db9cf07d61f6edd82b6fe4c129e6d7f",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/phase2/phase1_preservation.json",
+      "sha256": "13973ed30d424ac53449218f5f2d7264d6dd292162b52d4ba74153ce37f38263",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/phase2/pre_confirmation_freeze.json",
+      "sha256": "5b301444f7ff0f8593a20249605df13233f71f08f547b111195eb069b82f3d2b",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/phase2/protocol_freeze.json",
+      "sha256": "6e31762f76d63aba1ed641788f91f5facd110e891f7c3e146ea2875ce990d98d",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/phase2/report_generation.json",
+      "sha256": "5c5f34dcbd1d7aa2b756b769ecc259d9dd07dc330961fea401871637f376c254",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/phase2/temporal_topics.json",
+      "sha256": "e9813be62baec2651794943b06ca273580cff9116a30ee3e4bb6cca568ea0583",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/pilot/adaptation.json",
+      "sha256": "ce02145a2394c15cc052f292d1196cc2986f546b93e2f4bd8e6a0771db753751",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/pilot/annotation_status.json",
+      "sha256": "f9da78d6368298ecfbe5dbfc250608407e5c94e17c01d7823ee7fdafa9b7e11a",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/pilot/checkins.json",
+      "sha256": "31a1971b0393b1d40744bac162145d1d3534c5ea1655cd305f47f86814d4f3e1",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/pilot/cohort.json",
+      "sha256": "0cf0e6b6b49e7d9afdb26cce709a50fe95f4676e087fd7d6b46fadbb91cd289c",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/pilot/completed.json",
+      "sha256": "6176e91801cb6d049136b481cc5f23ac9d62f8ae67db0266c5516e28848034a0",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/pilot/drift.json",
+      "sha256": "3bb101b83b9a76f3984c5f179b51419dd2122d94da20b7007bef2ae8a5f56d7e",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/pilot/eda.json",
+      "sha256": "85cbe10075b1d97db1edc2af2f6d87f25c6d7beb912a902749d7eb0c9029598c",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/pilot/embeddings.json",
+      "sha256": "f127aef506cc2a29f5935422aa72a3a4d58bb10f3a6e690579067f4ce9e3c413",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/pilot/failure_analysis.json",
+      "sha256": "b94463ea4ccd234bc6fa023888ccf9fe6afcd886b82451d798dc5d33098aa3f7",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/pilot/impact.json",
+      "sha256": "6d367176593902611a293e202bcb4d3cb673404ec0a71c8b2e0716add82e9e09",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/pilot/model_selection.json",
+      "sha256": "54bf1ab2f3c83d1a6e5cfeabfebb8ec08a5f527305c846352dd260ac590abcb2",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/pilot/representativeness.json",
+      "sha256": "d4d6c38e10698c456d6e5a5dce95f790bd351eb828432aee8619329c616e9385",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/pilot/sensitivity.json",
+      "sha256": "1d0523318d339fa6f5948d2ddf18009c14c5530a0fc7d96ff1d27333ac710a2f",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/pilot/sentiment.json",
+      "sha256": "17094294a32e9b8b7625a28f995e3ec99dd0c3916a2385c8d63c13059d184a25",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/pilot/statistical_intervals.json",
+      "sha256": "22b0a0977b8008393d6b1a7d6fc7635f68255715262813446e5417a7ea155ed1",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/pilot/topics.json",
+      "sha256": "04972668bbf09d1a4730a946e5823317268fe06cafe00eac54ef0ae394084bef",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/pilot/uncertainty.json",
+      "sha256": "45b192a940c12c42c541b85a96f7d1ccff3b2cec16d6a0826cc752e3c989784c",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/research/results/pilot/verification.json",
+      "sha256": "d0cb5b79e0c00cdcab1b116e22e232647e7913d74106e7b97a65e07f9ee56edc",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/tables/phase2_drift_timeline.csv",
+      "sha256": "768063b1d0f4cae44517807be234676243a4a13d63360c8992128416f9f27782",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/technical_handoff/ACCEPTANCE_STATUS.json",
+      "sha256": "ac6f98a082c6a441f44d8445f819993494784fb243fb3276b37c3f8c2347a477",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/technical_handoff/ARTIFACT_MANIFEST.json",
+      "sha256": "9c04e5fc0b22067169d6397ee8d9e60b93adfe771e1e59c3165eb073ca37229b",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/technical_handoff/CONTRIBUTION_RECORD.md",
+      "sha256": "b60a584e4df3d1ea1ac663210b5f00f6519e31a7a40e26f6a5dcb9807924f5ae",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/technical_handoff/FINAL_VALIDATION_REPORT.md",
+      "sha256": "5f9f5d99ce4b73e0199b54f63c7cd47f7315c0c68518dbe863a937ce1ed97e3d",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/technical_handoff/GIT_RELEASE_RECEIPT.json",
+      "sha256": "3d70161b2160ef310f4559aed1f651d1045aa111b7ccc699a4116a4d0e5a9004",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/technical_handoff/phase2/FINAL_EVIDENCE_REPORT.md",
+      "sha256": "ec5ec1113d490d515e8ea8d6793ab189eab8c6eeac1450e02513b34d1efd73bb",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/technical_handoff/phase2/PHASE2_FINAL_OWNER_REPORT.md",
+      "sha256": "51fe46e6d1a77b77ea691c7351e98dbd6bac71831cc9435b3b14b43a808049a2",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/technical_handoff/phase2/PHASE2_FINAL_VALIDATION_REPORT.md",
+      "sha256": "74ab5deee075000bbeac01e2e88069bd37a975ea8530653d8d2c3c4e810d3057",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/technical_handoff/phase2/PHASE2_GIT_RELEASE_RECEIPT.json",
+      "sha256": "971090f4cc92f60044ea5d58cfb8c3048fe743d818a171fdcb67c77bd9c725c0",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/technical_handoff/phase2/PHASE2_OWNER_COMPLETION_REPORT.json",
+      "sha256": "f656476affe35742df09f21ba10cfb5e3b60c74a2a5dc531318c0732832c924b",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/technical_handoff/PROJECT_SUMMARY.md",
+      "sha256": "fc5c04ad7674be1b1e6e264dbff1d4560bf0e2e8e14cb871f6ea30829ff2e15c",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/technical_handoff/RELEASE_CHECKLIST.md",
+      "sha256": "d8d145fa02cfcd1269ba3dc5bbc604e4265def3db06e09205915b8d9138aafb2",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "academic aggregate or derivative output; agreement scope/academic exception requires review",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/validation/environment.json",
+      "sha256": "b0c32980b40512e93c0cdd32bb6dfae88459f7d07a67b0372326aecf0b1bc628",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "software/environment evidence; inspect embedded empirical metrics and machine-specific information",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/validation/phase2_browser.json",
+      "sha256": "6102a034aa2a83e0da6ad307b4886d085ac663ae506f91e4cd2eb60e53326403",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "software/environment evidence; inspect embedded empirical metrics and machine-specific information",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/validation/phase2_clean_install.json",
+      "sha256": "ae95a179895563188a1cd808025bc704ebfe5c90b2878e6aa05a041e2970c5ec",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "software/environment evidence; inspect embedded empirical metrics and machine-specific information",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/validation/phase2_clean_model_reconstruction.json",
+      "sha256": "71c36a8eb25cdd1b4e54c58eee095a52e7131a47c94ed0f4114e82206c26b315",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "software/environment evidence; inspect embedded empirical metrics and machine-specific information",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/validation/phase2_clean_tests.xml",
+      "sha256": "3908802c207a5ea3cc9ddf54212385e60618dde027665cb656c4a905aaaedc29",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "software/environment evidence; inspect embedded empirical metrics and machine-specific information",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/validation/phase2_manuscript.json",
+      "sha256": "4a6ef32a57b1269321c74d50759d16bfb1b3f8d239f09c5fa368cbb6f470513e",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "software/environment evidence; inspect embedded empirical metrics and machine-specific information",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/validation/phase2_notebook.json",
+      "sha256": "9266e7d7ffd2c59593673dce8606eaa6ba47cf17cb0009ac12887f6d873ffa62",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "software/environment evidence; inspect embedded empirical metrics and machine-specific information",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/validation/phase2_pytest.xml",
+      "sha256": "047a35b3369e0b02edd6769e163c4eb26bcabfa13c70764e863166ae5ca3b0a7",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "software/environment evidence; inspect embedded empirical metrics and machine-specific information",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    },
+    {
+      "remote_path": "portfolio/yelplens-academic-deliverables.zip",
+      "sha256": "3c12d9fa9106e8df575d6b0903fabad93d8858355f2b5a27c8afd69e78b0fcae",
+      "classification": "review_required_not_independently_cleared",
+      "reason": "archive containing the full prior deliverable set; evaluate all enclosed artifacts",
+      "action": "retain current evidence pending explicit owner remediation decision; do not expand distribution"
+    }
+  ],
+  "remediation": [
+    "Freeze new empirical uploads. Preserve all local originals and existing Git history.",
+    "Obtain the applicable acceptance record and any rights-holder approval; document artifact scope and allowed audience.",
+    "If removal is required, ask the owner to authorize a regular deletion commit for exact paths; a regular deletion does not erase prior history.",
+    "Any history purge, remote artifact deletion, or repository access change requires separate explicit owner authorization. Do not force-push or rewrite history automatically.",
+    "Publish only source, tests, prospective protocol and methodology-only faculty summary while permission remains unresolved."
+  ],
+  "no_remote_deletions_or_history_rewrite": true,
+  "official_reference": "https://s3-media0.fl.yelpcdn.com/assets/srv0/engineering_pages/dc1cabe7cb95/assets/vendor/Dataset_User_Agreement.pdf"
+}

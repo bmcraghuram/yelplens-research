@@ -1,0 +1,138 @@
+{
+  "status": "executed",
+  "rows": [
+    {
+      "encoder": "minilm",
+      "head": "linear",
+      "encoding_seconds": 252.72549129958497,
+      "encoder_ms_per_review": 28.294389979801274,
+      "head_ms_per_review_including_loading": 0.0027060904028231164,
+      "estimated_total_ms_per_review": 28.2970960702041,
+      "macro_f1": 0.6121005854806914,
+      "sampled_max_encoder_rss_mib": 1464.72265625,
+      "pareto_frontier": true
+    },
+    {
+      "encoder": "minilm",
+      "head": "svm",
+      "encoding_seconds": 252.72549129958497,
+      "encoder_ms_per_review": 28.294389979801274,
+      "head_ms_per_review_including_loading": 0.006867110475482045,
+      "estimated_total_ms_per_review": 28.301257090276756,
+      "macro_f1": 0.6009910256238616,
+      "sampled_max_encoder_rss_mib": 1464.72265625,
+      "pareto_frontier": false
+    },
+    {
+      "encoder": "minilm",
+      "head": "mlp",
+      "encoding_seconds": 252.72549129958497,
+      "encoder_ms_per_review": 28.294389979801274,
+      "head_ms_per_review_including_loading": 0.0036944285139800643,
+      "estimated_total_ms_per_review": 28.298084408315255,
+      "macro_f1": 0.6199629699594928,
+      "sampled_max_encoder_rss_mib": 1464.72265625,
+      "pareto_frontier": true
+    },
+    {
+      "encoder": "minilm",
+      "head": "fusion",
+      "encoding_seconds": 252.72549129958497,
+      "encoder_ms_per_review": 28.294389979801274,
+      "head_ms_per_review_including_loading": 0.33714066639474666,
+      "estimated_total_ms_per_review": 28.63153064619602,
+      "macro_f1": 0.63537316073503,
+      "sampled_max_encoder_rss_mib": 1464.72265625,
+      "pareto_frontier": true
+    },
+    {
+      "encoder": "e5",
+      "head": "linear",
+      "encoding_seconds": 447.68306840010337,
+      "encoder_ms_per_review": 50.12125709808591,
+      "head_ms_per_review_including_loading": 0.003988706814495268,
+      "estimated_total_ms_per_review": 50.12524580490041,
+      "macro_f1": 0.7266274222970294,
+      "sampled_max_encoder_rss_mib": 1484.30859375,
+      "pareto_frontier": true
+    },
+    {
+      "encoder": "e5",
+      "head": "svm",
+      "encoding_seconds": 447.68306840010337,
+      "encoder_ms_per_review": 50.12125709808591,
+      "head_ms_per_review_including_loading": 0.008017199232908013,
+      "estimated_total_ms_per_review": 50.12927429731882,
+      "macro_f1": 0.7105090826995134,
+      "sampled_max_encoder_rss_mib": 1484.30859375,
+      "pareto_frontier": false
+    },
+    {
+      "encoder": "e5",
+      "head": "mlp",
+      "encoding_seconds": 447.68306840010337,
+      "encoder_ms_per_review": 50.12125709808591,
+      "head_ms_per_review_including_loading": 0.005678806498884686,
+      "estimated_total_ms_per_review": 50.1269359045848,
+      "macro_f1": 0.7301777042314924,
+      "sampled_max_encoder_rss_mib": 1484.30859375,
+      "pareto_frontier": true
+    },
+    {
+      "encoder": "e5",
+      "head": "fusion",
+      "encoding_seconds": 447.68306840010337,
+      "encoder_ms_per_review": 50.12125709808591,
+      "head_ms_per_review_including_loading": 0.4277899631283149,
+      "estimated_total_ms_per_review": 50.549047061214225,
+      "macro_f1": 0.6840503656702711,
+      "sampled_max_encoder_rss_mib": 1484.30859375,
+      "pareto_frontier": false
+    },
+    {
+      "encoder": "bge",
+      "head": "linear",
+      "encoding_seconds": 473.3269783000869,
+      "encoder_ms_per_review": 52.99227253695555,
+      "head_ms_per_review_including_loading": 0.0037779120587714946,
+      "estimated_total_ms_per_review": 52.99605044901432,
+      "macro_f1": 0.712893661787776,
+      "sampled_max_encoder_rss_mib": 1489.1484375,
+      "pareto_frontier": false
+    },
+    {
+      "encoder": "bge",
+      "head": "svm",
+      "encoding_seconds": 473.3269783000869,
+      "encoder_ms_per_review": 52.99227253695555,
+      "head_ms_per_review_including_loading": 0.007602403385323811,
+      "estimated_total_ms_per_review": 52.999874940340874,
+      "macro_f1": 0.7077550788036984,
+      "sampled_max_encoder_rss_mib": 1489.1484375,
+      "pareto_frontier": false
+    },
+    {
+      "encoder": "bge",
+      "head": "mlp",
+      "encoding_seconds": 473.3269783000869,
+      "encoder_ms_per_review": 52.99227253695555,
+      "head_ms_per_review_including_loading": 0.004321282262478045,
+      "estimated_total_ms_per_review": 52.99659381921803,
+      "macro_f1": 0.7304880997591122,
+      "sampled_max_encoder_rss_mib": 1489.1484375,
+      "pareto_frontier": true
+    },
+    {
+      "encoder": "bge",
+      "head": "fusion",
+      "encoding_seconds": 473.3269783000869,
+      "encoder_ms_per_review": 52.99227253695555,
+      "head_ms_per_review_including_loading": 0.4067294756254048,
+      "estimated_total_ms_per_review": 53.39900201258095,
+      "macro_f1": 0.7092712378845395,
+      "sampled_max_encoder_rss_mib": 1489.1484375,
+      "pareto_frontier": false
+    }
+  ],
+  "scope": "Frozen prespecified configurations, not selection on test outcomes; encoder and head profiles shown separately, combined per-review costs are estimates rather than directly timed end-to-end requests; shared-laptop costs, no dedicated microbenchmark; sampled maximum RSS is not guaranteed peak memory"
+}

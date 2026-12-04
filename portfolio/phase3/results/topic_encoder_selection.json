@@ -1,0 +1,18 @@
+{
+  "selected": "e5",
+  "development_only": [
+    {
+      "encoder": "minilm",
+      "linear_mean_development_macro_f1": 0.6226895709654331
+    },
+    {
+      "encoder": "e5",
+      "linear_mean_development_macro_f1": 0.7546705017860683
+    },
+    {
+      "encoder": "bge",
+      "linear_mean_development_macro_f1": 0.748840794789348
+    }
+  ],
+  "rule": "highest mean development Logistic macroF1 at3000; topic parameters still use development coherence/coverage/stability; no final outcomes"
+}

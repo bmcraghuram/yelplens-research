@@ -1,0 +1,22 @@
+{
+  "reviews": 1065,
+  "restaurants": 343,
+  "raw_city_labels": 9,
+  "eligible_unused_restaurant_reviews": 1067,
+  "target": 4000,
+  "minimum_target": 3000,
+  "sufficient_for_primary": false,
+  "date_min": "2021-01-01 00:57:18",
+  "date_max": "2021-12-31 19:28:16",
+  "membership_sha256": "3518ff25f0b621498d85dffa78f2ebe8ca7990164cf8cb9173b8047a37bf8fb4",
+  "features_sha256": "fbc62a16bc80a5f6509d1e854569d7162bd5cb25d4e9c4fac65307861dbeb737",
+  "sealed_labels_sha256": "29a52e796baa251af74c4331f1b02283582cdd9af3f72a5f075025c221d67f38",
+  "business_overlap": 0,
+  "review_overlap": 0,
+  "near_duplicate_prior_exclusions": 1,
+  "near_duplicate_within_exclusions": 1,
+  "prior_cohort_unique_reviews": 33991,
+  "excluded_restaurants": 1564,
+  "labels_status": "separate sealed file; not used for tuning or model/threshold selection",
+  "interpretation": "New actual restaurant/review membership from previously studied2021 source era; not a future-era holdout. Insufficient size must be reported rather than expanding inspected restaurants."
+}

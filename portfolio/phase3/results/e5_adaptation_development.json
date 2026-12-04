@@ -1,0 +1,1582 @@
+{
+  "status": "development_complete",
+  "encoder": "e5",
+  "trials": [
+    {
+      "name": "e5_frozen_1000_21",
+      "encoder": "e5",
+      "method": "frozen",
+      "training_n": 1000,
+      "seed": 21,
+      "trainable_parameters": 1155,
+      "optimization_steps": 0,
+      "best_epoch": 0,
+      "loss_curve": [],
+      "development": {
+        "n": 450,
+        "macro_f1": 0.7315170676414295,
+        "accuracy": 0.8888888888888888,
+        "balanced_accuracy": 0.721218133668045,
+        "macro_precision": 0.8159094083425941,
+        "macro_recall": 0.721218133668045,
+        "per_class_f1": [
+          0.8341708542713567,
+          0.4,
+          0.9603803486529319
+        ],
+        "confusion_matrix": [
+          [
+            83,
+            5,
+            4
+          ],
+          [
+            20,
+            14,
+            17
+          ],
+          [
+            4,
+            0,
+            303
+          ]
+        ]
+      },
+      "seconds_this_phase": 3.2836523999576457,
+      "reused_phase2_trial": false,
+      "original_training_seconds": null,
+      "max_length": 128,
+      "prefix_dtype": "float16",
+      "head": "identical warm-started linear head",
+      "class_reweighting": false,
+      "dropout": false,
+      "convergence": "bounded run; full convergence not claimed"
+    },
+    {
+      "name": "e5_head_only_1000_21",
+      "encoder": "e5",
+      "method": "head_only",
+      "training_n": 1000,
+      "seed": 21,
+      "trainable_parameters": 1155,
+      "optimization_steps": 125,
+      "best_epoch": 0,
+      "loss_curve": [
+        {
+          "epoch": 0,
+          "loss": null,
+          "development_macro_f1": 0.7315170676414295
+        },
+        {
+          "epoch": 1,
+          "loss": 0.4021299734711647,
+          "development_macro_f1": 0.7315170676414295,
+          "steps": 125
+        }
+      ],
+      "development": {
+        "n": 450,
+        "macro_f1": 0.7315170676414295,
+        "accuracy": 0.8888888888888888,
+        "balanced_accuracy": 0.721218133668045,
+        "macro_precision": 0.8159094083425941,
+        "macro_recall": 0.721218133668045,
+        "per_class_f1": [
+          0.8341708542713567,
+          0.4,
+          0.9603803486529319
+        ],
+        "confusion_matrix": [
+          [
+            83,
+            5,
+            4
+          ],
+          [
+            20,
+            14,
+            17
+          ],
+          [
+            4,
+            0,
+            303
+          ]
+        ]
+      },
+      "seconds_this_phase": 3.2768940000096336,
+      "reused_phase2_trial": false,
+      "original_training_seconds": null,
+      "max_length": 128,
+      "prefix_dtype": "float16",
+      "head": "identical warm-started linear head",
+      "class_reweighting": false,
+      "dropout": false,
+      "convergence": "bounded run; full convergence not claimed"
+    },
+    {
+      "name": "e5_partial_1000_21",
+      "encoder": "e5",
+      "method": "partial",
+      "training_n": 1000,
+      "seed": 21,
+      "trainable_parameters": 1775619,
+      "optimization_steps": 375,
+      "best_epoch": 2,
+      "loss_curve": [
+        {
+          "epoch": 0,
+          "loss": null,
+          "development_macro_f1": 0.7315170676414295
+        },
+        {
+          "epoch": 1,
+          "loss": 0.36345572847127916,
+          "development_macro_f1": 0.7879253269604206,
+          "steps": 125
+        },
+        {
+          "epoch": 2,
+          "loss": 0.31996662366390227,
+          "development_macro_f1": 0.8049518775512388,
+          "steps": 250
+        },
+        {
+          "epoch": 3,
+          "loss": 0.3015171350762248,
+          "development_macro_f1": 0.8009341252059698,
+          "steps": 375
+        }
+      ],
+      "development": {
+        "n": 450,
+        "macro_f1": 0.8049518775512388,
+        "accuracy": 0.9022222222222223,
+        "balanced_accuracy": 0.8018731261564721,
+        "macro_precision": 0.8093512767425811,
+        "macro_recall": 0.8018731261564721,
+        "per_class_f1": [
+          0.851063829787234,
+          0.5979381443298969,
+          0.9658536585365853
+        ],
+        "confusion_matrix": [
+          [
+            80,
+            10,
+            2
+          ],
+          [
+            13,
+            29,
+            9
+          ],
+          [
+            3,
+            7,
+            297
+          ]
+        ]
+      },
+      "seconds_this_phase": 76.87548709998373,
+      "reused_phase2_trial": false,
+      "original_training_seconds": null,
+      "max_length": 128,
+      "prefix_dtype": "float16",
+      "head": "identical warm-started linear head",
+      "class_reweighting": false,
+      "dropout": false,
+      "convergence": "bounded run; full convergence not claimed"
+    },
+    {
+      "name": "e5_lora_1000_21",
+      "encoder": "e5",
+      "method": "lora",
+      "training_n": 1000,
+      "seed": 21,
+      "trainable_parameters": 7299,
+      "optimization_steps": 375,
+      "best_epoch": 3,
+      "loss_curve": [
+        {
+          "epoch": 0,
+          "loss": null,
+          "development_macro_f1": 0.7315170676414295
+        },
+        {
+          "epoch": 1,
+          "loss": 0.399647570669651,
+          "development_macro_f1": 0.7558570950996414,
+          "steps": 125
+        },
+        {
+          "epoch": 2,
+          "loss": 0.3780663616657257,
+          "development_macro_f1": 0.7754301075268817,
+          "steps": 250
+        },
+        {
+          "epoch": 3,
+          "loss": 0.349968121945858,
+          "development_macro_f1": 0.8018029675638371,
+          "steps": 375
+        }
+      ],
+      "development": {
+        "n": 450,
+        "macro_f1": 0.8018029675638371,
+        "accuracy": 0.9022222222222223,
+        "balanced_accuracy": 0.7960476075432297,
+        "macro_precision": 0.8132338779698477,
+        "macro_recall": 0.7960476075432297,
+        "per_class_f1": [
+          0.8541666666666666,
+          0.5869565217391305,
+          0.9642857142857143
+        ],
+        "confusion_matrix": [
+          [
+            82,
+            8,
+            2
+          ],
+          [
+            14,
+            27,
+            10
+          ],
+          [
+            4,
+            6,
+            297
+          ]
+        ]
+      },
+      "seconds_this_phase": 54.79901089996565,
+      "reused_phase2_trial": false,
+      "original_training_seconds": null,
+      "max_length": 128,
+      "prefix_dtype": "float16",
+      "head": "identical warm-started linear head",
+      "class_reweighting": false,
+      "dropout": false,
+      "convergence": "bounded run; full convergence not claimed"
+    },
+    {
+      "name": "e5_frozen_1000_42",
+      "encoder": "e5",
+      "method": "frozen",
+      "training_n": 1000,
+      "seed": 42,
+      "trainable_parameters": 1155,
+      "optimization_steps": 0,
+      "best_epoch": 0,
+      "loss_curve": [],
+      "development": {
+        "n": 450,
+        "macro_f1": 0.7315170676414295,
+        "accuracy": 0.8888888888888888,
+        "balanced_accuracy": 0.721218133668045,
+        "macro_precision": 0.8159094083425941,
+        "macro_recall": 0.721218133668045,
+        "per_class_f1": [
+          0.8341708542713567,
+          0.4,
+          0.9603803486529319
+        ],
+        "confusion_matrix": [
+          [
+            83,
+            5,
+            4
+          ],
+          [
+            20,
+            14,
+            17
+          ],
+          [
+            4,
+            0,
+            303
+          ]
+        ]
+      },
+      "seconds_this_phase": 3.187359200033825,
+      "reused_phase2_trial": false,
+      "original_training_seconds": null,
+      "max_length": 128,
+      "prefix_dtype": "float16",
+      "head": "identical warm-started linear head",
+      "class_reweighting": false,
+      "dropout": false,
+      "convergence": "bounded run; full convergence not claimed"
+    },
+    {
+      "name": "e5_head_only_1000_42",
+      "encoder": "e5",
+      "method": "head_only",
+      "training_n": 1000,
+      "seed": 42,
+      "trainable_parameters": 1155,
+      "optimization_steps": 125,
+      "best_epoch": 0,
+      "loss_curve": [
+        {
+          "epoch": 0,
+          "loss": null,
+          "development_macro_f1": 0.7315170676414295
+        },
+        {
+          "epoch": 1,
+          "loss": 0.4022466871142387,
+          "development_macro_f1": 0.7315170676414295,
+          "steps": 125
+        }
+      ],
+      "development": {
+        "n": 450,
+        "macro_f1": 0.7315170676414295,
+        "accuracy": 0.8888888888888888,
+        "balanced_accuracy": 0.721218133668045,
+        "macro_precision": 0.8159094083425941,
+        "macro_recall": 0.721218133668045,
+        "per_class_f1": [
+          0.8341708542713567,
+          0.4,
+          0.9603803486529319
+        ],
+        "confusion_matrix": [
+          [
+            83,
+            5,
+            4
+          ],
+          [
+            20,
+            14,
+            17
+          ],
+          [
+            4,
+            0,
+            303
+          ]
+        ]
+      },
+      "seconds_this_phase": 3.340246199979447,
+      "reused_phase2_trial": false,
+      "original_training_seconds": null,
+      "max_length": 128,
+      "prefix_dtype": "float16",
+      "head": "identical warm-started linear head",
+      "class_reweighting": false,
+      "dropout": false,
+      "convergence": "bounded run; full convergence not claimed"
+    },
+    {
+      "name": "e5_partial_1000_42",
+      "encoder": "e5",
+      "method": "partial",
+      "training_n": 1000,
+      "seed": 42,
+      "trainable_parameters": 1775619,
+      "optimization_steps": 250,
+      "best_epoch": 1,
+      "loss_curve": [
+        {
+          "epoch": 0,
+          "loss": null,
+          "development_macro_f1": 0.7315170676414295
+        },
+        {
+          "epoch": 1,
+          "loss": 0.36376534751057626,
+          "development_macro_f1": 0.8080400153764232,
+          "steps": 125
+        },
+        {
+          "epoch": 2,
+          "loss": 0.32273489093780516,
+          "development_macro_f1": 0.8030705577088946,
+          "steps": 250
+        }
+      ],
+      "development": {
+        "n": 450,
+        "macro_f1": 0.8080400153764232,
+        "accuracy": 0.9066666666666666,
+        "balanced_accuracy": 0.7982191602033817,
+        "macro_precision": 0.8279407649683567,
+        "macro_recall": 0.7982191602033817,
+        "per_class_f1": [
+          0.8497409326424871,
+          0.6067415730337079,
+          0.9676375404530745
+        ],
+        "confusion_matrix": [
+          [
+            82,
+            8,
+            2
+          ],
+          [
+            14,
+            27,
+            10
+          ],
+          [
+            5,
+            3,
+            299
+          ]
+        ]
+      },
+      "seconds_this_phase": 49.363571499998216,
+      "reused_phase2_trial": false,
+      "original_training_seconds": null,
+      "max_length": 128,
+      "prefix_dtype": "float16",
+      "head": "identical warm-started linear head",
+      "class_reweighting": false,
+      "dropout": false,
+      "convergence": "bounded run; full convergence not claimed"
+    },
+    {
+      "name": "e5_lora_1000_42",
+      "encoder": "e5",
+      "method": "lora",
+      "training_n": 1000,
+      "seed": 42,
+      "trainable_parameters": 7299,
+      "optimization_steps": 375,
+      "best_epoch": 3,
+      "loss_curve": [
+        {
+          "epoch": 0,
+          "loss": null,
+          "development_macro_f1": 0.7315170676414295
+        },
+        {
+          "epoch": 1,
+          "loss": 0.4002973806262016,
+          "development_macro_f1": 0.7558570950996414,
+          "steps": 125
+        },
+        {
+          "epoch": 2,
+          "loss": 0.38242490488290787,
+          "development_macro_f1": 0.7687546026005339,
+          "steps": 250
+        },
+        {
+          "epoch": 3,
+          "loss": 0.3548241432905197,
+          "development_macro_f1": 0.8007111935683365,
+          "steps": 375
+        }
+      ],
+      "development": {
+        "n": 450,
+        "macro_f1": 0.8007111935683365,
+        "accuracy": 0.9022222222222223,
+        "balanced_accuracy": 0.7931348482366086,
+        "macro_precision": 0.8206482247744384,
+        "macro_recall": 0.7931348482366086,
+        "per_class_f1": [
+          0.8469387755102041,
+          0.5909090909090909,
+          0.9642857142857143
+        ],
+        "confusion_matrix": [
+          [
+            83,
+            7,
+            2
+          ],
+          [
+            15,
+            26,
+            10
+          ],
+          [
+            6,
+            4,
+            297
+          ]
+        ]
+      },
+      "seconds_this_phase": 52.96174489997793,
+      "reused_phase2_trial": false,
+      "original_training_seconds": null,
+      "max_length": 128,
+      "prefix_dtype": "float16",
+      "head": "identical warm-started linear head",
+      "class_reweighting": false,
+      "dropout": false,
+      "convergence": "bounded run; full convergence not claimed"
+    },
+    {
+      "name": "e5_frozen_1000_123",
+      "encoder": "e5",
+      "method": "frozen",
+      "training_n": 1000,
+      "seed": 123,
+      "trainable_parameters": 1155,
+      "optimization_steps": 0,
+      "best_epoch": 0,
+      "loss_curve": [],
+      "development": {
+        "n": 450,
+        "macro_f1": 0.7315170676414295,
+        "accuracy": 0.8888888888888888,
+        "balanced_accuracy": 0.721218133668045,
+        "macro_precision": 0.8159094083425941,
+        "macro_recall": 0.721218133668045,
+        "per_class_f1": [
+          0.8341708542713567,
+          0.4,
+          0.9603803486529319
+        ],
+        "confusion_matrix": [
+          [
+            83,
+            5,
+            4
+          ],
+          [
+            20,
+            14,
+            17
+          ],
+          [
+            4,
+            0,
+            303
+          ]
+        ]
+      },
+      "seconds_this_phase": 3.208257499965839,
+      "reused_phase2_trial": false,
+      "original_training_seconds": null,
+      "max_length": 128,
+      "prefix_dtype": "float16",
+      "head": "identical warm-started linear head",
+      "class_reweighting": false,
+      "dropout": false,
+      "convergence": "bounded run; full convergence not claimed"
+    },
+    {
+      "name": "e5_head_only_1000_123",
+      "encoder": "e5",
+      "method": "head_only",
+      "training_n": 1000,
+      "seed": 123,
+      "trainable_parameters": 1155,
+      "optimization_steps": 125,
+      "best_epoch": 0,
+      "loss_curve": [
+        {
+          "epoch": 0,
+          "loss": null,
+          "development_macro_f1": 0.7315170676414295
+        },
+        {
+          "epoch": 1,
+          "loss": 0.40230347722768783,
+          "development_macro_f1": 0.7315170676414295,
+          "steps": 125
+        }
+      ],
+      "development": {
+        "n": 450,
+        "macro_f1": 0.7315170676414295,
+        "accuracy": 0.8888888888888888,
+        "balanced_accuracy": 0.721218133668045,
+        "macro_precision": 0.8159094083425941,
+        "macro_recall": 0.721218133668045,
+        "per_class_f1": [
+          0.8341708542713567,
+          0.4,
+          0.9603803486529319
+        ],
+        "confusion_matrix": [
+          [
+            83,
+            5,
+            4
+          ],
+          [
+            20,
+            14,
+            17
+          ],
+          [
+            4,
+            0,
+            303
+          ]
+        ]
+      },
+      "seconds_this_phase": 3.201196699985303,
+      "reused_phase2_trial": false,
+      "original_training_seconds": null,
+      "max_length": 128,
+      "prefix_dtype": "float16",
+      "head": "identical warm-started linear head",
+      "class_reweighting": false,
+      "dropout": false,
+      "convergence": "bounded run; full convergence not claimed"
+    },
+    {
+      "name": "e5_partial_1000_123",
+      "encoder": "e5",
+      "method": "partial",
+      "training_n": 1000,
+      "seed": 123,
+      "trainable_parameters": 1775619,
+      "optimization_steps": 250,
+      "best_epoch": 1,
+      "loss_curve": [
+        {
+          "epoch": 0,
+          "loss": null,
+          "development_macro_f1": 0.7315170676414295
+        },
+        {
+          "epoch": 1,
+          "loss": 0.36102730137109756,
+          "development_macro_f1": 0.8116489056157197,
+          "steps": 125
+        },
+        {
+          "epoch": 2,
+          "loss": 0.31721530729532244,
+          "development_macro_f1": 0.8038153684295463,
+          "steps": 250
+        }
+      ],
+      "development": {
+        "n": 450,
+        "macro_f1": 0.8116489056157197,
+        "accuracy": 0.9066666666666666,
+        "balanced_accuracy": 0.7982191602033817,
+        "macro_precision": 0.8390509178713398,
+        "macro_recall": 0.7982191602033817,
+        "per_class_f1": [
+          0.8497409326424871,
+          0.6206896551724138,
+          0.964516129032258
+        ],
+        "confusion_matrix": [
+          [
+            82,
+            6,
+            4
+          ],
+          [
+            14,
+            27,
+            10
+          ],
+          [
+            5,
+            3,
+            299
+          ]
+        ]
+      },
+      "seconds_this_phase": 52.076104999985546,
+      "reused_phase2_trial": false,
+      "original_training_seconds": null,
+      "max_length": 128,
+      "prefix_dtype": "float16",
+      "head": "identical warm-started linear head",
+      "class_reweighting": false,
+      "dropout": false,
+      "convergence": "bounded run; full convergence not claimed"
+    },
+    {
+      "name": "e5_lora_1000_123",
+      "encoder": "e5",
+      "method": "lora",
+      "training_n": 1000,
+      "seed": 123,
+      "trainable_parameters": 7299,
+      "optimization_steps": 375,
+      "best_epoch": 3,
+      "loss_curve": [
+        {
+          "epoch": 0,
+          "loss": null,
+          "development_macro_f1": 0.7315170676414295
+        },
+        {
+          "epoch": 1,
+          "loss": 0.4003973661661148,
+          "development_macro_f1": 0.7404331327681253,
+          "steps": 125
+        },
+        {
+          "epoch": 2,
+          "loss": 0.379718740940094,
+          "development_macro_f1": 0.7729710684393519,
+          "steps": 250
+        },
+        {
+          "epoch": 3,
+          "loss": 0.3504078879952431,
+          "development_macro_f1": 0.8018029675638371,
+          "steps": 375
+        }
+      ],
+      "development": {
+        "n": 450,
+        "macro_f1": 0.8018029675638371,
+        "accuracy": 0.9022222222222223,
+        "balanced_accuracy": 0.7960476075432297,
+        "macro_precision": 0.8132338779698477,
+        "macro_recall": 0.7960476075432297,
+        "per_class_f1": [
+          0.8541666666666666,
+          0.5869565217391305,
+          0.9642857142857143
+        ],
+        "confusion_matrix": [
+          [
+            82,
+            8,
+            2
+          ],
+          [
+            14,
+            27,
+            10
+          ],
+          [
+            4,
+            6,
+            297
+          ]
+        ]
+      },
+      "seconds_this_phase": 57.73217799997656,
+      "reused_phase2_trial": false,
+      "original_training_seconds": null,
+      "max_length": 128,
+      "prefix_dtype": "float16",
+      "head": "identical warm-started linear head",
+      "class_reweighting": false,
+      "dropout": false,
+      "convergence": "bounded run; full convergence not claimed"
+    },
+    {
+      "name": "e5_frozen_3000_21",
+      "encoder": "e5",
+      "method": "frozen",
+      "training_n": 3000,
+      "seed": 21,
+      "trainable_parameters": 1155,
+      "optimization_steps": 0,
+      "best_epoch": 0,
+      "loss_curve": [],
+      "development": {
+        "n": 450,
+        "macro_f1": 0.747121669456865,
+        "accuracy": 0.8911111111111111,
+        "balanced_accuracy": 0.7408164889899688,
+        "macro_precision": 0.81377746725848,
+        "macro_recall": 0.7408164889899688,
+        "per_class_f1": [
+          0.8431372549019608,
+          0.4383561643835616,
+          0.9598715890850722
+        ],
+        "confusion_matrix": [
+          [
+            86,
+            4,
+            2
+          ],
+          [
+            20,
+            16,
+            15
+          ],
+          [
+            6,
+            2,
+            299
+          ]
+        ]
+      },
+      "seconds_this_phase": 3.336836599977687,
+      "reused_phase2_trial": false,
+      "original_training_seconds": null,
+      "max_length": 128,
+      "prefix_dtype": "float16",
+      "head": "identical warm-started linear head",
+      "class_reweighting": false,
+      "dropout": false,
+      "convergence": "bounded run; full convergence not claimed"
+    },
+    {
+      "name": "e5_head_only_3000_21",
+      "encoder": "e5",
+      "method": "head_only",
+      "training_n": 3000,
+      "seed": 21,
+      "trainable_parameters": 1155,
+      "optimization_steps": 750,
+      "best_epoch": 1,
+      "loss_curve": [
+        {
+          "epoch": 0,
+          "loss": null,
+          "development_macro_f1": 0.747121669456865
+        },
+        {
+          "epoch": 1,
+          "loss": 0.3331567725340525,
+          "development_macro_f1": 0.7546705017860683,
+          "steps": 375
+        },
+        {
+          "epoch": 2,
+          "loss": 0.33226991377274195,
+          "development_macro_f1": 0.7546705017860683,
+          "steps": 750
+        }
+      ],
+      "development": {
+        "n": 450,
+        "macro_f1": 0.7546705017860683,
+        "accuracy": 0.8933333333333333,
+        "balanced_accuracy": 0.747352436702387,
+        "macro_precision": 0.8187313089487004,
+        "macro_recall": 0.747352436702387,
+        "per_class_f1": [
+          0.8431372549019608,
+          0.4594594594594595,
+          0.9614147909967846
+        ],
+        "confusion_matrix": [
+          [
+            86,
+            4,
+            2
+          ],
+          [
+            20,
+            17,
+            14
+          ],
+          [
+            6,
+            2,
+            299
+          ]
+        ]
+      },
+      "seconds_this_phase": 3.927581299969461,
+      "reused_phase2_trial": false,
+      "original_training_seconds": null,
+      "max_length": 128,
+      "prefix_dtype": "float16",
+      "head": "identical warm-started linear head",
+      "class_reweighting": false,
+      "dropout": false,
+      "convergence": "bounded run; full convergence not claimed"
+    },
+    {
+      "name": "e5_partial_3000_21",
+      "encoder": "e5",
+      "method": "partial",
+      "training_n": 3000,
+      "seed": 21,
+      "trainable_parameters": 1775619,
+      "optimization_steps": 1125,
+      "best_epoch": 2,
+      "loss_curve": [
+        {
+          "epoch": 0,
+          "loss": null,
+          "development_macro_f1": 0.747121669456865
+        },
+        {
+          "epoch": 1,
+          "loss": 0.3138881670037905,
+          "development_macro_f1": 0.7935690702680994,
+          "steps": 375
+        },
+        {
+          "epoch": 2,
+          "loss": 0.30311595029880606,
+          "development_macro_f1": 0.8048301691525538,
+          "steps": 750
+        },
+        {
+          "epoch": 3,
+          "loss": 0.28975184275458254,
+          "development_macro_f1": 0.7694531990011194,
+          "steps": 1125
+        }
+      ],
+      "development": {
+        "n": 450,
+        "macro_f1": 0.8048301691525538,
+        "accuracy": 0.9044444444444445,
+        "balanced_accuracy": 0.802583555255648,
+        "macro_precision": 0.811210738036868,
+        "macro_recall": 0.802583555255648,
+        "per_class_f1": [
+          0.8497409326424871,
+          0.5957446808510638,
+          0.9690048939641109
+        ],
+        "confusion_matrix": [
+          [
+            82,
+            9,
+            1
+          ],
+          [
+            15,
+            28,
+            8
+          ],
+          [
+            4,
+            6,
+            297
+          ]
+        ]
+      },
+      "seconds_this_phase": 208.85202040005242,
+      "reused_phase2_trial": false,
+      "original_training_seconds": null,
+      "max_length": 128,
+      "prefix_dtype": "float16",
+      "head": "identical warm-started linear head",
+      "class_reweighting": false,
+      "dropout": false,
+      "convergence": "bounded run; full convergence not claimed"
+    },
+    {
+      "name": "e5_lora_3000_21",
+      "encoder": "e5",
+      "method": "lora",
+      "training_n": 3000,
+      "seed": 21,
+      "trainable_parameters": 7299,
+      "optimization_steps": 1125,
+      "best_epoch": 2,
+      "loss_curve": [
+        {
+          "epoch": 0,
+          "loss": null,
+          "development_macro_f1": 0.747121669456865
+        },
+        {
+          "epoch": 1,
+          "loss": 0.32887095446387926,
+          "development_macro_f1": 0.7587044768357338,
+          "steps": 375
+        },
+        {
+          "epoch": 2,
+          "loss": 0.3117112037241459,
+          "development_macro_f1": 0.8030843903005384,
+          "steps": 750
+        },
+        {
+          "epoch": 3,
+          "loss": 0.3057204473266999,
+          "development_macro_f1": 0.7897313663968196,
+          "steps": 1125
+        }
+      ],
+      "development": {
+        "n": 450,
+        "macro_f1": 0.8030843903005384,
+        "accuracy": 0.9066666666666666,
+        "balanced_accuracy": 0.7974684657415816,
+        "macro_precision": 0.8233503044823799,
+        "macro_recall": 0.7974684657415816,
+        "per_class_f1": [
+          0.8686868686868687,
+          0.5747126436781609,
+          0.9658536585365853
+        ],
+        "confusion_matrix": [
+          [
+            86,
+            5,
+            1
+          ],
+          [
+            16,
+            25,
+            10
+          ],
+          [
+            4,
+            6,
+            297
+          ]
+        ]
+      },
+      "seconds_this_phase": 154.12586170004215,
+      "reused_phase2_trial": false,
+      "original_training_seconds": null,
+      "max_length": 128,
+      "prefix_dtype": "float16",
+      "head": "identical warm-started linear head",
+      "class_reweighting": false,
+      "dropout": false,
+      "convergence": "bounded run; full convergence not claimed"
+    },
+    {
+      "name": "e5_frozen_3000_42",
+      "encoder": "e5",
+      "method": "frozen",
+      "training_n": 3000,
+      "seed": 42,
+      "trainable_parameters": 1155,
+      "optimization_steps": 0,
+      "best_epoch": 0,
+      "loss_curve": [],
+      "development": {
+        "n": 450,
+        "macro_f1": 0.747121669456865,
+        "accuracy": 0.8911111111111111,
+        "balanced_accuracy": 0.7408164889899688,
+        "macro_precision": 0.81377746725848,
+        "macro_recall": 0.7408164889899688,
+        "per_class_f1": [
+          0.8431372549019608,
+          0.4383561643835616,
+          0.9598715890850722
+        ],
+        "confusion_matrix": [
+          [
+            86,
+            4,
+            2
+          ],
+          [
+            20,
+            16,
+            15
+          ],
+          [
+            6,
+            2,
+            299
+          ]
+        ]
+      },
+      "seconds_this_phase": 3.6686791999964043,
+      "reused_phase2_trial": false,
+      "original_training_seconds": null,
+      "max_length": 128,
+      "prefix_dtype": "float16",
+      "head": "identical warm-started linear head",
+      "class_reweighting": false,
+      "dropout": false,
+      "convergence": "bounded run; full convergence not claimed"
+    },
+    {
+      "name": "e5_head_only_3000_42",
+      "encoder": "e5",
+      "method": "head_only",
+      "training_n": 3000,
+      "seed": 42,
+      "trainable_parameters": 1155,
+      "optimization_steps": 750,
+      "best_epoch": 1,
+      "loss_curve": [
+        {
+          "epoch": 0,
+          "loss": null,
+          "development_macro_f1": 0.747121669456865
+        },
+        {
+          "epoch": 1,
+          "loss": 0.3331010559300582,
+          "development_macro_f1": 0.7546705017860683,
+          "steps": 375
+        },
+        {
+          "epoch": 2,
+          "loss": 0.3322161802252134,
+          "development_macro_f1": 0.747121669456865,
+          "steps": 750
+        }
+      ],
+      "development": {
+        "n": 450,
+        "macro_f1": 0.7546705017860683,
+        "accuracy": 0.8933333333333333,
+        "balanced_accuracy": 0.747352436702387,
+        "macro_precision": 0.8187313089487004,
+        "macro_recall": 0.747352436702387,
+        "per_class_f1": [
+          0.8431372549019608,
+          0.4594594594594595,
+          0.9614147909967846
+        ],
+        "confusion_matrix": [
+          [
+            86,
+            4,
+            2
+          ],
+          [
+            20,
+            17,
+            14
+          ],
+          [
+            6,
+            2,
+            299
+          ]
+        ]
+      },
+      "seconds_this_phase": 4.968021699984092,
+      "reused_phase2_trial": false,
+      "original_training_seconds": null,
+      "max_length": 128,
+      "prefix_dtype": "float16",
+      "head": "identical warm-started linear head",
+      "class_reweighting": false,
+      "dropout": false,
+      "convergence": "bounded run; full convergence not claimed"
+    },
+    {
+      "name": "e5_partial_3000_42",
+      "encoder": "e5",
+      "method": "partial",
+      "training_n": 3000,
+      "seed": 42,
+      "trainable_parameters": 1775619,
+      "optimization_steps": 1125,
+      "best_epoch": 2,
+      "loss_curve": [
+        {
+          "epoch": 0,
+          "loss": null,
+          "development_macro_f1": 0.747121669456865
+        },
+        {
+          "epoch": 1,
+          "loss": 0.31350782100111246,
+          "development_macro_f1": 0.8069142679660072,
+          "steps": 375
+        },
+        {
+          "epoch": 2,
+          "loss": 0.30097403970733283,
+          "development_macro_f1": 0.8079217802344839,
+          "steps": 750
+        },
+        {
+          "epoch": 3,
+          "loss": 0.2922447334080934,
+          "development_macro_f1": 0.790455568333957,
+          "steps": 1125
+        }
+      ],
+      "development": {
+        "n": 450,
+        "macro_f1": 0.8079217802344839,
+        "accuracy": 0.9066666666666666,
+        "balanced_accuracy": 0.8029186371239239,
+        "macro_precision": 0.8260642795090586,
+        "macro_recall": 0.8029186371239239,
+        "per_class_f1": [
+          0.8686868686868687,
+          0.5909090909090909,
+          0.9641693811074918
+        ],
+        "confusion_matrix": [
+          [
+            86,
+            5,
+            1
+          ],
+          [
+            15,
+            26,
+            10
+          ],
+          [
+            5,
+            6,
+            296
+          ]
+        ]
+      },
+      "seconds_this_phase": 194.39325349999126,
+      "reused_phase2_trial": false,
+      "original_training_seconds": null,
+      "max_length": 128,
+      "prefix_dtype": "float16",
+      "head": "identical warm-started linear head",
+      "class_reweighting": false,
+      "dropout": false,
+      "convergence": "bounded run; full convergence not claimed"
+    },
+    {
+      "name": "e5_lora_3000_42",
+      "encoder": "e5",
+      "method": "lora",
+      "training_n": 3000,
+      "seed": 42,
+      "trainable_parameters": 7299,
+      "optimization_steps": 1125,
+      "best_epoch": 3,
+      "loss_curve": [
+        {
+          "epoch": 0,
+          "loss": null,
+          "development_macro_f1": 0.747121669456865
+        },
+        {
+          "epoch": 1,
+          "loss": 0.3283025379776955,
+          "development_macro_f1": 0.7578376726908514,
+          "steps": 375
+        },
+        {
+          "epoch": 2,
+          "loss": 0.31145355361203353,
+          "development_macro_f1": 0.7708833990195135,
+          "steps": 750
+        },
+        {
+          "epoch": 3,
+          "loss": 0.3060433781693379,
+          "development_macro_f1": 0.7885589629904867,
+          "steps": 1125
+        }
+      ],
+      "development": {
+        "n": 450,
+        "macro_f1": 0.7885589629904867,
+        "accuracy": 0.9,
+        "balanced_accuracy": 0.7833107939866689,
+        "macro_precision": 0.8192313852940889,
+        "macro_recall": 0.7833107939866689,
+        "per_class_f1": [
+          0.8472906403940886,
+          0.5542168674698795,
+          0.9641693811074918
+        ],
+        "confusion_matrix": [
+          [
+            86,
+            5,
+            1
+          ],
+          [
+            18,
+            23,
+            10
+          ],
+          [
+            7,
+            4,
+            296
+          ]
+        ]
+      },
+      "seconds_this_phase": 136.0154268000042,
+      "reused_phase2_trial": false,
+      "original_training_seconds": null,
+      "max_length": 128,
+      "prefix_dtype": "float16",
+      "head": "identical warm-started linear head",
+      "class_reweighting": false,
+      "dropout": false,
+      "convergence": "bounded run; full convergence not claimed"
+    },
+    {
+      "name": "e5_frozen_3000_123",
+      "encoder": "e5",
+      "method": "frozen",
+      "training_n": 3000,
+      "seed": 123,
+      "trainable_parameters": 1155,
+      "optimization_steps": 0,
+      "best_epoch": 0,
+      "loss_curve": [],
+      "development": {
+        "n": 450,
+        "macro_f1": 0.747121669456865,
+        "accuracy": 0.8911111111111111,
+        "balanced_accuracy": 0.7408164889899688,
+        "macro_precision": 0.81377746725848,
+        "macro_recall": 0.7408164889899688,
+        "per_class_f1": [
+          0.8431372549019608,
+          0.4383561643835616,
+          0.9598715890850722
+        ],
+        "confusion_matrix": [
+          [
+            86,
+            4,
+            2
+          ],
+          [
+            20,
+            16,
+            15
+          ],
+          [
+            6,
+            2,
+            299
+          ]
+        ]
+      },
+      "seconds_this_phase": 3.304291300009936,
+      "reused_phase2_trial": false,
+      "original_training_seconds": null,
+      "max_length": 128,
+      "prefix_dtype": "float16",
+      "head": "identical warm-started linear head",
+      "class_reweighting": false,
+      "dropout": false,
+      "convergence": "bounded run; full convergence not claimed"
+    },
+    {
+      "name": "e5_head_only_3000_123",
+      "encoder": "e5",
+      "method": "head_only",
+      "training_n": 3000,
+      "seed": 123,
+      "trainable_parameters": 1155,
+      "optimization_steps": 1125,
+      "best_epoch": 2,
+      "loss_curve": [
+        {
+          "epoch": 0,
+          "loss": null,
+          "development_macro_f1": 0.747121669456865
+        },
+        {
+          "epoch": 1,
+          "loss": 0.33309852848450344,
+          "development_macro_f1": 0.7479933793703278,
+          "steps": 375
+        },
+        {
+          "epoch": 2,
+          "loss": 0.3322951212426027,
+          "development_macro_f1": 0.7546705017860683,
+          "steps": 750
+        },
+        {
+          "epoch": 3,
+          "loss": 0.33148819687962533,
+          "development_macro_f1": 0.7546705017860683,
+          "steps": 1125
+        }
+      ],
+      "development": {
+        "n": 450,
+        "macro_f1": 0.7546705017860683,
+        "accuracy": 0.8933333333333333,
+        "balanced_accuracy": 0.747352436702387,
+        "macro_precision": 0.8187313089487004,
+        "macro_recall": 0.747352436702387,
+        "per_class_f1": [
+          0.8431372549019608,
+          0.4594594594594595,
+          0.9614147909967846
+        ],
+        "confusion_matrix": [
+          [
+            86,
+            4,
+            2
+          ],
+          [
+            20,
+            17,
+            14
+          ],
+          [
+            6,
+            2,
+            299
+          ]
+        ]
+      },
+      "seconds_this_phase": 4.483050499984529,
+      "reused_phase2_trial": false,
+      "original_training_seconds": null,
+      "max_length": 128,
+      "prefix_dtype": "float16",
+      "head": "identical warm-started linear head",
+      "class_reweighting": false,
+      "dropout": false,
+      "convergence": "bounded run; full convergence not claimed"
+    },
+    {
+      "name": "e5_partial_3000_123",
+      "encoder": "e5",
+      "method": "partial",
+      "training_n": 3000,
+      "seed": 123,
+      "trainable_parameters": 1775619,
+      "optimization_steps": 1125,
+      "best_epoch": 2,
+      "loss_curve": [
+        {
+          "epoch": 0,
+          "loss": null,
+          "development_macro_f1": 0.747121669456865
+        },
+        {
+          "epoch": 1,
+          "loss": 0.3139841659466426,
+          "development_macro_f1": 0.7971284594464886,
+          "steps": 375
+        },
+        {
+          "epoch": 2,
+          "loss": 0.30539141133303443,
+          "development_macro_f1": 0.8079217802344839,
+          "steps": 750
+        },
+        {
+          "epoch": 3,
+          "loss": 0.29099335710766416,
+          "development_macro_f1": 0.7842811114799555,
+          "steps": 1125
+        }
+      ],
+      "development": {
+        "n": 450,
+        "macro_f1": 0.8079217802344839,
+        "accuracy": 0.9066666666666666,
+        "balanced_accuracy": 0.8029186371239239,
+        "macro_precision": 0.8260642795090586,
+        "macro_recall": 0.8029186371239239,
+        "per_class_f1": [
+          0.8686868686868687,
+          0.5909090909090909,
+          0.9641693811074918
+        ],
+        "confusion_matrix": [
+          [
+            86,
+            5,
+            1
+          ],
+          [
+            15,
+            26,
+            10
+          ],
+          [
+            5,
+            6,
+            296
+          ]
+        ]
+      },
+      "seconds_this_phase": 213.99415889999364,
+      "reused_phase2_trial": false,
+      "original_training_seconds": null,
+      "max_length": 128,
+      "prefix_dtype": "float16",
+      "head": "identical warm-started linear head",
+      "class_reweighting": false,
+      "dropout": false,
+      "convergence": "bounded run; full convergence not claimed"
+    },
+    {
+      "name": "e5_lora_3000_123",
+      "encoder": "e5",
+      "method": "lora",
+      "training_n": 3000,
+      "seed": 123,
+      "trainable_parameters": 7299,
+      "optimization_steps": 1125,
+      "best_epoch": 3,
+      "loss_curve": [
+        {
+          "epoch": 0,
+          "loss": null,
+          "development_macro_f1": 0.747121669456865
+        },
+        {
+          "epoch": 1,
+          "loss": 0.32838839388887087,
+          "development_macro_f1": 0.7764306922956711,
+          "steps": 375
+        },
+        {
+          "epoch": 2,
+          "loss": 0.3117844196359317,
+          "development_macro_f1": 0.7941029719970709,
+          "steps": 750
+        },
+        {
+          "epoch": 3,
+          "loss": 0.30552001903702813,
+          "development_macro_f1": 0.796104933820169,
+          "steps": 1125
+        }
+      ],
+      "development": {
+        "n": 450,
+        "macro_f1": 0.796104933820169,
+        "accuracy": 0.9044444444444445,
+        "balanced_accuracy": 0.7909325180291633,
+        "macro_precision": 0.8179127725856699,
+        "macro_recall": 0.7909325180291633,
+        "per_class_f1": [
+          0.864321608040201,
+          0.5581395348837209,
+          0.9658536585365853
+        ],
+        "confusion_matrix": [
+          [
+            86,
+            5,
+            1
+          ],
+          [
+            17,
+            24,
+            10
+          ],
+          [
+            4,
+            6,
+            297
+          ]
+        ]
+      },
+      "seconds_this_phase": 129.8906033000094,
+      "reused_phase2_trial": false,
+      "original_training_seconds": null,
+      "max_length": 128,
+      "prefix_dtype": "float16",
+      "head": "identical warm-started linear head",
+      "class_reweighting": false,
+      "dropout": false,
+      "convergence": "bounded run; full convergence not claimed"
+    }
+  ],
+  "new_confirmation_evaluated": false,
+  "primary": "partial vs frozen linear at3000, paired seed mean;1000 is sample-size sensitivity",
+  "data_source_sha256": "d7a8bdf66149c30cdf4bb2271d23a689b410565c009a17bca03717d99f5e78a5",
+  "revision": "ffb93f3bd4047442299a41ebb6fa998a38507c52"
+}

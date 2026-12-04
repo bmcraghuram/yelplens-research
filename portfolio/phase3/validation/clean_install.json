@@ -1,0 +1,81 @@
+{
+  "status": "passed",
+  "steps": [
+    {
+      "command": [
+        "<PROJECT_ROOT>\\.cleanenv-phase3\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "install",
+        "--no-index",
+        "--find-links",
+        "<PROJECT_ROOT>\\.wheelhouse-phase3",
+        "-r",
+        "<PROJECT_ROOT>\\requirements-phase3-runtime.lock"
+      ],
+      "returncode": 0
+    },
+    {
+      "command": [
+        "<PROJECT_ROOT>\\.venv-phase3\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "wheel",
+        "--no-index",
+        "--no-deps",
+        "--no-build-isolation",
+        "--wheel-dir",
+        "<TEMP_ROOT>",
+        "<PROJECT_ROOT>"
+      ],
+      "returncode": 0
+    },
+    {
+      "command": [
+        "<PROJECT_ROOT>\\.cleanenv-phase3\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "install",
+        "--no-index",
+        "--no-deps",
+        "--force-reinstall",
+        "<TEMP_ROOT>"
+      ],
+      "returncode": 0
+    },
+    {
+      "command": [
+        "<PROJECT_ROOT>\\.cleanenv-phase3\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "returncode": 0
+    },
+    {
+      "command": [
+        "<PROJECT_ROOT>\\.cleanenv-phase3\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "tests",
+        "-q",
+        "--basetemp",
+        "<TEMP_ROOT>",
+        "--junitxml",
+        "<PROJECT_ROOT>\\runs\\phase3\\clean_tests.xml"
+      ],
+      "returncode": 0
+    },
+    {
+      "command": [
+        "<PROJECT_ROOT>\\.cleanenv-phase3\\Scripts\\python.exe",
+        "-c",
+        "import yelplens,torch,numpy as np;from pathlib import Path;from yelplens.phase3.adaptation import Block;assert 'site-packages' in yelplens.__file__;x=torch.ones(1,2);assert float(x.sum())==2;print(yelplens.__file__)"
+      ],
+      "returncode": 0
+    }
+  ],
+  "wheel_sha256": "4e9b8dae1f73bf0dbba274c6d64c403f6bbec1fd53ce8c0db41cb9986785ff69",
+  "temporary_root": "<TEMP_ROOT>",
+  "scope": "New Python 3.12 environment, noneditable installation outside checkout, offline wheel reuse; not cross-platform testing"
+}

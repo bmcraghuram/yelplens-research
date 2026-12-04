@@ -1,0 +1,283 @@
+{
+  "selected_method": "focal_loss",
+  "selected_models": [
+    "focal_loss_3000_21",
+    "focal_loss_3000_42",
+    "focal_loss_3000_123"
+  ],
+  "method_means": [
+    {
+      "method": "ordinary_logistic",
+      "macro_f1": 0.6468571139650117,
+      "class_f1": [
+        0.79,
+        0.22580645161290322,
+        0.9247648902821317
+      ]
+    },
+    {
+      "method": "weighted_logistic",
+      "macro_f1": 0.6847834704977562,
+      "class_f1": [
+        0.7653061224489796,
+        0.39393939393939387,
+        0.8951048951048951
+      ]
+    },
+    {
+      "method": "ordinary_mlp",
+      "macro_f1": 0.692243981852175,
+      "class_f1": [
+        0.7847816745500739,
+        0.36410436410436414,
+        0.9278459069020867
+      ]
+    },
+    {
+      "method": "weighted_cross_entropy",
+      "macro_f1": 0.6939898883107789,
+      "class_f1": [
+        0.7556605599845133,
+        0.42946430452992135,
+        0.8968448004179019
+      ]
+    },
+    {
+      "method": "focal_loss",
+      "macro_f1": 0.6924007554475852,
+      "class_f1": [
+        0.7777715759273937,
+        0.3736416431246384,
+        0.9257890472907236
+      ]
+    },
+    {
+      "method": "balanced_batches",
+      "macro_f1": 0.6978046428269811,
+      "class_f1": [
+        0.7545713545713545,
+        0.4319234488726014,
+        0.9069191250369876
+      ]
+    },
+    {
+      "method": "ordinal_logistic",
+      "macro_f1": 0.6278026121044842,
+      "class_f1": [
+        0.7692307692307693,
+        0.1875,
+        0.9266770670826833
+      ]
+    },
+    {
+      "method": "lexical_contextual_fusion",
+      "macro_f1": 0.6784634159618493,
+      "class_f1": [
+        0.8019801980198021,
+        0.30303030303030304,
+        0.930379746835443
+      ]
+    }
+  ],
+  "calibration": [
+    {
+      "name": "ordinary_logistic_3000_21",
+      "temperature": 0.728937162556966,
+      "max_probability_cutoff": 0.6995431184768677,
+      "calibration_n": 600,
+      "class1_coverage": 0.5625,
+      "selection_coverage_constraint_met": true
+    },
+    {
+      "name": "weighted_logistic_3000_21",
+      "temperature": 0.7485676279356851,
+      "max_probability_cutoff": 0.583869457244873,
+      "calibration_n": 600,
+      "class1_coverage": 0.625,
+      "selection_coverage_constraint_met": true
+    },
+    {
+      "name": "ordinary_mlp_3000_21",
+      "temperature": 0.8370618857516203,
+      "max_probability_cutoff": 0.6970363259315491,
+      "calibration_n": 600,
+      "class1_coverage": 0.6041666666666666,
+      "selection_coverage_constraint_met": true
+    },
+    {
+      "name": "weighted_cross_entropy_3000_21",
+      "temperature": 0.9781596802767126,
+      "max_probability_cutoff": 0.5935983061790466,
+      "calibration_n": 600,
+      "class1_coverage": 0.6041666666666666,
+      "selection_coverage_constraint_met": true
+    },
+    {
+      "name": "focal_loss_3000_21",
+      "temperature": 0.38003986297730014,
+      "max_probability_cutoff": 0.6551336646080017,
+      "calibration_n": 600,
+      "class1_coverage": 0.5833333333333334,
+      "selection_coverage_constraint_met": true
+    },
+    {
+      "name": "balanced_batches_3000_21",
+      "temperature": 0.855507912476654,
+      "max_probability_cutoff": 0.5931466817855835,
+      "calibration_n": 600,
+      "class1_coverage": 0.5416666666666666,
+      "selection_coverage_constraint_met": true
+    },
+    {
+      "name": "ordinal_logistic_3000_21",
+      "temperature": 0.6907842568881369,
+      "max_probability_cutoff": 0.6805953012788639,
+      "calibration_n": 600,
+      "class1_coverage": 0.5416666666666666,
+      "selection_coverage_constraint_met": true
+    },
+    {
+      "name": "lexical_contextual_fusion_3000_21",
+      "temperature": 0.6926516113106973,
+      "max_probability_cutoff": 0.7323667407035828,
+      "calibration_n": 600,
+      "class1_coverage": 0.3958333333333333,
+      "selection_coverage_constraint_met": false
+    },
+    {
+      "name": "ordinary_logistic_3000_42",
+      "temperature": 0.728937162556966,
+      "max_probability_cutoff": 0.6995431184768677,
+      "calibration_n": 600,
+      "class1_coverage": 0.5625,
+      "selection_coverage_constraint_met": true
+    },
+    {
+      "name": "weighted_logistic_3000_42",
+      "temperature": 0.7485676279356851,
+      "max_probability_cutoff": 0.583869457244873,
+      "calibration_n": 600,
+      "class1_coverage": 0.625,
+      "selection_coverage_constraint_met": true
+    },
+    {
+      "name": "ordinary_mlp_3000_42",
+      "temperature": 1.036325296692137,
+      "max_probability_cutoff": 0.6932950019836426,
+      "calibration_n": 600,
+      "class1_coverage": 0.5,
+      "selection_coverage_constraint_met": true
+    },
+    {
+      "name": "weighted_cross_entropy_3000_42",
+      "temperature": 0.8777712483661817,
+      "max_probability_cutoff": 0.6023472547531128,
+      "calibration_n": 600,
+      "class1_coverage": 0.5625,
+      "selection_coverage_constraint_met": true
+    },
+    {
+      "name": "focal_loss_3000_42",
+      "temperature": 0.43456917679541984,
+      "max_probability_cutoff": 0.6757439374923706,
+      "calibration_n": 600,
+      "class1_coverage": 0.5625,
+      "selection_coverage_constraint_met": true
+    },
+    {
+      "name": "balanced_batches_3000_42",
+      "temperature": 0.8257198439985841,
+      "max_probability_cutoff": 0.6069863438606262,
+      "calibration_n": 600,
+      "class1_coverage": 0.5208333333333334,
+      "selection_coverage_constraint_met": true
+    },
+    {
+      "name": "ordinal_logistic_3000_42",
+      "temperature": 0.6907842568881369,
+      "max_probability_cutoff": 0.6805953012788639,
+      "calibration_n": 600,
+      "class1_coverage": 0.5416666666666666,
+      "selection_coverage_constraint_met": true
+    },
+    {
+      "name": "lexical_contextual_fusion_3000_42",
+      "temperature": 0.6926516113106973,
+      "max_probability_cutoff": 0.7323667407035828,
+      "calibration_n": 600,
+      "class1_coverage": 0.3958333333333333,
+      "selection_coverage_constraint_met": false
+    },
+    {
+      "name": "ordinary_logistic_3000_123",
+      "temperature": 0.728937162556966,
+      "max_probability_cutoff": 0.6995431184768677,
+      "calibration_n": 600,
+      "class1_coverage": 0.5625,
+      "selection_coverage_constraint_met": true
+    },
+    {
+      "name": "weighted_logistic_3000_123",
+      "temperature": 0.7485676279356851,
+      "max_probability_cutoff": 0.583869457244873,
+      "calibration_n": 600,
+      "class1_coverage": 0.625,
+      "selection_coverage_constraint_met": true
+    },
+    {
+      "name": "ordinary_mlp_3000_123",
+      "temperature": 0.8876660398112223,
+      "max_probability_cutoff": 0.7023179531097412,
+      "calibration_n": 600,
+      "class1_coverage": 0.5416666666666666,
+      "selection_coverage_constraint_met": true
+    },
+    {
+      "name": "weighted_cross_entropy_3000_123",
+      "temperature": 0.9051693564510688,
+      "max_probability_cutoff": 0.5961138010025024,
+      "calibration_n": 600,
+      "class1_coverage": 0.5833333333333334,
+      "selection_coverage_constraint_met": true
+    },
+    {
+      "name": "focal_loss_3000_123",
+      "temperature": 0.5370701276485325,
+      "max_probability_cutoff": 0.6839189529418945,
+      "calibration_n": 600,
+      "class1_coverage": 0.4583333333333333,
+      "selection_coverage_constraint_met": false
+    },
+    {
+      "name": "balanced_batches_3000_123",
+      "temperature": 0.9361123324935909,
+      "max_probability_cutoff": 0.6229494214057922,
+      "calibration_n": 600,
+      "class1_coverage": 0.5416666666666666,
+      "selection_coverage_constraint_met": true
+    },
+    {
+      "name": "ordinal_logistic_3000_123",
+      "temperature": 0.6907842568881369,
+      "max_probability_cutoff": 0.6805953012788639,
+      "calibration_n": 600,
+      "class1_coverage": 0.5416666666666666,
+      "selection_coverage_constraint_met": true
+    },
+    {
+      "name": "lexical_contextual_fusion_3000_123",
+      "temperature": 0.6926516113106973,
+      "max_probability_cutoff": 0.7323667407035828,
+      "calibration_n": 600,
+      "class1_coverage": 0.3958333333333333,
+      "selection_coverage_constraint_met": false
+    }
+  ],
+  "training_frame_sha256": "17f7d97686a04975e591742f45e5ac2a9e29aa71da329526476cfbae6458ca69",
+  "embedding_sha256": "eab69302bb607175bc61a1c830200b0fa58a643e7b8c4b6468bf53847c7f0e57",
+  "development_rows": 450,
+  "calibration_rows": 600,
+  "selection": "highest mean development class1F1 among methods satisfying macro and other-class guardrails; seeds are averaged, not selected",
+  "scope": "frozen256 representations; separate from previous128 partial adaptation; natural validation/calibration class distributions retained",
+  "final_labels_inspected": false
+}

@@ -1,0 +1,5 @@
+{
+  "threshold": 0.9,
+  "source": "training-only split-half centroid/word matching; vocabulary descriptive retrospective, not predictive",
+  "new_confirmation_used": false
+}

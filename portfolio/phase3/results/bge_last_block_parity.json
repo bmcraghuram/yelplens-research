@@ -1,0 +1,6 @@
+{
+  "status": "passed",
+  "maximum_absolute_difference": 0.0,
+  "scope": "software fixture; official HuggingFace last block vs trainable implementation",
+  "pooling": "cls"
+}

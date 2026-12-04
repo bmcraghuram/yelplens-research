@@ -1,0 +1,150 @@
+[
+  {
+    "horizon": 1,
+    "choices": {
+      "history": 10,
+      "sentiment_s5": 10,
+      "sentiment_s20": 10,
+      "topic_negative": 10,
+      "compact_nlp": 10
+    },
+    "development_trials": [
+      {
+        "group": "history",
+        "alpha": 10,
+        "development_mae": 0.16604095129207755
+      },
+      {
+        "group": "history",
+        "alpha": 100,
+        "development_mae": 0.1682606515444195
+      },
+      {
+        "group": "sentiment_s5",
+        "alpha": 10,
+        "development_mae": 0.1660227904770237
+      },
+      {
+        "group": "sentiment_s5",
+        "alpha": 100,
+        "development_mae": 0.16715675842325178
+      },
+      {
+        "group": "sentiment_s20",
+        "alpha": 10,
+        "development_mae": 0.16646019972818088
+      },
+      {
+        "group": "sentiment_s20",
+        "alpha": 100,
+        "development_mae": 0.16748428603248866
+      },
+      {
+        "group": "topic_negative",
+        "alpha": 10,
+        "development_mae": 0.16379313649127267
+      },
+      {
+        "group": "topic_negative",
+        "alpha": 100,
+        "development_mae": 0.16644668394649575
+      },
+      {
+        "group": "compact_nlp",
+        "alpha": 10,
+        "development_mae": 0.1635669402151822
+      },
+      {
+        "group": "compact_nlp",
+        "alpha": 100,
+        "development_mae": 0.16526696286402562
+      }
+    ],
+    "development_origins": [
+      "2019Q4",
+      "2020Q1",
+      "2020Q2",
+      "2020Q3"
+    ],
+    "evaluation_origins": [
+      "2020Q4",
+      "2021Q1",
+      "2021Q2",
+      "2021Q3"
+    ],
+    "frozen_before_evaluation_utc": "2026-12-04T00:16:27.273567+00:00"
+  },
+  {
+    "horizon": 2,
+    "choices": {
+      "history": 10,
+      "sentiment_s5": 10,
+      "sentiment_s20": 10,
+      "topic_negative": 10,
+      "compact_nlp": 10
+    },
+    "development_trials": [
+      {
+        "group": "history",
+        "alpha": 10,
+        "development_mae": 0.13785494485765418
+      },
+      {
+        "group": "history",
+        "alpha": 100,
+        "development_mae": 0.14117060942882306
+      },
+      {
+        "group": "sentiment_s5",
+        "alpha": 10,
+        "development_mae": 0.13800800877991623
+      },
+      {
+        "group": "sentiment_s5",
+        "alpha": 100,
+        "development_mae": 0.13976273519837717
+      },
+      {
+        "group": "sentiment_s20",
+        "alpha": 10,
+        "development_mae": 0.13764152888244627
+      },
+      {
+        "group": "sentiment_s20",
+        "alpha": 100,
+        "development_mae": 0.13934471687805228
+      },
+      {
+        "group": "topic_negative",
+        "alpha": 10,
+        "development_mae": 0.14008108580650308
+      },
+      {
+        "group": "topic_negative",
+        "alpha": 100,
+        "development_mae": 0.14228121965711024
+      },
+      {
+        "group": "compact_nlp",
+        "alpha": 10,
+        "development_mae": 0.13944097628349256
+      },
+      {
+        "group": "compact_nlp",
+        "alpha": 100,
+        "development_mae": 0.14044498774909675
+      }
+    ],
+    "development_origins": [
+      "2019Q4",
+      "2020Q1",
+      "2020Q2"
+    ],
+    "evaluation_origins": [
+      "2020Q4",
+      "2021Q1",
+      "2021Q2"
+    ],
+    "frozen_before_evaluation_utc": "2026-12-04T00:16:49.720206+00:00"
+  }
+]

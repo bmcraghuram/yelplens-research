@@ -1,0 +1,55 @@
+{
+  "selected": {
+    "parameters": {
+      "neighbors": 10,
+      "min_cluster": 50
+    },
+    "seed_stability": 0.7891225723743694,
+    "development_coverage": 0.5688888888888889,
+    "diversity": 0.6017424242424243,
+    "coherence": -1.7148371769616286
+  },
+  "candidates": [
+    {
+      "parameters": {
+        "neighbors": 10,
+        "min_cluster": 20
+      },
+      "seed_stability": 0.7971630419466906,
+      "development_coverage": 0.4777777777777778,
+      "diversity": 0.5998456790123456,
+      "coherence": -1.5833179626567855
+    },
+    {
+      "parameters": {
+        "neighbors": 10,
+        "min_cluster": 50
+      },
+      "seed_stability": 0.7891225723743694,
+      "development_coverage": 0.5688888888888889,
+      "diversity": 0.6017424242424243,
+      "coherence": -1.7148371769616286
+    },
+    {
+      "parameters": {
+        "neighbors": 30,
+        "min_cluster": 20
+      },
+      "seed_stability": 0.8338566692377862,
+      "development_coverage": 0.2985185185185185,
+      "diversity": 0.5689371980676329,
+      "coherence": -1.6896933680963642
+    },
+    {
+      "parameters": {
+        "neighbors": 30,
+        "min_cluster": 50
+      },
+      "seed_stability": 0.876373340609707,
+      "development_coverage": 0.4318518518518519,
+      "diversity": 0.6105820105820107,
+      "coherence": -1.7477634695865636
+    }
+  ],
+  "selection": "development coverage/diversity eligibility, then stability/coherence; no final cohort quality inspected"
+}

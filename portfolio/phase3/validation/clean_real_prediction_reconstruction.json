@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "actual_predictions_checked": 3,
+  "maximum_probability_difference": 5.960464477539063e-08,
+  "model": "e5_partial_3000_21",
+  "installation": "<PROJECT_ROOT>\\.cleanenv-phase3\\Lib\\site-packages\\yelplens\\__init__.py",
+  "scope": "Actual saved checkpoint and probabilities, no labels used for reconstruction or fitting; cached prefix/model snapshots shared locally"
+}

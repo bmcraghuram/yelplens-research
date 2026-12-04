@@ -1,0 +1,1454 @@
+[
+  {
+    "name": "bge_frozen_1000_21",
+    "encoder": "bge",
+    "method": "frozen",
+    "training_n": 1000,
+    "seed": 21,
+    "trainable_parameters": 1155,
+    "optimization_steps": 0,
+    "best_epoch": 0,
+    "loss_curve": [],
+    "development": {
+      "n": 450,
+      "macro_f1": 0.7333828008484599,
+      "accuracy": 0.88,
+      "balanced_accuracy": 0.7252379590367045,
+      "macro_precision": 0.7768354251112871,
+      "macro_recall": 0.7252379590367045,
+      "per_class_f1": [
+        0.8324873096446701,
+        0.4155844155844156,
+        0.952076677316294
+      ],
+      "confusion_matrix": [
+        [
+          82,
+          7,
+          3
+        ],
+        [
+          17,
+          16,
+          18
+        ],
+        [
+          6,
+          3,
+          298
+        ]
+      ]
+    },
+    "seconds_this_phase": 2.8449938999838196,
+    "reused_phase2_trial": false,
+    "original_training_seconds": null,
+    "max_length": 128,
+    "prefix_dtype": "float16",
+    "head": "identical warm-started linear head",
+    "class_reweighting": false,
+    "dropout": false,
+    "convergence": "bounded run; full convergence not claimed"
+  },
+  {
+    "name": "bge_head_only_1000_21",
+    "encoder": "bge",
+    "method": "head_only",
+    "training_n": 1000,
+    "seed": 21,
+    "trainable_parameters": 1155,
+    "optimization_steps": 125,
+    "best_epoch": 0,
+    "loss_curve": [
+      {
+        "epoch": 0,
+        "loss": null,
+        "development_macro_f1": 0.7333828008484599
+      },
+      {
+        "epoch": 1,
+        "loss": 0.3819176115393639,
+        "development_macro_f1": 0.7333828008484599,
+        "steps": 125
+      }
+    ],
+    "development": {
+      "n": 450,
+      "macro_f1": 0.7333828008484599,
+      "accuracy": 0.88,
+      "balanced_accuracy": 0.7252379590367045,
+      "macro_precision": 0.7768354251112871,
+      "macro_recall": 0.7252379590367045,
+      "per_class_f1": [
+        0.8324873096446701,
+        0.4155844155844156,
+        0.952076677316294
+      ],
+      "confusion_matrix": [
+        [
+          82,
+          7,
+          3
+        ],
+        [
+          17,
+          16,
+          18
+        ],
+        [
+          6,
+          3,
+          298
+        ]
+      ]
+    },
+    "seconds_this_phase": 3.060351599997375,
+    "reused_phase2_trial": false,
+    "original_training_seconds": null,
+    "max_length": 128,
+    "prefix_dtype": "float16",
+    "head": "identical warm-started linear head",
+    "class_reweighting": false,
+    "dropout": false,
+    "convergence": "bounded run; full convergence not claimed"
+  },
+  {
+    "name": "bge_partial_1000_21",
+    "encoder": "bge",
+    "method": "partial",
+    "training_n": 1000,
+    "seed": 21,
+    "trainable_parameters": 1775619,
+    "optimization_steps": 375,
+    "best_epoch": 3,
+    "loss_curve": [
+      {
+        "epoch": 0,
+        "loss": null,
+        "development_macro_f1": 0.7333828008484599
+      },
+      {
+        "epoch": 1,
+        "loss": 0.36901960471272466,
+        "development_macro_f1": 0.7351948620503362,
+        "steps": 125
+      },
+      {
+        "epoch": 2,
+        "loss": 0.34223587238788605,
+        "development_macro_f1": 0.7566376264878137,
+        "steps": 250
+      },
+      {
+        "epoch": 3,
+        "loss": 0.33028390266001223,
+        "development_macro_f1": 0.7574984266252907,
+        "steps": 375
+      }
+    ],
+    "development": {
+      "n": 450,
+      "macro_f1": 0.7574984266252907,
+      "accuracy": 0.8822222222222222,
+      "balanced_accuracy": 0.7514125274336708,
+      "macro_precision": 0.7702667702667703,
+      "macro_recall": 0.7514125274336708,
+      "per_class_f1": [
+        0.8272251308900523,
+        0.4888888888888889,
+        0.9563812600969306
+      ],
+      "confusion_matrix": [
+        [
+          79,
+          10,
+          3
+        ],
+        [
+          16,
+          22,
+          13
+        ],
+        [
+          4,
+          7,
+          296
+        ]
+      ]
+    },
+    "seconds_this_phase": 66.02005350001855,
+    "reused_phase2_trial": false,
+    "original_training_seconds": null,
+    "max_length": 128,
+    "prefix_dtype": "float16",
+    "head": "identical warm-started linear head",
+    "class_reweighting": false,
+    "dropout": false,
+    "convergence": "bounded run; full convergence not claimed"
+  },
+  {
+    "name": "bge_lora_1000_21",
+    "encoder": "bge",
+    "method": "lora",
+    "training_n": 1000,
+    "seed": 21,
+    "trainable_parameters": 7299,
+    "optimization_steps": 125,
+    "best_epoch": 0,
+    "loss_curve": [
+      {
+        "epoch": 0,
+        "loss": null,
+        "development_macro_f1": 0.7333828008484599
+      },
+      {
+        "epoch": 1,
+        "loss": 0.3816958187818527,
+        "development_macro_f1": 0.7333828008484599,
+        "steps": 125
+      }
+    ],
+    "development": {
+      "n": 450,
+      "macro_f1": 0.7333828008484599,
+      "accuracy": 0.88,
+      "balanced_accuracy": 0.7252379590367045,
+      "macro_precision": 0.7768354251112871,
+      "macro_recall": 0.7252379590367045,
+      "per_class_f1": [
+        0.8324873096446701,
+        0.4155844155844156,
+        0.952076677316294
+      ],
+      "confusion_matrix": [
+        [
+          82,
+          7,
+          3
+        ],
+        [
+          17,
+          16,
+          18
+        ],
+        [
+          6,
+          3,
+          298
+        ]
+      ]
+    },
+    "seconds_this_phase": 19.123353800037876,
+    "reused_phase2_trial": false,
+    "original_training_seconds": null,
+    "max_length": 128,
+    "prefix_dtype": "float16",
+    "head": "identical warm-started linear head",
+    "class_reweighting": false,
+    "dropout": false,
+    "convergence": "bounded run; full convergence not claimed"
+  },
+  {
+    "name": "bge_frozen_1000_42",
+    "encoder": "bge",
+    "method": "frozen",
+    "training_n": 1000,
+    "seed": 42,
+    "trainable_parameters": 1155,
+    "optimization_steps": 0,
+    "best_epoch": 0,
+    "loss_curve": [],
+    "development": {
+      "n": 450,
+      "macro_f1": 0.7333828008484599,
+      "accuracy": 0.88,
+      "balanced_accuracy": 0.7252379590367045,
+      "macro_precision": 0.7768354251112871,
+      "macro_recall": 0.7252379590367045,
+      "per_class_f1": [
+        0.8324873096446701,
+        0.4155844155844156,
+        0.952076677316294
+      ],
+      "confusion_matrix": [
+        [
+          82,
+          7,
+          3
+        ],
+        [
+          17,
+          16,
+          18
+        ],
+        [
+          6,
+          3,
+          298
+        ]
+      ]
+    },
+    "seconds_this_phase": 2.8921157000004314,
+    "reused_phase2_trial": false,
+    "original_training_seconds": null,
+    "max_length": 128,
+    "prefix_dtype": "float16",
+    "head": "identical warm-started linear head",
+    "class_reweighting": false,
+    "dropout": false,
+    "convergence": "bounded run; full convergence not claimed"
+  },
+  {
+    "name": "bge_head_only_1000_42",
+    "encoder": "bge",
+    "method": "head_only",
+    "training_n": 1000,
+    "seed": 42,
+    "trainable_parameters": 1155,
+    "optimization_steps": 125,
+    "best_epoch": 0,
+    "loss_curve": [
+      {
+        "epoch": 0,
+        "loss": null,
+        "development_macro_f1": 0.7333828008484599
+      },
+      {
+        "epoch": 1,
+        "loss": 0.38194104498624804,
+        "development_macro_f1": 0.7333828008484599,
+        "steps": 125
+      }
+    ],
+    "development": {
+      "n": 450,
+      "macro_f1": 0.7333828008484599,
+      "accuracy": 0.88,
+      "balanced_accuracy": 0.7252379590367045,
+      "macro_precision": 0.7768354251112871,
+      "macro_recall": 0.7252379590367045,
+      "per_class_f1": [
+        0.8324873096446701,
+        0.4155844155844156,
+        0.952076677316294
+      ],
+      "confusion_matrix": [
+        [
+          82,
+          7,
+          3
+        ],
+        [
+          17,
+          16,
+          18
+        ],
+        [
+          6,
+          3,
+          298
+        ]
+      ]
+    },
+    "seconds_this_phase": 2.933828299981542,
+    "reused_phase2_trial": false,
+    "original_training_seconds": null,
+    "max_length": 128,
+    "prefix_dtype": "float16",
+    "head": "identical warm-started linear head",
+    "class_reweighting": false,
+    "dropout": false,
+    "convergence": "bounded run; full convergence not claimed"
+  },
+  {
+    "name": "bge_partial_1000_42",
+    "encoder": "bge",
+    "method": "partial",
+    "training_n": 1000,
+    "seed": 42,
+    "trainable_parameters": 1775619,
+    "optimization_steps": 125,
+    "best_epoch": 0,
+    "loss_curve": [
+      {
+        "epoch": 0,
+        "loss": null,
+        "development_macro_f1": 0.7333828008484599
+      },
+      {
+        "epoch": 1,
+        "loss": 0.3696124953329563,
+        "development_macro_f1": 0.7296784863076997,
+        "steps": 125
+      }
+    ],
+    "development": {
+      "n": 450,
+      "macro_f1": 0.7333828008484599,
+      "accuracy": 0.88,
+      "balanced_accuracy": 0.7252379590367045,
+      "macro_precision": 0.7768354251112871,
+      "macro_recall": 0.7252379590367045,
+      "per_class_f1": [
+        0.8324873096446701,
+        0.4155844155844156,
+        0.952076677316294
+      ],
+      "confusion_matrix": [
+        [
+          82,
+          7,
+          3
+        ],
+        [
+          17,
+          16,
+          18
+        ],
+        [
+          6,
+          3,
+          298
+        ]
+      ]
+    },
+    "seconds_this_phase": 23.511168600001838,
+    "reused_phase2_trial": false,
+    "original_training_seconds": null,
+    "max_length": 128,
+    "prefix_dtype": "float16",
+    "head": "identical warm-started linear head",
+    "class_reweighting": false,
+    "dropout": false,
+    "convergence": "bounded run; full convergence not claimed"
+  },
+  {
+    "name": "bge_lora_1000_42",
+    "encoder": "bge",
+    "method": "lora",
+    "training_n": 1000,
+    "seed": 42,
+    "trainable_parameters": 7299,
+    "optimization_steps": 125,
+    "best_epoch": 0,
+    "loss_curve": [
+      {
+        "epoch": 0,
+        "loss": null,
+        "development_macro_f1": 0.7333828008484599
+      },
+      {
+        "epoch": 1,
+        "loss": 0.3817075731754303,
+        "development_macro_f1": 0.7333828008484599,
+        "steps": 125
+      }
+    ],
+    "development": {
+      "n": 450,
+      "macro_f1": 0.7333828008484599,
+      "accuracy": 0.88,
+      "balanced_accuracy": 0.7252379590367045,
+      "macro_precision": 0.7768354251112871,
+      "macro_recall": 0.7252379590367045,
+      "per_class_f1": [
+        0.8324873096446701,
+        0.4155844155844156,
+        0.952076677316294
+      ],
+      "confusion_matrix": [
+        [
+          82,
+          7,
+          3
+        ],
+        [
+          17,
+          16,
+          18
+        ],
+        [
+          6,
+          3,
+          298
+        ]
+      ]
+    },
+    "seconds_this_phase": 18.628075999964494,
+    "reused_phase2_trial": false,
+    "original_training_seconds": null,
+    "max_length": 128,
+    "prefix_dtype": "float16",
+    "head": "identical warm-started linear head",
+    "class_reweighting": false,
+    "dropout": false,
+    "convergence": "bounded run; full convergence not claimed"
+  },
+  {
+    "name": "bge_frozen_1000_123",
+    "encoder": "bge",
+    "method": "frozen",
+    "training_n": 1000,
+    "seed": 123,
+    "trainable_parameters": 1155,
+    "optimization_steps": 0,
+    "best_epoch": 0,
+    "loss_curve": [],
+    "development": {
+      "n": 450,
+      "macro_f1": 0.7333828008484599,
+      "accuracy": 0.88,
+      "balanced_accuracy": 0.7252379590367045,
+      "macro_precision": 0.7768354251112871,
+      "macro_recall": 0.7252379590367045,
+      "per_class_f1": [
+        0.8324873096446701,
+        0.4155844155844156,
+        0.952076677316294
+      ],
+      "confusion_matrix": [
+        [
+          82,
+          7,
+          3
+        ],
+        [
+          17,
+          16,
+          18
+        ],
+        [
+          6,
+          3,
+          298
+        ]
+      ]
+    },
+    "seconds_this_phase": 3.0451446000370197,
+    "reused_phase2_trial": false,
+    "original_training_seconds": null,
+    "max_length": 128,
+    "prefix_dtype": "float16",
+    "head": "identical warm-started linear head",
+    "class_reweighting": false,
+    "dropout": false,
+    "convergence": "bounded run; full convergence not claimed"
+  },
+  {
+    "name": "bge_head_only_1000_123",
+    "encoder": "bge",
+    "method": "head_only",
+    "training_n": 1000,
+    "seed": 123,
+    "trainable_parameters": 1155,
+    "optimization_steps": 125,
+    "best_epoch": 0,
+    "loss_curve": [
+      {
+        "epoch": 0,
+        "loss": null,
+        "development_macro_f1": 0.7333828008484599
+      },
+      {
+        "epoch": 1,
+        "loss": 0.381997750967741,
+        "development_macro_f1": 0.7333828008484599,
+        "steps": 125
+      }
+    ],
+    "development": {
+      "n": 450,
+      "macro_f1": 0.7333828008484599,
+      "accuracy": 0.88,
+      "balanced_accuracy": 0.7252379590367045,
+      "macro_precision": 0.7768354251112871,
+      "macro_recall": 0.7252379590367045,
+      "per_class_f1": [
+        0.8324873096446701,
+        0.4155844155844156,
+        0.952076677316294
+      ],
+      "confusion_matrix": [
+        [
+          82,
+          7,
+          3
+        ],
+        [
+          17,
+          16,
+          18
+        ],
+        [
+          6,
+          3,
+          298
+        ]
+      ]
+    },
+    "seconds_this_phase": 3.5129721999983303,
+    "reused_phase2_trial": false,
+    "original_training_seconds": null,
+    "max_length": 128,
+    "prefix_dtype": "float16",
+    "head": "identical warm-started linear head",
+    "class_reweighting": false,
+    "dropout": false,
+    "convergence": "bounded run; full convergence not claimed"
+  },
+  {
+    "name": "bge_partial_1000_123",
+    "encoder": "bge",
+    "method": "partial",
+    "training_n": 1000,
+    "seed": 123,
+    "trainable_parameters": 1775619,
+    "optimization_steps": 375,
+    "best_epoch": 3,
+    "loss_curve": [
+      {
+        "epoch": 0,
+        "loss": null,
+        "development_macro_f1": 0.7333828008484599
+      },
+      {
+        "epoch": 1,
+        "loss": 0.3667057266533375,
+        "development_macro_f1": 0.7340875565430564,
+        "steps": 125
+      },
+      {
+        "epoch": 2,
+        "loss": 0.34096008276939394,
+        "development_macro_f1": 0.7604337953175162,
+        "steps": 250
+      },
+      {
+        "epoch": 3,
+        "loss": 0.3268429783880711,
+        "development_macro_f1": 0.7760336448861039,
+        "steps": 375
+      }
+    ],
+    "development": {
+      "n": 450,
+      "macro_f1": 0.7760336448861039,
+      "accuracy": 0.88,
+      "balanced_accuracy": 0.7808657145528276,
+      "macro_precision": 0.7715457925720889,
+      "macro_recall": 0.7808657145528276,
+      "per_class_f1": [
+        0.8216216216216217,
+        0.5523809523809524,
+        0.9540983606557377
+      ],
+      "confusion_matrix": [
+        [
+          76,
+          14,
+          2
+        ],
+        [
+          12,
+          29,
+          10
+        ],
+        [
+          5,
+          11,
+          291
+        ]
+      ]
+    },
+    "seconds_this_phase": 67.98174169997219,
+    "reused_phase2_trial": false,
+    "original_training_seconds": null,
+    "max_length": 128,
+    "prefix_dtype": "float16",
+    "head": "identical warm-started linear head",
+    "class_reweighting": false,
+    "dropout": false,
+    "convergence": "bounded run; full convergence not claimed"
+  },
+  {
+    "name": "bge_lora_1000_123",
+    "encoder": "bge",
+    "method": "lora",
+    "training_n": 1000,
+    "seed": 123,
+    "trainable_parameters": 7299,
+    "optimization_steps": 125,
+    "best_epoch": 0,
+    "loss_curve": [
+      {
+        "epoch": 0,
+        "loss": null,
+        "development_macro_f1": 0.7333828008484599
+      },
+      {
+        "epoch": 1,
+        "loss": 0.3818470519483089,
+        "development_macro_f1": 0.7333828008484599,
+        "steps": 125
+      }
+    ],
+    "development": {
+      "n": 450,
+      "macro_f1": 0.7333828008484599,
+      "accuracy": 0.88,
+      "balanced_accuracy": 0.7252379590367045,
+      "macro_precision": 0.7768354251112871,
+      "macro_recall": 0.7252379590367045,
+      "per_class_f1": [
+        0.8324873096446701,
+        0.4155844155844156,
+        0.952076677316294
+      ],
+      "confusion_matrix": [
+        [
+          82,
+          7,
+          3
+        ],
+        [
+          17,
+          16,
+          18
+        ],
+        [
+          6,
+          3,
+          298
+        ]
+      ]
+    },
+    "seconds_this_phase": 18.866638500010595,
+    "reused_phase2_trial": false,
+    "original_training_seconds": null,
+    "max_length": 128,
+    "prefix_dtype": "float16",
+    "head": "identical warm-started linear head",
+    "class_reweighting": false,
+    "dropout": false,
+    "convergence": "bounded run; full convergence not claimed"
+  },
+  {
+    "name": "bge_frozen_3000_21",
+    "encoder": "bge",
+    "method": "frozen",
+    "training_n": 3000,
+    "seed": 21,
+    "trainable_parameters": 1155,
+    "optimization_steps": 0,
+    "best_epoch": 0,
+    "loss_curve": [],
+    "development": {
+      "n": 450,
+      "macro_f1": 0.748840794789348,
+      "accuracy": 0.8844444444444445,
+      "balanced_accuracy": 0.7408472665372621,
+      "macro_precision": 0.7926807760141094,
+      "macro_recall": 0.7408472665372621,
+      "per_class_f1": [
+        0.83,
+        0.46153846153846156,
+        0.954983922829582
+      ],
+      "confusion_matrix": [
+        [
+          83,
+          6,
+          3
+        ],
+        [
+          18,
+          18,
+          15
+        ],
+        [
+          7,
+          3,
+          297
+        ]
+      ]
+    },
+    "seconds_this_phase": 2.9633084999513812,
+    "reused_phase2_trial": false,
+    "original_training_seconds": null,
+    "max_length": 128,
+    "prefix_dtype": "float16",
+    "head": "identical warm-started linear head",
+    "class_reweighting": false,
+    "dropout": false,
+    "convergence": "bounded run; full convergence not claimed"
+  },
+  {
+    "name": "bge_head_only_3000_21",
+    "encoder": "bge",
+    "method": "head_only",
+    "training_n": 3000,
+    "seed": 21,
+    "trainable_parameters": 1155,
+    "optimization_steps": 375,
+    "best_epoch": 0,
+    "loss_curve": [
+      {
+        "epoch": 0,
+        "loss": null,
+        "development_macro_f1": 0.748840794789348
+      },
+      {
+        "epoch": 1,
+        "loss": 0.3332966093023618,
+        "development_macro_f1": 0.748840794789348,
+        "steps": 375
+      }
+    ],
+    "development": {
+      "n": 450,
+      "macro_f1": 0.748840794789348,
+      "accuracy": 0.8844444444444445,
+      "balanced_accuracy": 0.7408472665372621,
+      "macro_precision": 0.7926807760141094,
+      "macro_recall": 0.7408472665372621,
+      "per_class_f1": [
+        0.83,
+        0.46153846153846156,
+        0.954983922829582
+      ],
+      "confusion_matrix": [
+        [
+          83,
+          6,
+          3
+        ],
+        [
+          18,
+          18,
+          15
+        ],
+        [
+          7,
+          3,
+          297
+        ]
+      ]
+    },
+    "seconds_this_phase": 3.397109899960924,
+    "reused_phase2_trial": false,
+    "original_training_seconds": null,
+    "max_length": 128,
+    "prefix_dtype": "float16",
+    "head": "identical warm-started linear head",
+    "class_reweighting": false,
+    "dropout": false,
+    "convergence": "bounded run; full convergence not claimed"
+  },
+  {
+    "name": "bge_partial_3000_21",
+    "encoder": "bge",
+    "method": "partial",
+    "training_n": 3000,
+    "seed": 21,
+    "trainable_parameters": 1775619,
+    "optimization_steps": 375,
+    "best_epoch": 0,
+    "loss_curve": [
+      {
+        "epoch": 0,
+        "loss": null,
+        "development_macro_f1": 0.748840794789348
+      },
+      {
+        "epoch": 1,
+        "loss": 0.3291184347768625,
+        "development_macro_f1": 0.7433879574374034,
+        "steps": 375
+      }
+    ],
+    "development": {
+      "n": 450,
+      "macro_f1": 0.748840794789348,
+      "accuracy": 0.8844444444444445,
+      "balanced_accuracy": 0.7408472665372621,
+      "macro_precision": 0.7926807760141094,
+      "macro_recall": 0.7408472665372621,
+      "per_class_f1": [
+        0.83,
+        0.46153846153846156,
+        0.954983922829582
+      ],
+      "confusion_matrix": [
+        [
+          83,
+          6,
+          3
+        ],
+        [
+          18,
+          18,
+          15
+        ],
+        [
+          7,
+          3,
+          297
+        ]
+      ]
+    },
+    "seconds_this_phase": 59.71654270001454,
+    "reused_phase2_trial": false,
+    "original_training_seconds": null,
+    "max_length": 128,
+    "prefix_dtype": "float16",
+    "head": "identical warm-started linear head",
+    "class_reweighting": false,
+    "dropout": false,
+    "convergence": "bounded run; full convergence not claimed"
+  },
+  {
+    "name": "bge_lora_3000_21",
+    "encoder": "bge",
+    "method": "lora",
+    "training_n": 3000,
+    "seed": 21,
+    "trainable_parameters": 7299,
+    "optimization_steps": 375,
+    "best_epoch": 0,
+    "loss_curve": [
+      {
+        "epoch": 0,
+        "loss": null,
+        "development_macro_f1": 0.748840794789348
+      },
+      {
+        "epoch": 1,
+        "loss": 0.33301534213622414,
+        "development_macro_f1": 0.748840794789348,
+        "steps": 375
+      }
+    ],
+    "development": {
+      "n": 450,
+      "macro_f1": 0.748840794789348,
+      "accuracy": 0.8844444444444445,
+      "balanced_accuracy": 0.7408472665372621,
+      "macro_precision": 0.7926807760141094,
+      "macro_recall": 0.7408472665372621,
+      "per_class_f1": [
+        0.83,
+        0.46153846153846156,
+        0.954983922829582
+      ],
+      "confusion_matrix": [
+        [
+          83,
+          6,
+          3
+        ],
+        [
+          18,
+          18,
+          15
+        ],
+        [
+          7,
+          3,
+          297
+        ]
+      ]
+    },
+    "seconds_this_phase": 43.11205830000108,
+    "reused_phase2_trial": false,
+    "original_training_seconds": null,
+    "max_length": 128,
+    "prefix_dtype": "float16",
+    "head": "identical warm-started linear head",
+    "class_reweighting": false,
+    "dropout": false,
+    "convergence": "bounded run; full convergence not claimed"
+  },
+  {
+    "name": "bge_frozen_3000_42",
+    "encoder": "bge",
+    "method": "frozen",
+    "training_n": 3000,
+    "seed": 42,
+    "trainable_parameters": 1155,
+    "optimization_steps": 0,
+    "best_epoch": 0,
+    "loss_curve": [],
+    "development": {
+      "n": 450,
+      "macro_f1": 0.748840794789348,
+      "accuracy": 0.8844444444444445,
+      "balanced_accuracy": 0.7408472665372621,
+      "macro_precision": 0.7926807760141094,
+      "macro_recall": 0.7408472665372621,
+      "per_class_f1": [
+        0.83,
+        0.46153846153846156,
+        0.954983922829582
+      ],
+      "confusion_matrix": [
+        [
+          83,
+          6,
+          3
+        ],
+        [
+          18,
+          18,
+          15
+        ],
+        [
+          7,
+          3,
+          297
+        ]
+      ]
+    },
+    "seconds_this_phase": 3.378458600025624,
+    "reused_phase2_trial": false,
+    "original_training_seconds": null,
+    "max_length": 128,
+    "prefix_dtype": "float16",
+    "head": "identical warm-started linear head",
+    "class_reweighting": false,
+    "dropout": false,
+    "convergence": "bounded run; full convergence not claimed"
+  },
+  {
+    "name": "bge_head_only_3000_42",
+    "encoder": "bge",
+    "method": "head_only",
+    "training_n": 3000,
+    "seed": 42,
+    "trainable_parameters": 1155,
+    "optimization_steps": 375,
+    "best_epoch": 0,
+    "loss_curve": [
+      {
+        "epoch": 0,
+        "loss": null,
+        "development_macro_f1": 0.748840794789348
+      },
+      {
+        "epoch": 1,
+        "loss": 0.33323585014045237,
+        "development_macro_f1": 0.748840794789348,
+        "steps": 375
+      }
+    ],
+    "development": {
+      "n": 450,
+      "macro_f1": 0.748840794789348,
+      "accuracy": 0.8844444444444445,
+      "balanced_accuracy": 0.7408472665372621,
+      "macro_precision": 0.7926807760141094,
+      "macro_recall": 0.7408472665372621,
+      "per_class_f1": [
+        0.83,
+        0.46153846153846156,
+        0.954983922829582
+      ],
+      "confusion_matrix": [
+        [
+          83,
+          6,
+          3
+        ],
+        [
+          18,
+          18,
+          15
+        ],
+        [
+          7,
+          3,
+          297
+        ]
+      ]
+    },
+    "seconds_this_phase": 3.0995399999665096,
+    "reused_phase2_trial": false,
+    "original_training_seconds": null,
+    "max_length": 128,
+    "prefix_dtype": "float16",
+    "head": "identical warm-started linear head",
+    "class_reweighting": false,
+    "dropout": false,
+    "convergence": "bounded run; full convergence not claimed"
+  },
+  {
+    "name": "bge_partial_3000_42",
+    "encoder": "bge",
+    "method": "partial",
+    "training_n": 3000,
+    "seed": 42,
+    "trainable_parameters": 1775619,
+    "optimization_steps": 750,
+    "best_epoch": 1,
+    "loss_curve": [
+      {
+        "epoch": 0,
+        "loss": null,
+        "development_macro_f1": 0.748840794789348
+      },
+      {
+        "epoch": 1,
+        "loss": 0.32671511157353716,
+        "development_macro_f1": 0.7689842442613116,
+        "steps": 375
+      },
+      {
+        "epoch": 2,
+        "loss": 0.3166448881315688,
+        "development_macro_f1": 0.7468951598292498,
+        "steps": 750
+      }
+    ],
+    "development": {
+      "n": 450,
+      "macro_f1": 0.7689842442613116,
+      "accuracy": 0.8888888888888888,
+      "balanced_accuracy": 0.7669815695716043,
+      "macro_precision": 0.8028272748871466,
+      "macro_recall": 0.7669815695716043,
+      "per_class_f1": [
+        0.8309178743961353,
+        0.5185185185185185,
+        0.9575163398692811
+      ],
+      "confusion_matrix": [
+        [
+          86,
+          4,
+          2
+        ],
+        [
+          20,
+          21,
+          10
+        ],
+        [
+          9,
+          5,
+          293
+        ]
+      ]
+    },
+    "seconds_this_phase": 119.235564099974,
+    "reused_phase2_trial": false,
+    "original_training_seconds": null,
+    "max_length": 128,
+    "prefix_dtype": "float16",
+    "head": "identical warm-started linear head",
+    "class_reweighting": false,
+    "dropout": false,
+    "convergence": "bounded run; full convergence not claimed"
+  },
+  {
+    "name": "bge_lora_3000_42",
+    "encoder": "bge",
+    "method": "lora",
+    "training_n": 3000,
+    "seed": 42,
+    "trainable_parameters": 7299,
+    "optimization_steps": 375,
+    "best_epoch": 0,
+    "loss_curve": [
+      {
+        "epoch": 0,
+        "loss": null,
+        "development_macro_f1": 0.748840794789348
+      },
+      {
+        "epoch": 1,
+        "loss": 0.3327089289377133,
+        "development_macro_f1": 0.748840794789348,
+        "steps": 375
+      }
+    ],
+    "development": {
+      "n": 450,
+      "macro_f1": 0.748840794789348,
+      "accuracy": 0.8844444444444445,
+      "balanced_accuracy": 0.7408472665372621,
+      "macro_precision": 0.7926807760141094,
+      "macro_recall": 0.7408472665372621,
+      "per_class_f1": [
+        0.83,
+        0.46153846153846156,
+        0.954983922829582
+      ],
+      "confusion_matrix": [
+        [
+          83,
+          6,
+          3
+        ],
+        [
+          18,
+          18,
+          15
+        ],
+        [
+          7,
+          3,
+          297
+        ]
+      ]
+    },
+    "seconds_this_phase": 43.943032999988645,
+    "reused_phase2_trial": false,
+    "original_training_seconds": null,
+    "max_length": 128,
+    "prefix_dtype": "float16",
+    "head": "identical warm-started linear head",
+    "class_reweighting": false,
+    "dropout": false,
+    "convergence": "bounded run; full convergence not claimed"
+  },
+  {
+    "name": "bge_frozen_3000_123",
+    "encoder": "bge",
+    "method": "frozen",
+    "training_n": 3000,
+    "seed": 123,
+    "trainable_parameters": 1155,
+    "optimization_steps": 0,
+    "best_epoch": 0,
+    "loss_curve": [],
+    "development": {
+      "n": 450,
+      "macro_f1": 0.748840794789348,
+      "accuracy": 0.8844444444444445,
+      "balanced_accuracy": 0.7408472665372621,
+      "macro_precision": 0.7926807760141094,
+      "macro_recall": 0.7408472665372621,
+      "per_class_f1": [
+        0.83,
+        0.46153846153846156,
+        0.954983922829582
+      ],
+      "confusion_matrix": [
+        [
+          83,
+          6,
+          3
+        ],
+        [
+          18,
+          18,
+          15
+        ],
+        [
+          7,
+          3,
+          297
+        ]
+      ]
+    },
+    "seconds_this_phase": 2.8975864999811165,
+    "reused_phase2_trial": false,
+    "original_training_seconds": null,
+    "max_length": 128,
+    "prefix_dtype": "float16",
+    "head": "identical warm-started linear head",
+    "class_reweighting": false,
+    "dropout": false,
+    "convergence": "bounded run; full convergence not claimed"
+  },
+  {
+    "name": "bge_head_only_3000_123",
+    "encoder": "bge",
+    "method": "head_only",
+    "training_n": 3000,
+    "seed": 123,
+    "trainable_parameters": 1155,
+    "optimization_steps": 375,
+    "best_epoch": 0,
+    "loss_curve": [
+      {
+        "epoch": 0,
+        "loss": null,
+        "development_macro_f1": 0.748840794789348
+      },
+      {
+        "epoch": 1,
+        "loss": 0.3332923254966736,
+        "development_macro_f1": 0.748840794789348,
+        "steps": 375
+      }
+    ],
+    "development": {
+      "n": 450,
+      "macro_f1": 0.748840794789348,
+      "accuracy": 0.8844444444444445,
+      "balanced_accuracy": 0.7408472665372621,
+      "macro_precision": 0.7926807760141094,
+      "macro_recall": 0.7408472665372621,
+      "per_class_f1": [
+        0.83,
+        0.46153846153846156,
+        0.954983922829582
+      ],
+      "confusion_matrix": [
+        [
+          83,
+          6,
+          3
+        ],
+        [
+          18,
+          18,
+          15
+        ],
+        [
+          7,
+          3,
+          297
+        ]
+      ]
+    },
+    "seconds_this_phase": 3.4617388999904506,
+    "reused_phase2_trial": false,
+    "original_training_seconds": null,
+    "max_length": 128,
+    "prefix_dtype": "float16",
+    "head": "identical warm-started linear head",
+    "class_reweighting": false,
+    "dropout": false,
+    "convergence": "bounded run; full convergence not claimed"
+  },
+  {
+    "name": "bge_partial_3000_123",
+    "encoder": "bge",
+    "method": "partial",
+    "training_n": 3000,
+    "seed": 123,
+    "trainable_parameters": 1775619,
+    "optimization_steps": 750,
+    "best_epoch": 1,
+    "loss_curve": [
+      {
+        "epoch": 0,
+        "loss": null,
+        "development_macro_f1": 0.748840794789348
+      },
+      {
+        "epoch": 1,
+        "loss": 0.3279442557791869,
+        "development_macro_f1": 0.7582620126502855,
+        "steps": 375
+      },
+      {
+        "epoch": 2,
+        "loss": 0.3193473521110912,
+        "development_macro_f1": 0.7416175920317918,
+        "steps": 750
+      }
+    ],
+    "development": {
+      "n": 450,
+      "macro_f1": 0.7582620126502855,
+      "accuracy": 0.8844444444444445,
+      "balanced_accuracy": 0.7445107203056835,
+      "macro_precision": 0.7863582817996151,
+      "macro_recall": 0.7445107203056835,
+      "per_class_f1": [
+        0.8253968253968254,
+        0.49411764705882355,
+        0.9552715654952076
+      ],
+      "confusion_matrix": [
+        [
+          78,
+          9,
+          5
+        ],
+        [
+          15,
+          21,
+          15
+        ],
+        [
+          4,
+          4,
+          299
+        ]
+      ]
+    },
+    "seconds_this_phase": 114.5295123999822,
+    "reused_phase2_trial": false,
+    "original_training_seconds": null,
+    "max_length": 128,
+    "prefix_dtype": "float16",
+    "head": "identical warm-started linear head",
+    "class_reweighting": false,
+    "dropout": false,
+    "convergence": "bounded run; full convergence not claimed"
+  },
+  {
+    "name": "bge_lora_3000_123",
+    "encoder": "bge",
+    "method": "lora",
+    "training_n": 3000,
+    "seed": 123,
+    "trainable_parameters": 7299,
+    "optimization_steps": 375,
+    "best_epoch": 0,
+    "loss_curve": [
+      {
+        "epoch": 0,
+        "loss": null,
+        "development_macro_f1": 0.748840794789348
+      },
+      {
+        "epoch": 1,
+        "loss": 0.33303587159514425,
+        "development_macro_f1": 0.748840794789348,
+        "steps": 375
+      }
+    ],
+    "development": {
+      "n": 450,
+      "macro_f1": 0.748840794789348,
+      "accuracy": 0.8844444444444445,
+      "balanced_accuracy": 0.7408472665372621,
+      "macro_precision": 0.7926807760141094,
+      "macro_recall": 0.7408472665372621,
+      "per_class_f1": [
+        0.83,
+        0.46153846153846156,
+        0.954983922829582
+      ],
+      "confusion_matrix": [
+        [
+          83,
+          6,
+          3
+        ],
+        [
+          18,
+          18,
+          15
+        ],
+        [
+          7,
+          3,
+          297
+        ]
+      ]
+    },
+    "seconds_this_phase": 45.676965999999084,
+    "reused_phase2_trial": false,
+    "original_training_seconds": null,
+    "max_length": 128,
+    "prefix_dtype": "float16",
+    "head": "identical warm-started linear head",
+    "class_reweighting": false,
+    "dropout": false,
+    "convergence": "bounded run; full convergence not claimed"
+  }
+]
