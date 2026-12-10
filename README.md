@@ -1,5 +1,20 @@
 # YelpLens research
 
+## Faculty review — start here
+
+**Question:** How do sentiment proxies, topic representations and inexpensive model updates behave under temporal and business-population shift?
+
+The project compares lexical and compact contextual baselines, temporal topic alignment, calibration, selective prediction and bounded adaptation. It also evaluates whether text features add value to retrospective business-outcome models. Ratings are noisy sentiment proxies; genuine independent human annotations remain pending. The primary NLP business-value comparison is negative, and adaptation generalization is inconclusive.
+
+- [Phase 3 academic portfolio](portfolio/phase3/README.md)
+- [Consolidated research report](portfolio/phase3/reports/FINAL_CONSOLIDATED_RESEARCH_REPORT.md)
+- [Unpublished manuscript](portfolio/phase3/reports/UNPUBLISHED_MANUSCRIPT.md)
+- [Executed evidence notebook](portfolio/phase3/notebooks/PHASE3_EXECUTED_RESEARCH.ipynb)
+- [Contribution disclosure](portfolio/phase3/reports/CONTRIBUTION_AND_AI_ASSISTANCE.md)
+
+Unpublished AI-assisted research; repository remains private. Owner authorization for private upload is not independent rights-holder clearance. The historical implementation and phase records below remain unchanged.
+
+
 **Temporal Semantic Drift, Sentiment Reliability and Business Intelligence under Distribution Shift**
 
 This is a CPU-only, AI-assisted extension of an ASU MS Business Analytics team project. The original notebook was audited and preserved locally. The real-data pilot, frozen main experiment, statistical sensitivities and retrospective outcome backtest were executed; key prediction metrics, primary bootstrap intervals and outcome horizons were independently recomputed.
