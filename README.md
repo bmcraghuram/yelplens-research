@@ -62,4 +62,4 @@ Unpublished empirical work. Genuine independent human annotation is pending; the
 
 ## Evidence verification
 
-[Full-table numerical reanalysis](EVIDENCE_REANALYSIS.json) · [Run the source and notebook validation](RESEARCH_EXECUTION.md). The audit distinguishes recalculation from fresh training and records failure states explicitly.
+[Full-table numerical reanalysis](EVIDENCE_REANALYSIS.json) · [Source screening inventory](review/source_inventory/README.md) · [Run the source and notebook validation](RESEARCH_EXECUTION.md). The audit distinguishes recalculation from fresh training and records failure states explicitly.
