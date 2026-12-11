@@ -60,3 +60,6 @@ Open http://127.0.0.1:8502. Missing artifacts are displayed as unavailable. The 
 
 Unpublished empirical work. Genuine independent human annotation is pending; the small new cohort and negative business-value result limit conclusions. Owner authorization for private academic upload does not independently establish rights-holder permission. Keep restricted artifacts local and do not publish the repository without rights review.
 
+## Evidence verification
+
+[Full-table numerical reanalysis](EVIDENCE_REANALYSIS.json) · [Run the source and notebook validation](RESEARCH_EXECUTION.md). The audit distinguishes recalculation from fresh training and records failure states explicitly.
