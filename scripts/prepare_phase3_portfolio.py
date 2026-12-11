@@ -41,6 +41,18 @@ def sanitize(value):
     return sanitize_text(value) if isinstance(value, str) else value
 
 
+def sanitize_notebook(value):
+    """Preserve notebook schema without restoring removed stream content."""
+    notebook = sanitize(clean_notebook(value))
+    for cell in notebook.get('cells', []):
+        for output in cell.get('outputs', []):
+            if output.get('output_type') == 'stream' and 'text' not in output:
+                # Generic source-record redaction removes the key "text".
+                # An empty stream is valid; never restore potentially private text.
+                output['text'] = ''
+    return notebook
+
+
 def textual_notebook(nb):
     pieces = []
     for cell in nb['cells']:
@@ -106,7 +118,7 @@ def prepare():
         if source.suffix == '.json':
             write_json(target, sanitize(read_json(source)))
         elif source.suffix == '.ipynb':
-            notebook = sanitize(clean_notebook(read_json(source)))
+            notebook = sanitize_notebook(read_json(source))
             write_json(target, notebook)
             original = read_json(source)
             assert [c.get('execution_count') for c in original['cells']] == [c.get('execution_count') for c in notebook['cells']]

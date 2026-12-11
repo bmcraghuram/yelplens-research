@@ -48,3 +48,19 @@ def test_privacy_scan_rejects_a_known_source_identifier(monkeypatch, tmp_path):
     path.write_text('A fixture containing '+identifier, encoding='utf-8')
     with pytest.raises(RuntimeError, match='privacy scan failed'):
         module.scan([path])
+
+
+def test_notebook_stream_redaction_preserves_schema():
+    module = publisher()
+    original = {'cells': [{'cell_type': 'code', 'source': 'print(17)',
+                           'execution_count': 1, 'metadata': {},
+                           'outputs': [{'output_type': 'stream', 'name': 'stdout',
+                                        'text': 'private stream content'},
+                                       {'output_type': 'display_data', 'metadata': {},
+                                        'data': {'text/plain': '17'}}]}]}
+    fixed = module.sanitize_notebook(original)
+    assert fixed['cells'][0]['outputs'][0] == {
+        'output_type': 'stream', 'name': 'stdout', 'text': ''}
+    assert fixed['cells'][0]['outputs'][1] == original['cells'][0]['outputs'][1]
+    assert fixed['cells'][0]['execution_count'] == 1
+    assert original['cells'][0]['outputs'][0]['text'] == 'private stream content'
