@@ -1,0 +1,793 @@
+{
+  "schema_version": 1,
+  "commit": "a7feffd51c4bd8e13b909c747be74548eb341880",
+  "python": "3.12.9",
+  "kernel": "research-audit",
+  "packages": {
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0",
+    "ipykernel": "7.4.0",
+    "ipython": "9.19.1",
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "matplotlib": "3.11.2"
+  },
+  "source_notebook_sha256": "17e0c86dd15317134f024efbc8b6bf02bc17e567ef08c57d13dbef456f802a6c",
+  "source_audit": {
+    "tracked_files": 485,
+    "python_files": [
+      {
+        "path": "app/Home.py",
+        "sha256": "0ed69bc552c91c6d04d83acf35aa1ca2cbe50308a5b25048f78fba0953727a9a",
+        "lines": 3,
+        "definitions": 0
+      },
+      {
+        "path": "scripts/artifact_manifest.py",
+        "sha256": "68087cc6257e873fe93bec1f975f3357efa0963d642d684d13568c8cd72582f9",
+        "lines": 15,
+        "definitions": 0
+      },
+      {
+        "path": "scripts/audit.py",
+        "sha256": "dee1734e2f6c624d6e4365a21025205bdf6734ea66d4a745eb69e4b4369c43db",
+        "lines": 50,
+        "definitions": 2
+      },
+      {
+        "path": "scripts/audit_plotly.py",
+        "sha256": "b859e7793e5a8d27e5f70f329149fb2c133c883e55bc7f4175e9736f3b531045",
+        "lines": 24,
+        "definitions": 0
+      },
+      {
+        "path": "scripts/audit_research.py",
+        "sha256": "a777cc759c62140ad1e10b14faab08404a4d866a8213e8656ec5c18670360e41",
+        "lines": 143,
+        "definitions": 4
+      },
+      {
+        "path": "scripts/bootstrap_phase3.py",
+        "sha256": "6c3441f09d5efbec63a0849ab4058298fd16b0de221e0f73df2232becd0aecfb",
+        "lines": 131,
+        "definitions": 4
+      },
+      {
+        "path": "scripts/browser_validation.py",
+        "sha256": "266007a54cb487b8902f1661f8ccb4657b5c569db152b134ca92423ef4e78dda",
+        "lines": 54,
+        "definitions": 1
+      },
+      {
+        "path": "scripts/clean_install.py",
+        "sha256": "e921ef3fdd7850ce6983370a22201bae3d9c84cf9a1bc943139d18e2474bce3d",
+        "lines": 42,
+        "definitions": 2
+      },
+      {
+        "path": "scripts/encoder_parity.py",
+        "sha256": "0b4bdb23dd2f3338a4a0ba4e832f139e79bf8851391a43d8e2d29f279d0f2e1d",
+        "lines": 42,
+        "definitions": 1
+      },
+      {
+        "path": "scripts/execute_evidence_notebook.py",
+        "sha256": "8d6ca9e526f443ddb87883d03ee33fd21bdbb1909ee4c23b3bc9eaea1a995bc9",
+        "lines": 31,
+        "definitions": 1
+      },
+      {
+        "path": "scripts/execute_research_notebook.py",
+        "sha256": "b9e4d2d07d938b543ccbd7cd98361d13ae99a333d84adba6e8127231403c2d2b",
+        "lines": 29,
+        "definitions": 1
+      },
+      {
+        "path": "scripts/export_phase3_publication.py",
+        "sha256": "54cb847892ea6ee43755e193c42012db0d45b0892b111ae12172e42e3c7cf96f",
+        "lines": 31,
+        "definitions": 1
+      },
+      {
+        "path": "scripts/export_release_tree.py",
+        "sha256": "d36581a0c44dfab6b3f77a276be817e06c37ad794aeb09d8de16fa5a547dbd61",
+        "lines": 35,
+        "definitions": 1
+      },
+      {
+        "path": "scripts/finalize_experiments.py",
+        "sha256": "dfebcd724d74ceedfc633c8ad172f943ca12130c9450e0b8e1c2d6a3a7474ea4",
+        "lines": 43,
+        "definitions": 1
+      },
+      {
+        "path": "scripts/phase2_browser_validation.py",
+        "sha256": "3f94188ae7abf4d9ec564a09e5ebbd17a5e1fb787f55fe18edd119726d9cf459",
+        "lines": 42,
+        "definitions": 1
+      },
+      {
+        "path": "scripts/phase2_clean_validation.py",
+        "sha256": "c37fa71f922eb806d11903c10c1dbc65f8208f2e6e07992324ce14772dbaccd8",
+        "lines": 26,
+        "definitions": 2
+      },
+      {
+        "path": "scripts/phase2_evidence_notebook.py",
+        "sha256": "b40cfc6c7ea672e42d00cfaf63b15d3bbcd9cceb824e58044439586159b290cd",
+        "lines": 28,
+        "definitions": 1
+      },
+      {
+        "path": "scripts/phase3_adaptation_queue.py",
+        "sha256": "69844e49732a850a275d117e7c9a99e2e49e8dc65bf00b76fe89ae3adb475eab",
+        "lines": 33,
+        "definitions": 1
+      },
+      {
+        "path": "scripts/phase3_assessment_queue.py",
+        "sha256": "5e91c6895db8ca0888afebb5d64370d2afa7d3750ba9903c9692c05fa6aa1f54",
+        "lines": 17,
+        "definitions": 1
+      },
+      {
+        "path": "scripts/phase3_benchmark_queue.py",
+        "sha256": "444a8004eb4227e53fafc127bca7740d39820ddb2a257b646836741a41855e67",
+        "lines": 23,
+        "definitions": 1
+      },
+      {
+        "path": "scripts/phase3_browser_validation.py",
+        "sha256": "572414e87fb687f5a549bc1b24f80ea407e5c38559dd175bb119730fb66ff678",
+        "lines": 57,
+        "definitions": 1
+      },
+      {
+        "path": "scripts/phase3_business_encoder_queue.py",
+        "sha256": "6d5db55227c7dfc67b69808c0796519614b9353c78c1123c6ab8986ab7fde567",
+        "lines": 24,
+        "definitions": 2
+      },
+      {
+        "path": "scripts/phase3_clean_real_predictions.py",
+        "sha256": "4df89417f45d9142fa1949db39ab045c6213ebf2827e185204731dd5a40ea4bf",
+        "lines": 44,
+        "definitions": 1
+      },
+      {
+        "path": "scripts/phase3_clean_validation.py",
+        "sha256": "148243d9c9e2199e5978c5646620860d153b9a036671072b77d58d50506f7604",
+        "lines": 91,
+        "definitions": 3
+      },
+      {
+        "path": "scripts/phase3_final_validation_queue.py",
+        "sha256": "74cbc9493203f3e0adc150e6df6114b304ed925e8e8fe31feac1784cc73478ee",
+        "lines": 40,
+        "definitions": 1
+      },
+      {
+        "path": "scripts/phase3_notebook.py",
+        "sha256": "61d56796e918badfaca2c026ea139fd8b518212fb4634821644e9d96505c0935",
+        "lines": 52,
+        "definitions": 1
+      },
+      {
+        "path": "scripts/phase3_owner_handoff.py",
+        "sha256": "d047c7030aa847a63ce1a0352408134878dc24303eefaa313f9c9ec785a816a9",
+        "lines": 79,
+        "definitions": 2
+      },
+      {
+        "path": "scripts/phase3_release.py",
+        "sha256": "3745cfac969e4d8a3d1a3020993e9c05d06608ff0d914cb7d6bf1e6af053438d",
+        "lines": 69,
+        "definitions": 3
+      },
+      {
+        "path": "scripts/phase3_status.py",
+        "sha256": "20781f97a75cf271e48866fe96d855befef5ecb9f40d42a4e3ee8115fec3690b",
+        "lines": 46,
+        "definitions": 2
+      },
+      {
+        "path": "scripts/phase3_topic_queue.py",
+        "sha256": "329a1a7f2e0107a3724d0bc0ef936d6140dd866bbcdffa8ab81646888bb9a2ba",
+        "lines": 23,
+        "definitions": 1
+      },
+      {
+        "path": "scripts/postprocess.py",
+        "sha256": "f059ba9e756b03661e0b1d80558d88deebd46d1e729d84d41bf212c527b2d9a3",
+        "lines": 23,
+        "definitions": 1
+      },
+      {
+        "path": "scripts/prepare_phase3_portfolio.py",
+        "sha256": "a2efaee734aed006481d2f0e731ae32eeb07c57e832339a8b1bfcfee95838dc2",
+        "lines": 209,
+        "definitions": 8
+      },
+      {
+        "path": "scripts/prepare_private_portfolio.py",
+        "sha256": "3595bf06369bfcc8e50452a6f1610a8054c65dda349c0858edd3d2b6ffb546b9",
+        "lines": 150,
+        "definitions": 7
+      },
+      {
+        "path": "scripts/privacy_scan.py",
+        "sha256": "74eca2c1517b62113b77a84d07fa42281db2f9a7817b95b02e371012f92140a6",
+        "lines": 51,
+        "definitions": 2
+      },
+      {
+        "path": "scripts/recover_wheels.py",
+        "sha256": "1624e476ac76ba6199aede5d8df3e8d8b652cc769cd37bce77ebdf141b6c730b",
+        "lines": 30,
+        "definitions": 0
+      },
+      {
+        "path": "scripts/refresh_clean_validation.py",
+        "sha256": "93cf30286084cb6c03d447159cead5f8ab068bba4f277472b44288fcf7d6ecb6",
+        "lines": 28,
+        "definitions": 2
+      },
+      {
+        "path": "scripts/render_manuscript.py",
+        "sha256": "fce30fc32e9868588d7373470a019651d541fbf1f65fea7c65552de71e10f770",
+        "lines": 26,
+        "definitions": 1
+      },
+      {
+        "path": "scripts/run_logged.py",
+        "sha256": "8215eacfcb497a0d778f0a6790c9b15fc13ef3deb6e1707b4552f5b18fecb288",
+        "lines": 9,
+        "definitions": 0
+      },
+      {
+        "path": "src/yelplens/__init__.py",
+        "sha256": "c72a044ae7d5c4f1ccd3c6d7d3a01a20a2fdddbcfb7facfb7a465de5e7937b51",
+        "lines": 2,
+        "definitions": 0
+      },
+      {
+        "path": "src/yelplens/adaptation.py",
+        "sha256": "dba7b417cf84026092fd2d9357b0e106417d00f9c9decb4a62c7e732e6f50b29",
+        "lines": 63,
+        "definitions": 1
+      },
+      {
+        "path": "src/yelplens/analysis.py",
+        "sha256": "41c779e8b8988e7e51399adf142b59b63e4c18c770f6d92d0d56e9c5aa708467",
+        "lines": 84,
+        "definitions": 4
+      },
+      {
+        "path": "src/yelplens/cli.py",
+        "sha256": "783f2240b405fb698d9f36c62d10c4ecbb24d684983b111ea520de49ad1ddd37",
+        "lines": 74,
+        "definitions": 1
+      },
+      {
+        "path": "src/yelplens/common.py",
+        "sha256": "3215a7954fc63afc907ec31686a80630e9e76cc81741a00886a79b80a6ae2523",
+        "lines": 73,
+        "definitions": 9
+      },
+      {
+        "path": "src/yelplens/dashboard.py",
+        "sha256": "34217225fd0996f62c2c7b84082cc6cbaffc66b37dabb825055078171966522e",
+        "lines": 102,
+        "definitions": 4
+      },
+      {
+        "path": "src/yelplens/dashboard_views.py",
+        "sha256": "ffbecedfef73ac32b5dca9be910cde1de3ae76258aa5dbe0ac15c64319b58d3c",
+        "lines": 101,
+        "definitions": 5
+      },
+      {
+        "path": "src/yelplens/data.py",
+        "sha256": "e264c2e71f87752123f95b94c76866360472d2ec1851e511dd71ab787cd6b64d",
+        "lines": 162,
+        "definitions": 8
+      },
+      {
+        "path": "src/yelplens/drift.py",
+        "sha256": "0a8aa6b625d3b5fdcafb8502ddc7912bc8a92a1c215f8c43b8747a2443dd3c0a",
+        "lines": 54,
+        "definitions": 4
+      },
+      {
+        "path": "src/yelplens/drift_sensitivity.py",
+        "sha256": "2620d38ec900e00fcbdadf1adb15b1588876092acfc00bed1c78c36588f89056",
+        "lines": 40,
+        "definitions": 1
+      },
+      {
+        "path": "src/yelplens/embeddings.py",
+        "sha256": "deb65fd8b5999e981e6ee460012451e6736d00f2a53f237c2de26884d92789e9",
+        "lines": 161,
+        "definitions": 12
+      },
+      {
+        "path": "src/yelplens/evaluation.py",
+        "sha256": "556fc48146902340eab31f6cd45d9204e7c033417da65290a5b3710097e46802",
+        "lines": 90,
+        "definitions": 7
+      },
+      {
+        "path": "src/yelplens/failure_analysis.py",
+        "sha256": "fd0bb38e7b46c3e8d5e2ec924c6911ae21755e3d6e0e7a00e8b114956a4b7a68",
+        "lines": 22,
+        "definitions": 1
+      },
+      {
+        "path": "src/yelplens/figures.py",
+        "sha256": "21d034112a221f7a71a73886233bcd12f6662b73e5ce4ab03a29d06a41ca0d78",
+        "lines": 40,
+        "definitions": 2
+      },
+      {
+        "path": "src/yelplens/impact.py",
+        "sha256": "36042097528d1ab1105faf67157d15b9759247df9159df6eecf6e4a831baf66c",
+        "lines": 70,
+        "definitions": 3
+      },
+      {
+        "path": "src/yelplens/phase2/__init__.py",
+        "sha256": "20b0e6a2212c5c5858f36e72b988c80a4742256cf4836e2db3dd288dcb4d9bb5",
+        "lines": 1,
+        "definitions": 0
+      },
+      {
+        "path": "src/yelplens/phase2/__main__.py",
+        "sha256": "70485cd0ae7163a81e0219b9828715f9b6548dc37d3fb414f200b1deb79f61b1",
+        "lines": 23,
+        "definitions": 2
+      },
+      {
+        "path": "src/yelplens/phase2/annotation.py",
+        "sha256": "bea6acca68e0f1f67de574d90752d29d322a249652249ea00d3490230676c7b7",
+        "lines": 62,
+        "definitions": 4
+      },
+      {
+        "path": "src/yelplens/phase2/audit.py",
+        "sha256": "637a8795dec49d24b4cc731009ffadd5edce94cdb6c02fd0a8e4c2e1e4d2a29b",
+        "lines": 28,
+        "definitions": 1
+      },
+      {
+        "path": "src/yelplens/phase2/business.py",
+        "sha256": "82703ce86a20593865469b0f2b2699e463d487639a0091dc620fd9d4f22ce7fc",
+        "lines": 114,
+        "definitions": 5
+      },
+      {
+        "path": "src/yelplens/phase2/core.py",
+        "sha256": "b4bd402c15193b640f71a47346e97203dd55043c39b7c1c13af6094376df5dc1",
+        "lines": 53,
+        "definitions": 6
+      },
+      {
+        "path": "src/yelplens/phase2/encoder_adaptation.py",
+        "sha256": "d581eae607e57d353eaf2c4f94e48a5209708cf70a85d897be8f8875e75b51a2",
+        "lines": 148,
+        "definitions": 13
+      },
+      {
+        "path": "src/yelplens/phase2/matched_budget.py",
+        "sha256": "df415bd18627a00fb4020805d6625f192813c1402636ea2826da9830ff9fd071",
+        "lines": 29,
+        "definitions": 1
+      },
+      {
+        "path": "src/yelplens/phase2/monitoring.py",
+        "sha256": "6e11c7b0275e55db4e43a33a7102b1b7ddc7d296ee180b4053228a948921f1e9",
+        "lines": 103,
+        "definitions": 5
+      },
+      {
+        "path": "src/yelplens/phase2/reporting.py",
+        "sha256": "4311585dbd2b309d5f4229b24b5d2dfc9accf90b35c8dc8412b1a3452dde32b0",
+        "lines": 106,
+        "definitions": 7
+      },
+      {
+        "path": "src/yelplens/phase2/sensitivity.py",
+        "sha256": "2a7ec571dc0bcc2036b4d9c4547a7b4a1a68053d6064868dccb24839a04a6a73",
+        "lines": 29,
+        "definitions": 1
+      },
+      {
+        "path": "src/yelplens/phase2/topics.py",
+        "sha256": "cf2bc8a69cdccd7ba819de7b1cb76caa19a58de1fafea785be634611602588b2",
+        "lines": 60,
+        "definitions": 5
+      },
+      {
+        "path": "src/yelplens/phase2/verify.py",
+        "sha256": "a1917d7ab2f690db385a0a1b4dd1e0d5448c3f0282cb4ef0da7cb7798ec6dc27",
+        "lines": 120,
+        "definitions": 4
+      },
+      {
+        "path": "src/yelplens/phase2/views.py",
+        "sha256": "d4ec350062278930d6b4824a87a725e92e01e7fdaaaf29e9b1c925a480102c6d",
+        "lines": 75,
+        "definitions": 4
+      },
+      {
+        "path": "src/yelplens/phase3/__init__.py",
+        "sha256": "d5b8b8345809dfecc57d30c700be9c7cd2a25b915bad660d7c804510280d44cd",
+        "lines": 1,
+        "definitions": 0
+      },
+      {
+        "path": "src/yelplens/phase3/__main__.py",
+        "sha256": "a07df585a7245aaf2eeb228c1aaff303c6bd99f1683a9bdd15236ae476520191",
+        "lines": 20,
+        "definitions": 1
+      },
+      {
+        "path": "src/yelplens/phase3/adaptation.py",
+        "sha256": "d9302dbf822ffda16e60ad4c0cb1dbe0f17c4261d52745d5c1266b747ff6f080",
+        "lines": 118,
+        "definitions": 10
+      },
+      {
+        "path": "src/yelplens/phase3/assessment.py",
+        "sha256": "9be397d9a236c65570b1241a9367d4ee80eeefc3af279fcc5ebd4e7106883a00",
+        "lines": 102,
+        "definitions": 6
+      },
+      {
+        "path": "src/yelplens/phase3/audit.py",
+        "sha256": "74a51957d63f902e623ca067b5586f1102727a5fa09ec70ad73b8d1150e09a3c",
+        "lines": 56,
+        "definitions": 2
+      },
+      {
+        "path": "src/yelplens/phase3/benchmark.py",
+        "sha256": "05f3a8b373ec1a8f8566b6d1ad6665498e6fb812c49d21f45d79521ba954188f",
+        "lines": 59,
+        "definitions": 3
+      },
+      {
+        "path": "src/yelplens/phase3/business.py",
+        "sha256": "ccd74b881a61b0bc580cb884dae2d34c78047ef99709b92b03f44099711b466c",
+        "lines": 68,
+        "definitions": 3
+      },
+      {
+        "path": "src/yelplens/phase3/business_encoder.py",
+        "sha256": "1d91b2d5d3ffe1a86f290f705483ca87a11d12d50de8aa55b42f3ea579de2f40",
+        "lines": 47,
+        "definitions": 2
+      },
+      {
+        "path": "src/yelplens/phase3/cohort.py",
+        "sha256": "a5c6d7fb502513840fd36c08e0528b7799035714f85ae37d88b90735e376cf3a",
+        "lines": 45,
+        "definitions": 2
+      },
+      {
+        "path": "src/yelplens/phase3/core.py",
+        "sha256": "19dbd69997ee7a0a7888554e96ba58142bfe457e248107e53136c831206c73c1",
+        "lines": 34,
+        "definitions": 4
+      },
+      {
+        "path": "src/yelplens/phase3/dashboard.py",
+        "sha256": "1fc275c4882d68111e0c33c9cc1720d2cab7c569c5942dfe2f365855d23528db",
+        "lines": 162,
+        "definitions": 8
+      },
+      {
+        "path": "src/yelplens/phase3/encoders.py",
+        "sha256": "5ccf626699fabc4a318f0c119e9d177763643ade4be33c95da11c4026f59d172",
+        "lines": 89,
+        "definitions": 4
+      },
+      {
+        "path": "src/yelplens/phase3/final_sensitivity.py",
+        "sha256": "6eef7c77a5afb4f105fadfb6a92b3d1dd557f2a5f29b22866b31f55ad684a14f",
+        "lines": 62,
+        "definitions": 1
+      },
+      {
+        "path": "src/yelplens/phase3/final_verify.py",
+        "sha256": "ee14e546176b6050ba91542bdb1055d6d5bdbcbadaa12d5f96a198ec32d5ff78",
+        "lines": 217,
+        "definitions": 5
+      },
+      {
+        "path": "src/yelplens/phase3/neutral.py",
+        "sha256": "5ae38f8a7af17dbb0e794d07c72fff7a4b39326acb3e20a95bccaf4bc14898c5",
+        "lines": 107,
+        "definitions": 10
+      },
+      {
+        "path": "src/yelplens/phase3/predictions.py",
+        "sha256": "fe0aa4b356e559eae78ccaa81ce835c662427805adb9546f32cb44f396307ae3",
+        "lines": 71,
+        "definitions": 4
+      },
+      {
+        "path": "src/yelplens/phase3/reliability.py",
+        "sha256": "4527f92203634adc988a894a10986f21a7074800f77ee1f2627140db117e78b3",
+        "lines": 40,
+        "definitions": 3
+      },
+      {
+        "path": "src/yelplens/phase3/report.py",
+        "sha256": "a0152e5d1c7398f4604c2a774ae093d3224187fc4cb97a7defa99c35a9f5a529",
+        "lines": 219,
+        "definitions": 7
+      },
+      {
+        "path": "src/yelplens/phase3/retrospective.py",
+        "sha256": "4b71affc650a575945868166c20f3bd7ff47971ce3a63db56aa4e341554a4a95",
+        "lines": 38,
+        "definitions": 1
+      },
+      {
+        "path": "src/yelplens/phase3/sharing.py",
+        "sha256": "91d91a061737d890c05ac6450920b8af308756ea2ebf9b851375c53885e4508d",
+        "lines": 28,
+        "definitions": 1
+      },
+      {
+        "path": "src/yelplens/phase3/statistics.py",
+        "sha256": "36ec0b2c948052ecdebcf215517e845f2499853cead3ede5c0abc798ee7963a3",
+        "lines": 22,
+        "definitions": 2
+      },
+      {
+        "path": "src/yelplens/phase3/temporal_topics.py",
+        "sha256": "0ed87c0e14c207efe7704be97e0ae5ecd50be3639f3db55ad7fd7576254af7f8",
+        "lines": 56,
+        "definitions": 2
+      },
+      {
+        "path": "src/yelplens/phase3/topic_weighting.py",
+        "sha256": "c2f4fe9d84597800c28baffeb9cc186a21fe0d2a61234ef0735bf35d6c157038",
+        "lines": 25,
+        "definitions": 2
+      },
+      {
+        "path": "src/yelplens/phase3/topics.py",
+        "sha256": "378c18d327613018ea43276c595aedb93cf6f697c19c0483ec9587f7c5085a56",
+        "lines": 127,
+        "definitions": 9
+      },
+      {
+        "path": "src/yelplens/phase3/verify.py",
+        "sha256": "2b9cececb76eb9c7c9f29b239e88394bb40813d0668d1a9335a0514caad8ddec",
+        "lines": 67,
+        "definitions": 4
+      },
+      {
+        "path": "src/yelplens/reporting.py",
+        "sha256": "71f8776bc664a8827b5197373b9a2fafa23532b4b4df2cd5a8d2d570313ebfec",
+        "lines": 79,
+        "definitions": 4
+      },
+      {
+        "path": "src/yelplens/sensitivity.py",
+        "sha256": "083193b5b8d3d5cfd0af3d6e6f056f417493928d19f867c501c746993f5c1e03",
+        "lines": 41,
+        "definitions": 1
+      },
+      {
+        "path": "src/yelplens/sentiment.py",
+        "sha256": "f72b209310a4d70d9fc94e6f2e11ebbd701522ab502d7aeb92710faefdd276c2",
+        "lines": 108,
+        "definitions": 4
+      },
+      {
+        "path": "src/yelplens/statistics.py",
+        "sha256": "ef069c2ef722444ef46d2ed9296d6a879ba532207fc3555cd30d21620365fa05",
+        "lines": 47,
+        "definitions": 3
+      },
+      {
+        "path": "src/yelplens/topic_sensitivity.py",
+        "sha256": "55cc78f8aabd374a93879422cbdee41e9f4cca271769625b50266df5ac51dad8",
+        "lines": 18,
+        "definitions": 1
+      },
+      {
+        "path": "src/yelplens/topics.py",
+        "sha256": "befbd4b61784d9dc2d3564b8f3197e032e4c438e12e68ea86ccb80327160e91d",
+        "lines": 64,
+        "definitions": 3
+      },
+      {
+        "path": "src/yelplens/uncertainty.py",
+        "sha256": "ee30c98da8d4aa8bf53d8c1c74cb54b8f59db44ccbd2d80c2d1138cb23f466a0",
+        "lines": 53,
+        "definitions": 2
+      },
+      {
+        "path": "src/yelplens/verification.py",
+        "sha256": "b0fdaee9948bf47d37f988f45818259bcdece27233f3d15cf9661d7f2d1368e5",
+        "lines": 83,
+        "definitions": 3
+      },
+      {
+        "path": "tests/conftest.py",
+        "sha256": "83b7af32af3aadb2629e4b78739629721c36963070a14f1e658a78453ee2babc",
+        "lines": 28,
+        "definitions": 2
+      },
+      {
+        "path": "tests/test_core.py",
+        "sha256": "e66fc7bc13f0352cc85ede39fb3a0ec4846173fbabf264eb085e44eda9bceb3a",
+        "lines": 97,
+        "definitions": 19
+      },
+      {
+        "path": "tests/test_embedding_cache.py",
+        "sha256": "c4cbe9629629fb284511cb2b9370c5a79884546ef1fb3bc550cc229f7a72ef02",
+        "lines": 16,
+        "definitions": 3
+      },
+      {
+        "path": "tests/test_encoder.py",
+        "sha256": "5b677c1417c85e91681c2bb8bb82ca84c1fcfe782abc115b71164235d369fd47",
+        "lines": 31,
+        "definitions": 2
+      },
+      {
+        "path": "tests/test_integration.py",
+        "sha256": "0f3a9bc144498f277c6a852fe2ea1caa3d5a281ee3bb4e9a600134c2753a31a2",
+        "lines": 56,
+        "definitions": 2
+      },
+      {
+        "path": "tests/test_phase2.py",
+        "sha256": "0f1a4d0fb8885efb4ac12b4b4c69e88388676853b88af3cde502de50179b8f24",
+        "lines": 87,
+        "definitions": 10
+      },
+      {
+        "path": "tests/test_phase3.py",
+        "sha256": "1bfd410afd8c7774a95cc92fbaa6eb19d1d489831227717a02ac91385ebf0c89",
+        "lines": 88,
+        "definitions": 16
+      },
+      {
+        "path": "tests/test_phase3_bertopic.py",
+        "sha256": "9369c81384a975f20540c99838f4c2e089317c2d7ef29eefd3d900d9d89025a6",
+        "lines": 50,
+        "definitions": 5
+      },
+      {
+        "path": "tests/test_phase3_dashboard.py",
+        "sha256": "ee83f87aeba32daad53e95d2a099b7c9efc582c70dfff2d422dc78069e2f8144",
+        "lines": 34,
+        "definitions": 5
+      },
+      {
+        "path": "tests/test_phase3_publication.py",
+        "sha256": "40bc5f03a1bbd3c7df867834a40b1bc48a29f763ede3ce642a1c2722f475b148",
+        "lines": 66,
+        "definitions": 5
+      },
+      {
+        "path": "tests/test_portfolio_publication.py",
+        "sha256": "634f90dc6268b4a229e49e000464e94db010d42962e62b1ce35cb0969ae4db3e",
+        "lines": 21,
+        "definitions": 3
+      },
+      {
+        "path": "tests/test_streaming.py",
+        "sha256": "c584faffe23b6ff02380a1f1bd7220b12536780f2f00194cc1d6279af96dcb3b",
+        "lines": 24,
+        "definitions": 1
+      }
+    ],
+    "notebooks": [
+      {
+        "path": "RESEARCH_WALKTHROUGH.ipynb",
+        "sha256": "17e0c86dd15317134f024efbc8b6bf02bc17e567ef08c57d13dbef456f802a6c",
+        "cells": 26,
+        "code_cells": 12,
+        "compiled_cells": 12
+      },
+      {
+        "path": "notebooks/audit_evidence.ipynb",
+        "sha256": "8ac6dd69498895ef37670475add8717c3af96037250a64d3722ccd3249561a18",
+        "cells": 6,
+        "code_cells": 5,
+        "compiled_cells": 5
+      },
+      {
+        "path": "notebooks/phase2_evidence.ipynb",
+        "sha256": "5012e80fc59dda4004b2b859296690827d77c7ee5d765fe54f50d8f4f322248b",
+        "cells": 7,
+        "code_cells": 6,
+        "compiled_cells": 6
+      },
+      {
+        "path": "notebooks/research_evidence.ipynb",
+        "sha256": "c66705180be836ceef7d53c2d61281bdd877b7650951d113fc185ce642ce089b",
+        "cells": 8,
+        "code_cells": 7,
+        "compiled_cells": 7
+      },
+      {
+        "path": "portfolio/notebooks/audit_evidence.ipynb",
+        "sha256": "6f09f7c8774e4b2b1234854e9835bdb7dae916fc0e36ac66b7c8d726f53d83df",
+        "cells": 6,
+        "code_cells": 5,
+        "compiled_cells": 5
+      },
+      {
+        "path": "portfolio/notebooks/audit_evidence_executed_LOCAL.ipynb",
+        "sha256": "9b028a98617622375fb86a3b429a856bf001fd0493bd3bd05e8c45f2a9fcee45",
+        "cells": 6,
+        "code_cells": 5,
+        "compiled_cells": 5
+      },
+      {
+        "path": "portfolio/notebooks/phase2_evidence.ipynb",
+        "sha256": "eb7af0110c011b63800b26d31d45069f40330f4ef66635d4e3477d8b81fa5742",
+        "cells": 7,
+        "code_cells": 6,
+        "compiled_cells": 6
+      },
+      {
+        "path": "portfolio/notebooks/phase2_evidence_executed_LOCAL.ipynb",
+        "sha256": "f2014f08688f65ceaa78fada59593332ed02702c704f76a0dc08d236a8bc6598",
+        "cells": 7,
+        "code_cells": 6,
+        "compiled_cells": 6
+      },
+      {
+        "path": "portfolio/notebooks/research_evidence.ipynb",
+        "sha256": "39e387f12c80f459192ce49a92dafa9c30a12255bec9e45a3a46552bdac16e14",
+        "cells": 8,
+        "code_cells": 7,
+        "compiled_cells": 7
+      },
+      {
+        "path": "portfolio/notebooks/research_evidence_executed_LOCAL.ipynb",
+        "sha256": "593b6f6f8a388946ec3f2375fbde4a661d29a3e2e0cf119bef0084c9ae0b53cf",
+        "cells": 8,
+        "code_cells": 7,
+        "compiled_cells": 7
+      },
+      {
+        "path": "portfolio/phase3/notebooks/PHASE3_EXECUTED_RESEARCH.ipynb",
+        "sha256": "ffb189e8c9cea2209a2bf83d0742f1d178dacfe866e1184338c1e238dc2cf9ed",
+        "cells": 7,
+        "code_cells": 5,
+        "compiled_cells": 5
+      },
+      {
+        "path": "portfolio/reference/original/original_sanitized.ipynb",
+        "sha256": "41a7fe2fbef533f1b712ced792c8af097c8bd8ed2c32517478d72c3787fd2f2d",
+        "cells": 141,
+        "code_cells": 107,
+        "compiled_cells": 107
+      }
+    ],
+    "issues": [],
+    "scope": "Parse and compile all tracked Python modules and IPython-transformed code cells; not a semantic, security or training audit. Magic bodies may be opaque to the compiler."
+  },
+  "scope": "Fresh evidence-walkthrough execution only; no new training, independent inference or external validation.",
+  "notebook_execution": {
+    "status": "passed",
+    "code_cells": 12,
+    "executed_cells": 12,
+    "outputs": 30,
+    "image_outputs": 3,
+    "sha256": "1d8ee633721df2c24f2d261e0007038a6059ee7a33e5ca7ebd42c14851e3ab71"
+  },
+  "tracked_files_unchanged": true,
+  "seconds": 10.5,
+  "status": "passed"
+}

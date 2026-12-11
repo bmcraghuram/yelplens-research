@@ -5,7 +5,7 @@ YelpLens is a study of temporal NLP reliability built from an MS Business Analyt
 
 The work treats star ratings as noisy sentiment proxies, not independently annotated sentiment. Review data and record-level predictions are not distributed in the academic portfolio.
 
-[Research notebook](RESEARCH_WALKTHROUGH.ipynb) · [Executed Phase 3 notebook](portfolio/phase3/notebooks/PHASE3_EXECUTED_RESEARCH.ipynb) · [Manuscript](portfolio/phase3/reports/UNPUBLISHED_MANUSCRIPT.md) · [Repository map](REPOSITORY_MAP.md)
+[Research notebook](RESEARCH_WALKTHROUGH.ipynb) · [Executed notebook](RESEARCH_WALKTHROUGH_EXECUTED.ipynb) · [Execution receipt](RESEARCH_EXECUTION_RECEIPT.json) · [Executed Phase 3 notebook](portfolio/phase3/notebooks/PHASE3_EXECUTED_RESEARCH.ipynb) · [Manuscript](portfolio/phase3/reports/UNPUBLISHED_MANUSCRIPT.md) · [Repository map](REPOSITORY_MAP.md)
 
 ![Observed accuracy and estimated inference cost](portfolio/phase3/figures/accuracy_efficiency.png)
 
