@@ -1,0 +1,36 @@
+{
+  "snapshot": "fd05ef6c46ef12e2935ec9dbaf3e13855d5aa80b",
+  "scope": "Full source text read; lexical cues are review candidates, not confirmed defects or compilation.",
+  "start": 108,
+  "expected_total": 112,
+  "files": [
+    {
+      "path": "tests/test_phase3_publication.py",
+      "git_blob_sha": "15573bc6f52141928d409cd1682ff9eb0c8cf3e7",
+      "lines": 51,
+      "definitions": 4,
+      "review_cues": {}
+    },
+    {
+      "path": "tests/test_phase3.py",
+      "git_blob_sha": "f9ce865d895575adcc70add614ff7a76653335ea",
+      "lines": 89,
+      "definitions": 16,
+      "review_cues": {}
+    },
+    {
+      "path": "tests/test_portfolio_publication.py",
+      "git_blob_sha": "e3c950a0bc5204c30a84e52fd8ae5cfae6245505",
+      "lines": 22,
+      "definitions": 3,
+      "review_cues": {}
+    },
+    {
+      "path": "tests/test_streaming.py",
+      "git_blob_sha": "0d14a03ce3b59060157ea45d054e9f5a3f271873",
+      "lines": 25,
+      "definitions": 1,
+      "review_cues": {}
+    }
+  ]
+}

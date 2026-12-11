@@ -1,0 +1,138 @@
+{
+  "snapshot": "fd05ef6c46ef12e2935ec9dbaf3e13855d5aa80b",
+  "scope": "Full source text read; lexical cues are review candidates, not confirmed defects or compilation.",
+  "start": 36,
+  "expected_total": 112,
+  "files": [
+    {
+      "path": "scripts/render_manuscript.py",
+      "git_blob_sha": "dcef5245958cab8f5eedaf4bab61ce4d436bea15",
+      "lines": 27,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "scripts/run_logged.py",
+      "git_blob_sha": "6a1519f014d9bd58fcbac303f355e9e649969eeb",
+      "lines": 10,
+      "definitions": 0,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/__init__.py",
+      "git_blob_sha": "2499760fba6e67c8fe765f9b0df679a0e332fd01",
+      "lines": 3,
+      "definitions": 0,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/adaptation.py",
+      "git_blob_sha": "fd4e8e736c91c52c38b47afebe0079c1d26b30a9",
+      "lines": 64,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/analysis.py",
+      "git_blob_sha": "cc0ef5c8378e175c0093aacd661e11595fc78f00",
+      "lines": 85,
+      "definitions": 4,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/cli.py",
+      "git_blob_sha": "74a96848596ab8ff7806c854c31754aed6c4a6e5",
+      "lines": 75,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/common.py",
+      "git_blob_sha": "01904aa2772773485a09a0af1e7b5dfb7e914161",
+      "lines": 74,
+      "definitions": 9,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/dashboard_views.py",
+      "git_blob_sha": "00e75d12dbbb2bac3f27974ef8a63a1b0a6f748a",
+      "lines": 102,
+      "definitions": 5,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/dashboard.py",
+      "git_blob_sha": "7ecb2657b411c8b99ea9d85913fc5e07de43deb2",
+      "lines": 103,
+      "definitions": 4,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/data.py",
+      "git_blob_sha": "29dc1ee476a9c88761efb2b9df965656b9969d81",
+      "lines": 163,
+      "definitions": 8,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/drift_sensitivity.py",
+      "git_blob_sha": "dc2ff06d5c4a536045774ba667bcaab819ecafa4",
+      "lines": 41,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/drift.py",
+      "git_blob_sha": "27dfed372ab7724ae0fa8b58ecd0aabb3de8b92b",
+      "lines": 55,
+      "definitions": 4,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/embeddings.py",
+      "git_blob_sha": "182f684b1f78e1e85fcb387f41a873bbfa2af60b",
+      "lines": 162,
+      "definitions": 12,
+      "review_cues": {
+        "deserialization": [
+          90
+        ]
+      }
+    },
+    {
+      "path": "src/yelplens/evaluation.py",
+      "git_blob_sha": "077231000c6fd2fa96114c15b936c7e52adbc1b7",
+      "lines": 91,
+      "definitions": 7,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/failure_analysis.py",
+      "git_blob_sha": "9c1757a05094e72b90c291672bd02e8d7ff7991b",
+      "lines": 23,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/figures.py",
+      "git_blob_sha": "c5f87a9598c5568f20474a6576c0d72d25916105",
+      "lines": 41,
+      "definitions": 2,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/impact.py",
+      "git_blob_sha": "96b8a8891d9f80565e85fe49a11aca32e1c21118",
+      "lines": 71,
+      "definitions": 3,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/phase2/__init__.py",
+      "git_blob_sha": "953e24c0727493cbaed902f9ea14b11f0533bdb8",
+      "lines": 2,
+      "definitions": 0,
+      "review_cues": {}
+    }
+  ]
+}

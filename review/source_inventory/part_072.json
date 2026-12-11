@@ -1,0 +1,154 @@
+{
+  "snapshot": "fd05ef6c46ef12e2935ec9dbaf3e13855d5aa80b",
+  "scope": "Full source text read; lexical cues are review candidates, not confirmed defects or compilation.",
+  "start": 72,
+  "expected_total": 112,
+  "files": [
+    {
+      "path": "src/yelplens/phase3/benchmark.py",
+      "git_blob_sha": "cc70a14723d700b07cc6b9584e85c44fba3fa495",
+      "lines": 60,
+      "definitions": 3,
+      "review_cues": {
+        "deserialization": [
+          22,
+          24,
+          29
+        ]
+      }
+    },
+    {
+      "path": "src/yelplens/phase3/business_encoder.py",
+      "git_blob_sha": "82e091deaf648dabe88bb64f1bd9285589977e2a",
+      "lines": 48,
+      "definitions": 2,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/phase3/business.py",
+      "git_blob_sha": "6f16767e8e3fb99b4779140d4f9448a3c83cc8e3",
+      "lines": 69,
+      "definitions": 3,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/phase3/cohort.py",
+      "git_blob_sha": "244a6a3f6e488b92b3028424299a76a9c7acc78a",
+      "lines": 46,
+      "definitions": 2,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/phase3/core.py",
+      "git_blob_sha": "8169a3562f86d92a9c20b4b2e20912abbfbb3282",
+      "lines": 35,
+      "definitions": 4,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/phase3/dashboard.py",
+      "git_blob_sha": "58c31d40d8718bcdec95313b27e70c8c5ea453a7",
+      "lines": 163,
+      "definitions": 8,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/phase3/encoders.py",
+      "git_blob_sha": "1e956a44576aed835ad7b6b1f808fc1aa561aec3",
+      "lines": 90,
+      "definitions": 4,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/phase3/final_sensitivity.py",
+      "git_blob_sha": "0b4b2dab363a08806db96fc33606f7b488a263f9",
+      "lines": 63,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/phase3/final_verify.py",
+      "git_blob_sha": "5a3a6817d4528d52219b16c26ce732c6982c82d4",
+      "lines": 218,
+      "definitions": 5,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/phase3/neutral.py",
+      "git_blob_sha": "bfed91e6eb27c1a2d3092ceb62291880f65f1c06",
+      "lines": 108,
+      "definitions": 10,
+      "review_cues": {
+        "deserialization": [
+          66,
+          68
+        ]
+      }
+    },
+    {
+      "path": "src/yelplens/phase3/predictions.py",
+      "git_blob_sha": "ac1d9b2647c22cc2d655423719e2a60e871043b0",
+      "lines": 72,
+      "definitions": 4,
+      "review_cues": {
+        "deserialization": [
+          37,
+          56
+        ]
+      }
+    },
+    {
+      "path": "src/yelplens/phase3/reliability.py",
+      "git_blob_sha": "cad77402dadca850de89726431bf125f5a28dd6c",
+      "lines": 41,
+      "definitions": 3,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/phase3/report.py",
+      "git_blob_sha": "97439b6ba7b79b037ea7e76c2d289e762edb47b1",
+      "lines": 220,
+      "definitions": 7,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/phase3/retrospective.py",
+      "git_blob_sha": "e4d3e6266b2bac133734c785a6c2b8ef83db3776",
+      "lines": 39,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/phase3/sharing.py",
+      "git_blob_sha": "dc3c77e37d06a6eba36118b4b890945dbe0ced87",
+      "lines": 29,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/phase3/statistics.py",
+      "git_blob_sha": "cd267d005e639c55aeee63fe04c81f2819e1c24d",
+      "lines": 23,
+      "definitions": 2,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/phase3/temporal_topics.py",
+      "git_blob_sha": "9e8581f27cabe82dea125007dcef83aa06b9406b",
+      "lines": 57,
+      "definitions": 2,
+      "review_cues": {
+        "deserialization": [
+          41
+        ]
+      }
+    },
+    {
+      "path": "src/yelplens/phase3/topic_weighting.py",
+      "git_blob_sha": "a3a586b0c915c7df8253eef8535161ca0e629932",
+      "lines": 26,
+      "definitions": 2,
+      "review_cues": {}
+    }
+  ]
+}

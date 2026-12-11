@@ -1,0 +1,148 @@
+{
+  "snapshot": "fd05ef6c46ef12e2935ec9dbaf3e13855d5aa80b",
+  "scope": "Full source text read; lexical cues are review candidates, not confirmed defects or compilation.",
+  "start": 54,
+  "expected_total": 112,
+  "files": [
+    {
+      "path": "src/yelplens/phase2/__main__.py",
+      "git_blob_sha": "0d9f363e368b8719869248e775f61d7cbf0d87d4",
+      "lines": 24,
+      "definitions": 2,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/phase2/annotation.py",
+      "git_blob_sha": "ea87c3013522e1e8c3cbb3dc04d31b1ff413fcdd",
+      "lines": 63,
+      "definitions": 4,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/phase2/audit.py",
+      "git_blob_sha": "a3d8531cb3cbedd20b9fe8f11da5083860cb2226",
+      "lines": 29,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/phase2/business.py",
+      "git_blob_sha": "74b165b925e213d5b96bbdb8e6503810aae6d804",
+      "lines": 115,
+      "definitions": 5,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/phase2/core.py",
+      "git_blob_sha": "b52b61972cb4c441d928e69c0e849087ad791cef",
+      "lines": 54,
+      "definitions": 6,
+      "review_cues": {
+        "network_io": [
+          29
+        ]
+      }
+    },
+    {
+      "path": "src/yelplens/phase2/encoder_adaptation.py",
+      "git_blob_sha": "25da6b9e5a5dd7238aa252be420d87cc798b0fdc",
+      "lines": 149,
+      "definitions": 13,
+      "review_cues": {
+        "deserialization": [
+          135,
+          141
+        ]
+      }
+    },
+    {
+      "path": "src/yelplens/phase2/matched_budget.py",
+      "git_blob_sha": "b8d6d8142cd1709cb81599d3d06c6ea391316c3f",
+      "lines": 30,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/phase2/monitoring.py",
+      "git_blob_sha": "079479215c468920af17476cfed529b9139b20ba",
+      "lines": 104,
+      "definitions": 5,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/phase2/reporting.py",
+      "git_blob_sha": "156e9e9261b0859dba7724d928c240d6d6fb5a31",
+      "lines": 107,
+      "definitions": 7,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/phase2/sensitivity.py",
+      "git_blob_sha": "ef66de5db851e5516cbd4668ae5a303fafc85336",
+      "lines": 30,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/phase2/topics.py",
+      "git_blob_sha": "6afdb3b296d8628270fcaa332bc697437ed16741",
+      "lines": 61,
+      "definitions": 5,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/phase2/verify.py",
+      "git_blob_sha": "535e1c9e16dda807113bc8f96c7cb638e1328463",
+      "lines": 121,
+      "definitions": 4,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/phase2/views.py",
+      "git_blob_sha": "85c3634647d39743159cf4cd0098c181b8f58e08",
+      "lines": 76,
+      "definitions": 4,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/phase3/__init__.py",
+      "git_blob_sha": "1ad769beb62d0a5814c7671b2e455586ef600bc6",
+      "lines": 2,
+      "definitions": 0,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/phase3/__main__.py",
+      "git_blob_sha": "4df57bcdb6f0b7aa5df58c4eba54231dd432aaab",
+      "lines": 21,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/phase3/adaptation.py",
+      "git_blob_sha": "b384183214348edefd632b967332956e48ba08c0",
+      "lines": 119,
+      "definitions": 10,
+      "review_cues": {
+        "deserialization": [
+          68,
+          94
+        ]
+      }
+    },
+    {
+      "path": "src/yelplens/phase3/assessment.py",
+      "git_blob_sha": "7f49c09af57c2288d1abc4d9f683e16f04f2400a",
+      "lines": 103,
+      "definitions": 6,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/phase3/audit.py",
+      "git_blob_sha": "0f8727683f41749582d09885186a770aad523e45",
+      "lines": 57,
+      "definitions": 2,
+      "review_cues": {}
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "snapshot": "fd05ef6c46ef12e2935ec9dbaf3e13855d5aa80b",
+  "scope": "Full source text read; lexical cues are review candidates, not confirmed defects or compilation.",
+  "start": 18,
+  "expected_total": 112,
+  "files": [
+    {
+      "path": "scripts/phase3_assessment_queue.py",
+      "git_blob_sha": "7fc78ef78c0689694615177fbe0483c19d5c1c7b",
+      "lines": 18,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "scripts/phase3_benchmark_queue.py",
+      "git_blob_sha": "9c9b1f1923669508163fa7c454f70f3a5c752d7e",
+      "lines": 24,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "scripts/phase3_browser_validation.py",
+      "git_blob_sha": "dc81bd28f29bb0a0a57d04e22892bb63ac5096d4",
+      "lines": 58,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "scripts/phase3_business_encoder_queue.py",
+      "git_blob_sha": "540130619067347c8ccec06e3995613c69da55e8",
+      "lines": 25,
+      "definitions": 2,
+      "review_cues": {
+        "deserialization": [
+          20
+        ]
+      }
+    },
+    {
+      "path": "scripts/phase3_clean_real_predictions.py",
+      "git_blob_sha": "090c59c4a8c3578c59164d5e9395ab445d3d9fe6",
+      "lines": 45,
+      "definitions": 1,
+      "review_cues": {
+        "deserialization": [
+          26
+        ]
+      }
+    },
+    {
+      "path": "scripts/phase3_clean_validation.py",
+      "git_blob_sha": "c01b80ba8e7800f38b7b63e7d18af5c747f9a6ff",
+      "lines": 92,
+      "definitions": 3,
+      "review_cues": {}
+    },
+    {
+      "path": "scripts/phase3_final_validation_queue.py",
+      "git_blob_sha": "0e3bbd0cf29c2aebeec268282fe334a6513bbddc",
+      "lines": 41,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "scripts/phase3_notebook.py",
+      "git_blob_sha": "aeca9f7ed6ae981bba7350a8b2f53b0909207422",
+      "lines": 53,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "scripts/phase3_owner_handoff.py",
+      "git_blob_sha": "7d5bc1f0a7a050750e571b29ed41a185aa5f4499",
+      "lines": 80,
+      "definitions": 2,
+      "review_cues": {}
+    },
+    {
+      "path": "scripts/phase3_release.py",
+      "git_blob_sha": "d21cce339b4ba37832e30a1461b74516dde30534",
+      "lines": 70,
+      "definitions": 3,
+      "review_cues": {}
+    },
+    {
+      "path": "scripts/phase3_status.py",
+      "git_blob_sha": "8dfb0d4c92014444407ac9a76eba96e58e543cad",
+      "lines": 47,
+      "definitions": 2,
+      "review_cues": {}
+    },
+    {
+      "path": "scripts/phase3_topic_queue.py",
+      "git_blob_sha": "7e5d717927cc3516154a65505c21de31f7182111",
+      "lines": 24,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "scripts/postprocess.py",
+      "git_blob_sha": "83ec24316efa54e20bbe370d11fba66140b81704",
+      "lines": 24,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "scripts/prepare_phase3_portfolio.py",
+      "git_blob_sha": "d95aeb241fc806bcb6618f6bd410742ad2309963",
+      "lines": 198,
+      "definitions": 7,
+      "review_cues": {}
+    },
+    {
+      "path": "scripts/prepare_private_portfolio.py",
+      "git_blob_sha": "190f8b23ae7881372bb3a55836754edafe8cbd63",
+      "lines": 151,
+      "definitions": 7,
+      "review_cues": {
+        "fixed_local_path": [
+          31
+        ]
+      }
+    },
+    {
+      "path": "scripts/privacy_scan.py",
+      "git_blob_sha": "ee7136e67d29554e243efe1e34553c88fd193e80",
+      "lines": 52,
+      "definitions": 2,
+      "review_cues": {}
+    },
+    {
+      "path": "scripts/recover_wheels.py",
+      "git_blob_sha": "d3c9db56485d563ec3b60488afe170c8f80c22a9",
+      "lines": 31,
+      "definitions": 0,
+      "review_cues": {}
+    },
+    {
+      "path": "scripts/refresh_clean_validation.py",
+      "git_blob_sha": "e801b7dd77fbe6f09055d6d7037b9bdf9266ad9c",
+      "lines": 29,
+      "definitions": 2,
+      "review_cues": {}
+    }
+  ]
+}

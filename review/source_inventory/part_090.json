@@ -1,0 +1,150 @@
+{
+  "snapshot": "fd05ef6c46ef12e2935ec9dbaf3e13855d5aa80b",
+  "scope": "Full source text read; lexical cues are review candidates, not confirmed defects or compilation.",
+  "start": 90,
+  "expected_total": 112,
+  "files": [
+    {
+      "path": "src/yelplens/phase3/topics.py",
+      "git_blob_sha": "441c682c6ad81af413cfd0db08dcafa3144c1e7a",
+      "lines": 128,
+      "definitions": 9,
+      "review_cues": {
+        "deserialization": [
+          47
+        ]
+      }
+    },
+    {
+      "path": "src/yelplens/phase3/verify.py",
+      "git_blob_sha": "b78f40567ac26d229332d20b8cf686d6ac8fb934",
+      "lines": 68,
+      "definitions": 4,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/reporting.py",
+      "git_blob_sha": "18986ff3e3776a69b63bfeade2cf5674ccadf7db",
+      "lines": 80,
+      "definitions": 4,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/sensitivity.py",
+      "git_blob_sha": "d153c07a7196b8613d3a20313b778d711dcf896b",
+      "lines": 42,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/sentiment.py",
+      "git_blob_sha": "b854eddefa6b218707d799b3184782b5c02034dd",
+      "lines": 109,
+      "definitions": 4,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/statistics.py",
+      "git_blob_sha": "7b6353387db3ea668e71737729b477a3efead4ba",
+      "lines": 48,
+      "definitions": 3,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/topic_sensitivity.py",
+      "git_blob_sha": "8fea08c80396dd5767e6ebe829003c43b6af67ab",
+      "lines": 19,
+      "definitions": 1,
+      "review_cues": {
+        "deserialization": [
+          10
+        ]
+      }
+    },
+    {
+      "path": "src/yelplens/topics.py",
+      "git_blob_sha": "8d47525d1b351713ebdb9829b0ecb734cef4b016",
+      "lines": 65,
+      "definitions": 3,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/uncertainty.py",
+      "git_blob_sha": "a0da4dfcefe6e35e82e736c62111d9c2b83d90fa",
+      "lines": 54,
+      "definitions": 2,
+      "review_cues": {}
+    },
+    {
+      "path": "src/yelplens/verification.py",
+      "git_blob_sha": "a642df366a29d7e4d504c46d29994537ee2e58f3",
+      "lines": 84,
+      "definitions": 3,
+      "review_cues": {}
+    },
+    {
+      "path": "tests/conftest.py",
+      "git_blob_sha": "a2c4a54d788e2f3889398c9ae4458f1002f95531",
+      "lines": 29,
+      "definitions": 2,
+      "review_cues": {}
+    },
+    {
+      "path": "tests/test_core.py",
+      "git_blob_sha": "d353d0ccaa76f71156459cace9c8faa407d2bee2",
+      "lines": 98,
+      "definitions": 19,
+      "review_cues": {}
+    },
+    {
+      "path": "tests/test_embedding_cache.py",
+      "git_blob_sha": "3ec519ccdaf87f81969eb00e928ee0a195a35f7d",
+      "lines": 17,
+      "definitions": 3,
+      "review_cues": {}
+    },
+    {
+      "path": "tests/test_encoder.py",
+      "git_blob_sha": "497873f64b99d9eba072e86ebfa6dca9f4b7974f",
+      "lines": 32,
+      "definitions": 2,
+      "review_cues": {}
+    },
+    {
+      "path": "tests/test_integration.py",
+      "git_blob_sha": "2d676e5bf58b64cf5706855cf43e1dac16567c89",
+      "lines": 57,
+      "definitions": 2,
+      "review_cues": {
+        "deserialization": [
+          14
+        ]
+      }
+    },
+    {
+      "path": "tests/test_phase2.py",
+      "git_blob_sha": "6346efa91abb6f15d69c8152294e2fbb1746c312",
+      "lines": 88,
+      "definitions": 10,
+      "review_cues": {}
+    },
+    {
+      "path": "tests/test_phase3_bertopic.py",
+      "git_blob_sha": "59d97aea456045dbd2dd72f458e00c97a26ef390",
+      "lines": 51,
+      "definitions": 5,
+      "review_cues": {
+        "deserialization": [
+          40
+        ]
+      }
+    },
+    {
+      "path": "tests/test_phase3_dashboard.py",
+      "git_blob_sha": "36d55a895e4218d076b06ac51ab4211e206895ad",
+      "lines": 35,
+      "definitions": 5,
+      "review_cues": {}
+    }
+  ]
+}

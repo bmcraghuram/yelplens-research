@@ -1,0 +1,150 @@
+{
+  "snapshot": "fd05ef6c46ef12e2935ec9dbaf3e13855d5aa80b",
+  "scope": "Full source text read; lexical cues are review candidates, not confirmed defects or compilation.",
+  "start": 0,
+  "expected_total": 112,
+  "files": [
+    {
+      "path": "app/Home.py",
+      "git_blob_sha": "c37b5a7f8bfc8d693772b1b6d4e367b15a82ebe7",
+      "lines": 4,
+      "definitions": 0,
+      "review_cues": {}
+    },
+    {
+      "path": "scripts/artifact_manifest.py",
+      "git_blob_sha": "c09fa5033fb11eb0affa9cd227b9c2fb118fa928",
+      "lines": 16,
+      "definitions": 0,
+      "review_cues": {}
+    },
+    {
+      "path": "scripts/audit_plotly.py",
+      "git_blob_sha": "53fec5a4b31b8aa539499c1f14eed6a4fdcab5c5",
+      "lines": 25,
+      "definitions": 0,
+      "review_cues": {}
+    },
+    {
+      "path": "scripts/audit_research.py",
+      "git_blob_sha": "215cccb4cd20a83b39c14cdfd57114bb18fe54b0",
+      "lines": 144,
+      "definitions": 4,
+      "review_cues": {}
+    },
+    {
+      "path": "scripts/audit.py",
+      "git_blob_sha": "80d5170662ea485c013315bb9567a1c1b23c886c",
+      "lines": 51,
+      "definitions": 2,
+      "review_cues": {}
+    },
+    {
+      "path": "scripts/bootstrap_phase3.py",
+      "git_blob_sha": "ac2731ebbbc0e662d2d250317ef186c76a40008e",
+      "lines": 132,
+      "definitions": 4,
+      "review_cues": {
+        "network_io": [
+          32
+        ]
+      }
+    },
+    {
+      "path": "scripts/browser_validation.py",
+      "git_blob_sha": "814c52b63013085bb91afa97966b644c2f67596f",
+      "lines": 55,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "scripts/clean_install.py",
+      "git_blob_sha": "f633c31ed2413385e8bb8e94849fbf676fd1d6ff",
+      "lines": 43,
+      "definitions": 2,
+      "review_cues": {
+        "deserialization": [
+          34
+        ]
+      }
+    },
+    {
+      "path": "scripts/encoder_parity.py",
+      "git_blob_sha": "9c16ee2e4a3d8308b858d00e9c18166a31e40c54",
+      "lines": 43,
+      "definitions": 1,
+      "review_cues": {
+        "deserialization": [
+          21
+        ]
+      }
+    },
+    {
+      "path": "scripts/execute_evidence_notebook.py",
+      "git_blob_sha": "3ce306ae334c16e3a0c49a38dcb414ddcfa6c6ba",
+      "lines": 32,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "scripts/execute_research_notebook.py",
+      "git_blob_sha": "c0dbdd12b9d777a3776f76cdaae2e8c3da4c67b7",
+      "lines": 30,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "scripts/export_phase3_publication.py",
+      "git_blob_sha": "a6de73f6efd7c2106a68665373bbcd21d5bdbc64",
+      "lines": 32,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "scripts/export_release_tree.py",
+      "git_blob_sha": "8a969946ab6f6556e10bf9cbb77ae32320e10f76",
+      "lines": 36,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "scripts/finalize_experiments.py",
+      "git_blob_sha": "812f9b4bb185e1fd6306a42781c1cd5eba8fbe82",
+      "lines": 44,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "scripts/phase2_browser_validation.py",
+      "git_blob_sha": "d626d739258b31eb04915037cffe2c3ed8eb95bb",
+      "lines": 43,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "scripts/phase2_clean_validation.py",
+      "git_blob_sha": "5d28b37cd67790a7287c7d1b7c1a6f12b4d13dc1",
+      "lines": 27,
+      "definitions": 2,
+      "review_cues": {
+        "deserialization": [
+          22
+        ]
+      }
+    },
+    {
+      "path": "scripts/phase2_evidence_notebook.py",
+      "git_blob_sha": "da8f461367479ef5a74245f468fa4dd2e3f8a125",
+      "lines": 29,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "scripts/phase3_adaptation_queue.py",
+      "git_blob_sha": "df9d04a2860b8d3c40fe9b895b32822a9c3edc47",
+      "lines": 34,
+      "definitions": 1,
+      "review_cues": {}
+    }
+  ]
+}
