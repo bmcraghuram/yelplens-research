@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-12-11",
+  "scope": "Independent arithmetic and consistency reanalysis of committed numerical evidence using JavaScript; no model training, raw-source inference, Python notebook execution, or third-party replication is claimed. All rows of the listed text evidence were read; no restricted record-level content is reproduced in this receipt.",
+  "source_blobs": {
+    "portfolio/phase3/results/final_assessment.json": {
+      "git_blob_sha": "38ca5ff0aa300e0085e59313b1df77e22e53d6d7"
+    },
+    "portfolio/phase3/results/retrospective_multiplicity.json": {
+      "git_blob_sha": "37062755a42e2da5bb40c84549e7bef39a55c086"
+    }
+  },
+  "status": "passed",
+  "checks": [
+    {
+      "name": "Confusion matrix counts and classification metrics",
+      "passed": true,
+      "details": {
+        "confusion_matrix_rows": 484,
+        "count_mismatches": 0,
+        "max_macro_f1_discrepancy": 0,
+        "max_accuracy_discrepancy": 0,
+        "max_balanced_accuracy_discrepancy": 0,
+        "holm_comparisons": 9,
+        "max_holm_discrepancy": 0
+      }
+    },
+    {
+      "name": "Holm adjusted probabilities",
+      "passed": true,
+      "details": {
+        "comparisons": 9,
+        "max_error": 0
+      }
+    }
+  ],
+  "results": {
+    "confusion_matrix_rows": 484,
+    "count_mismatches": 0,
+    "max_macro_f1_discrepancy": 0,
+    "max_accuracy_discrepancy": 0,
+    "max_balanced_accuracy_discrepancy": 0,
+    "holm_comparisons": 9,
+    "max_holm_discrepancy": 0
+  }
+}
